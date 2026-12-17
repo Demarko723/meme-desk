@@ -1,6 +1,8 @@
 name: scan
-# Meme Desk: paper-only scan every ~10 minutes (GitHub may start scheduled runs late). Reads free public data,
-# records paper picks, grades finished ones, commits data/. No wallet, no keys, no trades.
+# Meme Desk: paper-only scan about every 10 minutes. Reads free public data, records paper picks, grades finished
+# ones, commits data/. No wallet, no keys, no trades.
+# Timing: each run starts the next one about 10 minutes after it began (GitHub's own schedule never started for this
+# repo); the cron below stays as a backup that restarts the chain if it ever breaks.
 on:
   schedule:
     - cron: "3-59/10 * * * *"
@@ -10,14 +12,17 @@ on:
     paths: ["meme/**", "tests/**"]
 permissions:
   contents: write
+  actions: write
 concurrency:
   group: scan
   cancel-in-progress: false
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 15
     steps:
+      - name: Note start time
+        run: echo "T0=$(date +%s)" >> "$GITHUB_ENV"
       - uses: actions/checkout@v4
       - name: Tests
         run: python3 -m unittest discover -s tests
@@ -34,3 +39,22 @@ jobs:
           git commit -qm "scan $(date -u +%Y-%m-%dT%H:%MZ)"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
           exit 1
+      - name: Start the next scan about 10 minutes after this one began
+        if: ${{ !cancelled() && github.event_name != 'push' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          wait=$(( 540 - ($(date +%s) - T0) ))
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          waiting=0
+          for s in queued pending waiting requested; do
+            n=$(gh api "repos/$REPO/actions/workflows/scan.yml/runs?status=$s&per_page=1" --jq '.total_count')
+            waiting=$(( waiting + n ))
+          done
+          running=$(gh api "repos/$REPO/actions/workflows/scan.yml/runs?status=in_progress&per_page=1" --jq '.total_count')
+          if [ "$waiting" -eq 0 ] && [ "$running" -le 1 ]; then
+            gh api -X POST "repos/$REPO/actions/workflows/scan.yml/dispatches" -f ref=main && echo "next scan started"
+          else
+            echo "another scan is already queued or running ($waiting waiting, $running running); not starting one"
+          fi
