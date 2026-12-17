@@ -13,7 +13,6 @@ MAX_CHECKED = 12            # RugCheck reports pulled per scan (busiest first)
 
 # Safety checks (hard)
 MAX_TOP10 = 35.0            # % of supply held by the 10 largest wallets, pools and lockers excluded
-MIN_LP_LOCKED = 80.0        # % of the pool's LP tokens locked or burned
 MAX_RT_COST = 0.06          # round-trip cost of a $100 buy-and-sell quote
 
 # Votes
@@ -66,26 +65,45 @@ def lp_locked(rc, pool):
     return None, None
 
 
+def indexed(rc):
+    """RugCheck takes one to a few hours to index a new coin; until then it has no markets and no holders."""
+    return bool(rc) and bool(rc.get("markets")) and bool(rc.get("totalHolders"))
+
+
+def _lp_risk(r):
+    n = (r.get("name") or "").lower()
+    return "lp" in n.split() or "lp " in n or n.startswith("lp") or "liquidity" in n
+
+
 def safety(p, rc, rt100=None):
     """The five safety checks. rt100 is the $100 round-trip quote result (None = not run yet)."""
     out = []
     if not rc:
-        out.append({"agent": "Rug check", "ok": False, "why": "no RugCheck report"})
-    else:
-        danger = [r.get("name") for r in rc.get("risks") or [] if r.get("level") == "danger"]
-        bad = danger + (["marked rugged"] if rc.get("rugged") else [])
-        out.append({"agent": "Rug check", "ok": not bad, "why": ", ".join(bad) if bad else "no danger flags"})
-    if rc:
+        out += [{"agent": a, "ok": False, "why": "no RugCheck report"} for a in ("Rug check", "Dev watch", "LP lock", "Holders")]
+    elif not indexed(rc):
+        out.append({"agent": "Rug check", "ok": False, "why": "RugCheck hasn't indexed it yet"})
         auth = [n for n, k in (("mint authority on", "mintAuthority"), ("freeze authority on", "freezeAuthority")) if rc.get(k)]
         out.append({"agent": "Dev watch", "ok": not auth, "why": ", ".join(auth) if auth else "can't mint or freeze"})
+        out.append({"agent": "LP lock", "ok": False, "why": "not indexed yet"})
+        out.append({"agent": "Holders", "ok": False, "why": "holder data not in yet"})
+    else:
+        danger = [r for r in rc.get("risks") or [] if r.get("level") == "danger"]
+        other = [r.get("name") for r in danger if not _lp_risk(r)] + (["marked rugged"] if rc.get("rugged") else [])
+        out.append({"agent": "Rug check", "ok": not other, "why": ", ".join(other) if other else "no danger flags"})
+        auth = [n for n, k in (("mint authority on", "mintAuthority"), ("freeze authority on", "freezeAuthority")) if rc.get(k)]
+        out.append({"agent": "Dev watch", "ok": not auth, "why": ", ".join(auth) if auth else "can't mint or freeze"})
+        lp_danger = [r.get("name") for r in danger if _lp_risk(r)]
         pct, src = lp_locked(rc, p["pool"])
-        out.append({"agent": "LP lock", "ok": pct is not None and pct >= MIN_LP_LOCKED,
-                    "why": "LP lock unknown" if pct is None else f"{pct:.0f}% locked ({src})"})
+        listed = any(m.get("pubkey") == p["pool"] for m in rc.get("markets") or [])
+        if lp_danger:
+            out.append({"agent": "LP lock", "ok": False, "why": ", ".join(lp_danger)})
+        elif not listed:
+            out.append({"agent": "LP lock", "ok": False, "why": "RugCheck doesn't list this pool"})
+        else:
+            out.append({"agent": "LP lock", "ok": True, "why": f"no LP danger flag ({pct:.0f}% shown locked)"})
         t10 = top10_pct(rc, p["pool"])
         out.append({"agent": "Holders", "ok": t10 is not None and t10 <= MAX_TOP10,
                     "why": "holder data not in yet" if t10 is None else f"top 10 hold {t10:.0f}%", "value": t10})
-    else:
-        out += [{"agent": a, "ok": False, "why": "no report"} for a in ("Dev watch", "LP lock", "Holders")]
     if rt100 is None:
         out.append({"agent": "Sell test", "ok": None, "why": "not run"})
     elif rt100.get("error"):

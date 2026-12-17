@@ -169,7 +169,7 @@ def summarize(state, picks, last_scan, now_ts, errors, calls):
         "rules": wheel.RULES, "updated": iso(now_ts), "started": state["started"], "scans": state["scans"],
         "agents": wheel.AGENTS, "safety": wheel.SAFETY, "votes": wheel.VOTES, "off": wheel.OFF,
         "params": {"universe": {"max_age_h": wheel.MAX_AGE_H, "min_liq": wheel.MIN_LIQ, "min_vol_h1": wheel.MIN_VOL_H1},
-                   "max_top10": wheel.MAX_TOP10, "min_lp_locked": wheel.MIN_LP_LOCKED, "max_rt_cost": wheel.MAX_RT_COST,
+                   "max_top10": wheel.MAX_TOP10, "max_rt_cost": wheel.MAX_RT_COST,
                    "vote_need": wheel.VOTE_NEED, "stop": grade.STOP, "trail_arm": grade.TRAIL_ARM, "trail": grade.TRAIL,
                    "time_min": grade.TIME_MIN, "fee_swap_usd": grade.FEE_SWAP_USD, "max_open": grade.MAX_OPEN, "start": grade.START},
         "last_scan": last_scan, "errors": errors[-10:], "calls": calls,

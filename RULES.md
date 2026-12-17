@@ -10,10 +10,12 @@ past picks.
   the last hour. Check the 12 busiest (by hourly volume over liquidity).
 
 ## Safety checks (any failure blocks the coin)
-1. **Rug check:** RugCheck report exists, has no danger-level risk, and the token isn't marked rugged.
+1. **Rug check:** RugCheck has indexed the coin (it lists its markets and holders; this takes one to a few hours after
+   launch), shows no danger-level risk apart from LP risks (counted under LP lock), and the token isn't marked rugged.
 2. **Dev watch:** mint authority and freeze authority are both off.
-3. **LP lock:** at least 80% of the pool's LP tokens locked or burned (if RugCheck doesn't list this exact pool, its
-   best-locked listed pool counts).
+3. **LP lock:** RugCheck lists this exact pool and raises no danger-level LP risk (such as "Large Amount of LP
+   Unlocked"). The locked % RugCheck shows is recorded but not used on its own, because it reads 0% for pump.fun AMM
+   pools that it doesn't consider risky.
 4. **Holders:** RugCheck has holder data, and the 10 largest wallets, excluding pools and lockers, hold at most 35%.
    Coins under about an hour old usually have no holder data yet, so they wait.
 5. **Sell test:** Jupiter can quote buying $100 with SOL and selling all of it back, and that round trip loses at
@@ -62,3 +64,7 @@ minutes and at least 1.1x the sellers), Insiders (insider-flagged wallets hold u
 
 ## Change log
 - 2026-12-17: v1 written.
+- 2026-12-17 (after a dry run on live data, before the first pick): LP lock defers to RugCheck's own LP danger flags
+  instead of requiring 80% locked, because RugCheck reports 0% locked for pump.fun AMM pools without flagging them; and
+  coins RugCheck hasn't indexed yet are labeled "not indexed yet" (still blocked) instead of "Low Liquidity". Both
+  changes are about how the data is reported, not about results: no pick had been made.

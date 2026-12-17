@@ -18,9 +18,9 @@ The results feed three paper bankrolls that each start at $30: **video sizing** 
 
 | Agent | Kind | Passes when |
 |---|---|---|
-| Rug check | safety | RugCheck lists no danger-level risk and the coin isn't marked rugged |
+| Rug check | safety | RugCheck has indexed the coin, lists no danger-level risk and doesn't mark it rugged |
 | Dev watch | safety | mint and freeze authority are both off |
-| LP lock | safety | at least 80% of the pool's LP tokens are locked or burned |
+| LP lock | safety | RugCheck lists this pool and raises no danger-level LP risk |
 | Holders | safety | the 10 largest wallets (pools and lockers excluded) hold at most 35% |
 | Sell test | safety | a $100 buy-then-sell quote routes and costs at most 6% |
 | Momentum | vote | price up over 5 minutes, and up but less than 300% over the hour |

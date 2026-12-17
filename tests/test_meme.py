@@ -40,7 +40,9 @@ class Wheel(unittest.TestCase):
         cases = [
             (report(risks=[{"name": "Freeze Authority still enabled", "level": "danger"}]), "Rug check"),
             (report(mintAuthority="Dev111"), "Dev watch"),
-            (report(markets=[{"pubkey": POOL, "lp": {"lpLockedPct": 10}}]), "LP lock"),
+            (report(risks=[{"name": "Large Amount of LP Unlocked", "level": "danger"}]), "LP lock"),
+            (report(markets=[{"pubkey": "OtherPool", "lp": {"lpLockedPct": 100}}]), "LP lock"),
+            (report(markets=[], totalHolders=0, topHolders=[]), "Rug check"),
             (report(topHolders=[{"owner": f"w{i}", "address": f"x{i}", "pct": 6.0} for i in range(10)]), "Holders"),
             (report(totalHolders=0, topHolders=[]), "Holders"),
         ]
@@ -53,6 +55,15 @@ class Wheel(unittest.TestCase):
         self.assertFalse(s["Sell test"]["ok"])
         s = {x["agent"]: x for x in wheel.safety(pool(), None)}
         self.assertFalse(any(x["ok"] for x in s.values()))
+
+    def test_lp_danger_is_not_double_counted(self):
+        s = {x["agent"]: x["ok"] for x in wheel.safety(pool(), report(risks=[{"name": "Large Amount of LP Unlocked", "level": "danger"}]), {"usd": 100, "cost": 0.02})}
+        self.assertTrue(s["Rug check"])
+        self.assertFalse(s["LP lock"])
+        s = {x["agent"]: x["ok"] for x in wheel.safety(pool(), report(markets=[{"pubkey": POOL, "lp": {"lpLockedPct": 0}}]), {"usd": 100, "cost": 0.02})}
+        self.assertTrue(s["LP lock"])            # 0% shown but RugCheck raises no LP danger (pump.fun AMM pools)
+        s = {x["agent"]: x for x in wheel.safety(pool(), report(markets=[], totalHolders=0, topHolders=[]))}
+        self.assertIn("indexed", s["Rug check"]["why"])
 
     def test_votes_and_universe(self):
         vs = wheel.votes(pool(), report())
