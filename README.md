@@ -1,2 +1,38 @@
-# meme-desk
-Paper-only research: a rules-based Solana memecoin scanner graded on 1-minute candles. No wallet, no keys, no real trades. Not advice.
+# Meme Desk
+
+**Paper-only research. No wallet, no keys, no real trades, not advice.** Most new memecoins are scams or go to zero.
+
+A rules-based scanner for young Solana memecoin pools, inspired by "AI agent wheel" trading bots. Every ~10 minutes
+(GitHub Actions) it:
+
+1. pulls the pools trending on Solana and keeps the young, liquid, busy ones (under 24 hours old, at least $20k of
+   liquidity and $25k of volume in the last hour);
+2. runs **10 agents** on each one: five safety checks that can block a coin and five votes;
+3. records a paper pick when a coin passes every safety check and gets at least 4 of 5 votes, plus a **random pick**
+   from the coins that passed safety (the control);
+4. grades each pick after its 20 minutes are up by replaying the pool's real 1-minute candles, with real round-trip
+   costs taken from Jupiter quotes at the moment of the pick.
+
+The results feed three paper bankrolls that each start at $30: **video sizing** (50% of the balance per trade),
+**small sizing** (10%) and **random pick** (10%). Full rules: [RULES.md](RULES.md).
+
+| Agent | Kind | Passes when |
+|---|---|---|
+| Rug check | safety | RugCheck lists no danger-level risk and the coin isn't marked rugged |
+| Dev watch | safety | mint and freeze authority are both off |
+| LP lock | safety | at least 80% of the pool's LP tokens are locked or burned |
+| Holders | safety | the 10 largest wallets (pools and lockers excluded) hold at most 35% |
+| Sell test | safety | a $100 buy-then-sell quote routes and costs at most 6% |
+| Momentum | vote | price up over 5 minutes, and up but less than 300% over the hour |
+| Volume | vote | last hour's volume at least 2x the pool's liquidity |
+| Fresh flow | vote | last 5 minutes' volume at least 70% of the hour's pace |
+| Buyers | vote | at least 10 buyers in 15 minutes, and 10% more buyers than sellers |
+| Insiders | vote | wallets RugCheck flags as insiders hold under 10% |
+
+Not used (they need paid data): smart-money wallets, whale tracking, influencer posts.
+
+**Data:** [GeckoTerminal](https://www.geckoterminal.com) (pools and candles), [RugCheck](https://rugcheck.xyz)
+(token safety), [Jupiter](https://jup.ag) swap quotes (nothing is ever sent). Outputs in `data/`:
+`picks.json` (every pick and its graded result), `state.json`, `summary.json` (what the dashboard reads).
+
+Run locally: `python3 -m unittest discover -s tests` and `python3 -m meme.run` (standard library only).

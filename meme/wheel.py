@@ -1,0 +1,130 @@
+"""The wheel: 10 agents, each one rule. Five are safety checks (any failure blocks the coin); five are votes.
+Rules v1, written 2026-12-17 before any picks were made (RULES.md). Change only with a dated note there."""
+import random
+
+RULES = "v1"
+
+# Universe: young, liquid, actively traded Solana pools quoted in SOL or USDC
+MAX_AGE_H = 24.0
+MIN_LIQ = 20_000.0
+MIN_VOL_H1 = 25_000.0
+QUOTES = {"So11111111111111111111111111111111111111112", "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"}
+MAX_CHECKED = 12            # RugCheck reports pulled per scan (busiest first)
+
+# Safety checks (hard)
+MAX_TOP10 = 35.0            # % of supply held by the 10 largest wallets, pools and lockers excluded
+MIN_LP_LOCKED = 80.0        # % of the pool's LP tokens locked or burned
+MAX_RT_COST = 0.06          # round-trip cost of a $100 buy-and-sell quote
+
+# Votes
+VOTE_NEED = 0.8             # 4 of 5 votes to buy
+COOLDOWN_H = 2.0            # no new pick on a pool within 2 hours of the last one
+
+SAFETY = ["Rug check", "Dev watch", "LP lock", "Holders", "Sell test"]
+VOTES = ["Momentum", "Volume", "Fresh flow", "Buyers", "Insiders"]
+AGENTS = SAFETY + VOTES
+OFF = ["Smart money", "Whale wallets", "KOL posts"]   # need paid data; not used in v1
+
+
+def in_universe(p):
+    return (p["age_h"] <= MAX_AGE_H and p["liq"] >= MIN_LIQ and p["vol"]["h1"] >= MIN_VOL_H1
+            and p["quote"] in QUOTES and p["price"] > 0)
+
+
+def _known(rc, pool):
+    ka = (rc or {}).get("knownAccounts") or {}
+    skip = {k for k, v in ka.items() if (v or {}).get("type") in ("AMM", "LOCKER")}
+    skip.add(pool)
+    for m in (rc or {}).get("markets") or []:
+        for key in ("pubkey", "liquidityAAccount", "liquidityBAccount"):
+            if m.get(key):
+                skip.add(m[key])
+    return skip
+
+
+def top10_pct(rc, pool):
+    """Share of supply held by the 10 largest wallets that aren't pools or lockers. None if RugCheck has no holders yet."""
+    th = (rc or {}).get("topHolders") or []
+    if not th or not (rc or {}).get("totalHolders"):
+        return None
+    skip = _known(rc, pool)
+    real = [h for h in th if h.get("owner") not in skip and h.get("address") not in skip]
+    return round(sum(float(h.get("pct") or 0) for h in real[:10]), 2)
+
+
+def lp_locked(rc, pool):
+    """(pct locked or burned, 'pool' if RugCheck lists this exact pool else 'best listed')."""
+    ms = (rc or {}).get("markets") or []
+    for m in ms:
+        if m.get("pubkey") == pool:
+            return float((m.get("lp") or {}).get("lpLockedPct") or 0), "pool"
+    if ms:
+        return max(float((m.get("lp") or {}).get("lpLockedPct") or 0) for m in ms), "best listed"
+    return None, None
+
+
+def safety(p, rc, rt100=None):
+    """The five safety checks. rt100 is the $100 round-trip quote result (None = not run yet)."""
+    out = []
+    if not rc:
+        out.append({"agent": "Rug check", "ok": False, "why": "no RugCheck report"})
+    else:
+        danger = [r.get("name") for r in rc.get("risks") or [] if r.get("level") == "danger"]
+        bad = danger + (["marked rugged"] if rc.get("rugged") else [])
+        out.append({"agent": "Rug check", "ok": not bad, "why": ", ".join(bad) if bad else "no danger flags"})
+    if rc:
+        auth = [n for n, k in (("mint authority on", "mintAuthority"), ("freeze authority on", "freezeAuthority")) if rc.get(k)]
+        out.append({"agent": "Dev watch", "ok": not auth, "why": ", ".join(auth) if auth else "can't mint or freeze"})
+        pct, src = lp_locked(rc, p["pool"])
+        out.append({"agent": "LP lock", "ok": pct is not None and pct >= MIN_LP_LOCKED,
+                    "why": "LP lock unknown" if pct is None else f"{pct:.0f}% locked ({src})"})
+        t10 = top10_pct(rc, p["pool"])
+        out.append({"agent": "Holders", "ok": t10 is not None and t10 <= MAX_TOP10,
+                    "why": "holder data not in yet" if t10 is None else f"top 10 hold {t10:.0f}%", "value": t10})
+    else:
+        out += [{"agent": a, "ok": False, "why": "no report"} for a in ("Dev watch", "LP lock", "Holders")]
+    if rt100 is None:
+        out.append({"agent": "Sell test", "ok": None, "why": "not run"})
+    elif rt100.get("error"):
+        out.append({"agent": "Sell test", "ok": False, "why": rt100["error"]})
+    else:
+        c = rt100["cost"]
+        out.append({"agent": "Sell test", "ok": c <= MAX_RT_COST, "why": f"$100 round trip costs {c * 100:.1f}%", "value": c})
+    return out
+
+
+def votes(p, rc):
+    m15 = p["m15"]
+    ins = sum(float(h.get("pct") or 0) for h in (rc or {}).get("topHolders") or [] if h.get("insider"))
+    v = [
+        ("Momentum", p["chg"]["m5"] > 0 and 0 < p["chg"]["h1"] < 300,
+         f"5m {p['chg']['m5']:+.1f}%, 1h {p['chg']['h1']:+.1f}%"),
+        ("Volume", p["vol"]["h1"] >= 2 * p["liq"], f"1h volume {p['vol']['h1'] / max(p['liq'], 1):.1f}x liquidity"),
+        ("Fresh flow", p["vol"]["m5"] >= 0.7 * p["vol"]["h1"] / 12,
+         f"last 5m volume {p['vol']['m5'] / max(p['vol']['h1'] / 12, 1):.2f}x the hour's pace"),
+        ("Buyers", m15["buyers"] >= 10 and m15["buyers"] >= 1.1 * m15["sellers"],
+         f"15m {m15['buyers']} buyers vs {m15['sellers']} sellers"),
+        ("Insiders", rc is not None and ins < 10, f"insider wallets hold {ins:.1f}%"),
+    ]
+    return [{"agent": a, "ok": bool(ok), "why": why} for a, ok, why in v]
+
+
+def consensus(vs):
+    return round(sum(1 for v in vs if v["ok"]) / len(vs), 2)
+
+
+def eligible(c):
+    return all(x["ok"] for x in c["safety"])
+
+
+def decide(cands, now_ts, last_pick):
+    """cands: [{pool, safety, votes, consensus, p}]. last_pick: {pool: ts}. Returns (wheel_pick, random_pick).
+    The random pick happens only when the wheel picks (same timing), chosen evenly among all coins that passed
+    the five safety checks, so it tests whether the votes add anything beyond safety."""
+    ok = [c for c in cands if eligible(c) and (c["pool"] not in last_pick or now_ts - last_pick[c["pool"]] >= COOLDOWN_H * 3600)]
+    buys = [c for c in ok if c["consensus"] >= VOTE_NEED]
+    if not buys:
+        return None, None
+    wheel = max(buys, key=lambda c: (c["consensus"], c["p"]["vol"]["h1"] / max(c["p"]["liq"], 1)))
+    rnd = random.Random(int(now_ts)).choice(sorted(ok, key=lambda c: c["pool"]))
+    return wheel, rnd
