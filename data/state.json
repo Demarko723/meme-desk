@@ -1,9 +1,10 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 1,
+ "scans": 2,
  "last_pick": {
-  "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797530439.7237344
+  "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797530439.7237344,
+  "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007
  },
  "log": [
   {
@@ -96,14 +97,112 @@
    "name": "CSM / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "MSANTA / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "INU / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "SSPS / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "TWO / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "SLEEPCAT / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "POLYGRAPH / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BLOCK",
+   "name": "PUMPERS / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "BUY",
+   "name": "TENEO / SOL",
+   "why": "votes 0.8 \u00b7 5m +1.1%, 1h +8.7%; 1h volume 7.7x liquidity; last 5m volume 0.95x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T18:26:34Z",
+   "kind": "RANDOM",
+   "name": "XPAY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:27:04Z",
+   "kind": "SELL",
+   "name": "CSM / SOL",
+   "why": "time after 20 min",
+   "value": -0.0008
   }
  ],
  "daily": {
   "2026-12-17": {
-   "scans": 1,
-   "checked": 12,
-   "eligible": 5,
-   "wheel": 1
+   "scans": 2,
+   "checked": 24,
+   "eligible": 9,
+   "wheel": 2
   }
  },
  "last_errors": []
