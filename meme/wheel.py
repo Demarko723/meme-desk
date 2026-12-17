@@ -37,8 +37,11 @@ def _known(rc, pool):
     skip.add(pool)
     for m in (rc or {}).get("markets") or []:
         for key in ("pubkey", "liquidityAAccount", "liquidityBAccount"):
-            if m.get(key):
-                skip.add(m[key])
+            v = m.get(key)
+            if isinstance(v, str):
+                skip.add(v)
+            elif isinstance(v, dict):          # token account objects: the pool's vault and its owner
+                skip.update(x for x in (v.get("pubkey"), v.get("address"), v.get("owner")) if isinstance(x, str))
     return skip
 
 

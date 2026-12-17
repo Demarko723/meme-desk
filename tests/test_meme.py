@@ -18,7 +18,8 @@ def pool(**kw):
 def report(**kw):
     r = {"risks": [], "rugged": False, "mintAuthority": None, "freezeAuthority": None, "totalHolders": 900,
          "knownAccounts": {"AmmOwner": {"type": "AMM"}, "LockOwner": {"type": "LOCKER"}},
-         "markets": [{"pubkey": POOL, "lp": {"lpLockedPct": 100}}],
+         "markets": [{"pubkey": POOL, "lp": {"lpLockedPct": 100},
+                      "liquidityAAccount": {"owner": "VaultOwner", "amount": 1}, "liquidityBAccount": "VaultB"}],
          "topHolders": [{"owner": "AmmOwner", "address": "a0", "pct": 20.0, "insider": False},
                         {"owner": "LockOwner", "address": "a1", "pct": 15.0, "insider": False}]
                        + [{"owner": f"w{i}", "address": f"x{i}", "pct": 2.0, "insider": i == 0} for i in range(12)]}
@@ -31,6 +32,9 @@ class Wheel(unittest.TestCase):
         s = wheel.safety(pool(), report(), {"usd": 100, "cost": 0.02})
         self.assertTrue(all(x["ok"] for x in s), s)
         self.assertEqual(wheel.top10_pct(report(), POOL), 20.0)      # pools and lockers excluded
+        rc = report()
+        rc["topHolders"] = [{"owner": "VaultOwner", "address": "v", "pct": 40.0}] + rc["topHolders"]
+        self.assertEqual(wheel.top10_pct(rc, POOL), 20.0)            # the pool's vault (a dict account) excluded too
 
     def test_each_safety_failure(self):
         cases = [
