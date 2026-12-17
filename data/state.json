@@ -1,11 +1,12 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 3,
+ "scans": 4,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797530439.7237344,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
-  "1CYCMbkxfTPMggiD5cEZZeu6Lu8vH2AYiBDTrqsqnvN": 1797533598.1676352
+  "1CYCMbkxfTPMggiD5cEZZeu6Lu8vH2AYiBDTrqsqnvN": 1797533598.1676352,
+  "37mztgkhN8MnR3hjXYuVLaXQht6AxrnpMgRkHZiNcTQY": 1797536710.8584442
  },
  "log": [
   {
@@ -294,14 +295,112 @@
    "name": "TENEO / SOL",
    "why": "time after 20 min",
    "value": 0.0393
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "AssCoin / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "AssCoin / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "GEN / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "AssCoin / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "SAKURA / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BLOCK",
+   "name": "G20 / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "BUY",
+   "name": "XPAY / SOL",
+   "why": "votes 0.8 \u00b7 5m +2.7%, 1h +12.5%; 1h volume 8.1x liquidity; last 5m volume 0.93x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T19:45:10Z",
+   "kind": "RANDOM",
+   "name": "XPAY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T19:45:42Z",
+   "kind": "SELL",
+   "name": "VAR / SOL",
+   "why": "time after 20 min",
+   "value": -0.0014
   }
  ],
  "daily": {
   "2026-12-17": {
-   "scans": 3,
-   "checked": 36,
-   "eligible": 14,
-   "wheel": 3
+   "scans": 4,
+   "checked": 48,
+   "eligible": 19,
+   "wheel": 4
   }
  },
  "last_errors": []
