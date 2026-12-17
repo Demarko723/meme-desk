@@ -1,0 +1,110 @@
+{
+ "rules": "v1",
+ "started": "2026-12-17T18:00:39Z",
+ "scans": 1,
+ "last_pick": {
+  "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797530439.7237344
+ },
+ "log": [
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "JJAEMU / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "GWEI / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "eepy / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "\u5584\u7ef5\u7ef5 / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "Baldwin / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BLOCK",
+   "name": "SLEEPCAT / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "another coin scored higher",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "another coin scored higher",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "BUY",
+   "name": "CSM / SOL",
+   "why": "votes 1.0 \u00b7 5m +1.9%, 1h +22.4%; 1h volume 8.3x liquidity; last 5m volume 1.13x the hour's pace; 15m 231 buyers vs 115 sellers; insi",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-17T18:00:39Z",
+   "kind": "RANDOM",
+   "name": "CSM / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  }
+ ],
+ "daily": {
+  "2026-12-17": {
+   "scans": 1,
+   "checked": 12,
+   "eligible": 5,
+   "wheel": 1
+  }
+ },
+ "last_errors": []
+}
