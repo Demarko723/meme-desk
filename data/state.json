@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 77,
+ "scans": 78,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -18,97 +18,6 @@
   "Fes9n1myNZ9c275DJSeq5bD3WrGFAwy8Z3j2a2o7eEgZ": 1797577070.6823575
  },
  "log": [
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "BLOCK",
-   "name": "TASKR / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "BLOCK",
-   "name": "GEN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "BLOCK",
-   "name": "\u56de\u9996\u7f8a / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "BLOCK",
-   "name": "NETWORK / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "BLOCK",
-   "name": "BITTY / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "BLOCK",
-   "name": "ROLL / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:52:55Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T05:53:15Z",
-   "kind": "SELL",
-   "name": "TENEO / SOL",
-   "why": "time after 20 min",
-   "value": 0.0706
-  },
-  {
-   "ts": "2026-12-18T06:02:11Z",
-   "kind": "BLOCK",
-   "name": "GTFS / SOL",
-   "why": "LP lock: RugCheck doesn't list this pool",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:02:11Z",
-   "kind": "BLOCK",
-   "name": "\u5bae\u767e\u842c / SOL",
-   "why": "Rug check: no RugCheck report",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:02:11Z",
-   "kind": "BLOCK",
-   "name": "DOOMSDAY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:02:11Z",
-   "kind": "BLOCK",
-   "name": "TASKR / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:02:11Z",
-   "kind": "BLOCK",
-   "name": "SAKURA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-18T06:02:11Z",
    "kind": "BLOCK",
@@ -1417,6 +1326,97 @@
    "name": "TENEO / SOL",
    "why": "time after 20 min",
    "value": 0.0178
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "GTFS / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "GTFS / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "DONUT / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "DONUT / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "SAN / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "BLOCK",
+   "name": "ARUNIKA / SOL",
+   "why": "Sell test: $100 round trip costs 6.1%",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:32:07Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T09:32:32Z",
+   "kind": "SELL",
+   "name": "VAR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0597
   }
  ],
  "daily": {
@@ -1427,9 +1427,9 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 54,
-   "checked": 630,
-   "eligible": 118,
+   "scans": 55,
+   "checked": 642,
+   "eligible": 123,
    "wheel": 14
   }
  },
