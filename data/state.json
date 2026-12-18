@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 74,
+ "scans": 75,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -11,104 +11,13 @@
   "8QKrvxp4t9auW3gH6jJBcsajCSsvgcNgeaVNAtEJu3bi": 1797556021.4980092,
   "GL2WNFyD1Uf3UjjCCcqPmzHRaAsFQEBuvdVntupeM6xk": 1797572623.141904,
   "HhN1pADs9BAcDfttwcUdtW4Vx8KMnMzousm7LzKiWsbQ": 1797584080.8604083,
-  "6Pqg6b1BkrzqCc3AT6RqrxzzrNoB6axWSVjNppSJPPrc": 1797570960.9007514,
+  "6Pqg6b1BkrzqCc3AT6RqrxzzrNoB6axWSVjNppSJPPrc": 1797584654.142821,
   "As6mJH7jT89ysLYbbSrqYRj4yb9Lmbv58JYKmqnn68kc": 1797573731.7040527,
   "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT": 1797574842.6612103,
   "D5Pd1MmzDCjb6QsG5zL8JtfVzYkeiVRATy8oDgiPjg6X": 1797575960.8933752,
   "Fes9n1myNZ9c275DJSeq5bD3WrGFAwy8Z3j2a2o7eEgZ": 1797577070.6823575
  },
  "log": [
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "BLOCK",
-   "name": "GEN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "BLOCK",
-   "name": "Zerocoin / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "BLOCK",
-   "name": "ZEROCOIN / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "BLOCK",
-   "name": "moin / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "BLOCK",
-   "name": "psyopcat / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "BUY",
-   "name": "TENEO / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.2%, 1h +10.2%; 1h volume 8.7x liquidity; last 5m volume 0.85x the hour's pace; 15m 192 buyers vs 149 sellers; insi",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-18T05:25:14Z",
-   "kind": "RANDOM",
-   "name": "TENEO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:34:28Z",
-   "kind": "BLOCK",
-   "name": "GTFS / SOL",
-   "why": "LP lock: RugCheck doesn't list this pool",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:34:28Z",
-   "kind": "BLOCK",
-   "name": "\u5bae\u767e\u842c / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:34:28Z",
-   "kind": "BLOCK",
-   "name": "\u5bae\u767e\u842c / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:34:28Z",
-   "kind": "BLOCK",
-   "name": "DOOMSDAY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:34:28Z",
-   "kind": "BLOCK",
-   "name": "SAKURA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T05:34:28Z",
-   "kind": "BLOCK",
-   "name": "GEN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-18T05:34:28Z",
    "kind": "BLOCK",
@@ -1417,6 +1326,97 @@
    "name": "VAR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "GTFS / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "E / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "REDIRECT / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "GTFS / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "E / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "Christmas / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "GiGi / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BLOCK",
+   "name": "Mei / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "BUY",
+   "name": "VAR / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 8.5x liquidity; last 5m volume 0.82x the hour's pace; 15m 198 buyers vs 162 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T09:04:14Z",
+   "kind": "RANDOM",
+   "name": "CSM / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1427,10 +1427,10 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 51,
-   "checked": 594,
-   "eligible": 108,
-   "wheel": 13
+   "scans": 52,
+   "checked": 606,
+   "eligible": 111,
+   "wheel": 14
   }
  },
  "last_errors": []
