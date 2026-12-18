@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 82,
+ "scans": 83,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -18,97 +18,6 @@
   "Fes9n1myNZ9c275DJSeq5bD3WrGFAwy8Z3j2a2o7eEgZ": 1797587432.080519
  },
  "log": [
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "BLOCK",
-   "name": "\u65fa\u67f4 / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "BLOCK",
-   "name": "Chargers / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "BLOCK",
-   "name": "LENS / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "BLOCK",
-   "name": "e/opt / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "PASS",
-   "name": "pixel / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "BLOCK",
-   "name": "Christmas / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "BUY",
-   "name": "XPAY / SOL",
-   "why": "votes 0.8 \u00b7 5m +1.9%, 1h +10.9%; 1h volume 8.8x liquidity; last 5m volume 0.88x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T06:39:20Z",
-   "kind": "RANDOM",
-   "name": "XPAY / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:48:36Z",
-   "kind": "BLOCK",
-   "name": "\u65fa\u67f4 / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:48:36Z",
-   "kind": "BLOCK",
-   "name": "\u65fa\u67f4 / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:48:36Z",
-   "kind": "BLOCK",
-   "name": "ANIME / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T06:48:36Z",
-   "kind": "BLOCK",
-   "name": "LENS / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
   {
    "ts": "2026-12-18T06:48:36Z",
    "kind": "BLOCK",
@@ -1417,6 +1326,97 @@
    "name": "XPAY / SOL",
    "why": "time after 20 min",
    "value": 0.079
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "GTFS / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "SECRETWAR / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "CatFi / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "Donut / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "QUTA / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "DOC / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "CONSO / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "QUTA / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "DONUT / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "Donut / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "CHADMAS / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:08Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "Rug check: no RugCheck report",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T10:18:26Z",
+   "kind": "SELL",
+   "name": "FOLIO / SOL",
+   "why": "time after 20 min",
+   "value": 0.0309
   }
  ],
  "daily": {
@@ -1427,13 +1427,11 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 59,
-   "checked": 690,
+   "scans": 60,
+   "checked": 702,
    "eligible": 134,
    "wheel": 16
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
