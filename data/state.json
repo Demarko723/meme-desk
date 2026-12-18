@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 117,
+ "scans": 118,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -27,90 +27,6 @@
   "DwnYfTZyGfyVrpEEdE6FBvMfypQypcUM8oLEXihXqVG7": 1797608015.1329296
  },
  "log": [
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "BLOCK",
-   "name": "ASTRA 6.3 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "BLOCK",
-   "name": "Stella / SOL",
-   "why": "Rug check: Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "BLOCK",
-   "name": "TENEO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "PASS",
-   "name": "EARTH / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "BLOCK",
-   "name": "BALL / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "BLOCK",
-   "name": "Epstein / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "BLOCK",
-   "name": "100X / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:14:53Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T13:15:13Z",
-   "kind": "SELL",
-   "name": "ABTC / SOL",
-   "why": "trail after 9 min",
-   "value": 0.1794
-  },
-  {
-   "ts": "2026-12-18T13:24:08Z",
-   "kind": "BLOCK",
-   "name": "BYTE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:24:08Z",
-   "kind": "BLOCK",
-   "name": "Donut / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-18T13:24:08Z",
    "kind": "BLOCK",
@@ -1426,6 +1342,90 @@
    "name": "ABTC / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "BYTE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "Capybara / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "ZELDA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "TENEO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "ANON / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "AnTT / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "kiti / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "BLOCK",
+   "name": "KAISIN / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "PASS",
+   "name": "EARTH / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T15:42:49Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1436,9 +1436,9 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 94,
-   "checked": 1110,
-   "eligible": 238,
+   "scans": 95,
+   "checked": 1122,
+   "eligible": 242,
    "wheel": 30
   }
  },
