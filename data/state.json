@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 134,
+ "scans": 135,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "1CYCMbkxfTPMggiD5cEZZeu6Lu8vH2AYiBDTrqsqnvN": 1797549397.2488286,
@@ -33,90 +33,6 @@
   "iDfj7uXfGxRMf63ZnQatWdHAJexrBPoU9QtbeE1PpSu": 1797628117.795832
  },
  "log": [
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "BLOCK",
-   "name": "BYTE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "BLOCK",
-   "name": "Pampuh / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "BLOCK",
-   "name": "Friday / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "BLOCK",
-   "name": "MULTIPOOL / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "BLOCK",
-   "name": "MULTIPOOL / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "PASS",
-   "name": "ABTC / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "PASS",
-   "name": "EARTH / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "PASS",
-   "name": "CHADMAS / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-18T16:01:21Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T16:10:38Z",
-   "kind": "BLOCK",
-   "name": "ZELDA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T16:10:38Z",
-   "kind": "BLOCK",
-   "name": "MULTIPOOL / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-18T16:10:38Z",
    "kind": "BLOCK",
@@ -1432,6 +1348,90 @@
    "name": "USCIT / SOL",
    "why": "trail after 12 min",
    "value": 0.1518
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "\u6881\u6770\u8d22 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "GEN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "IRS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "ANON / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "PASS",
+   "name": "BAWK / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "WALTER / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "PASS",
+   "name": "CLANKER / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "TRD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "BLOCK",
+   "name": "AI / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "PASS",
+   "name": "USCIT / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T21:45:57Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1442,9 +1442,9 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 111,
-   "checked": 1313,
-   "eligible": 320,
+   "scans": 112,
+   "checked": 1325,
+   "eligible": 325,
    "wheel": 41
   }
  },
