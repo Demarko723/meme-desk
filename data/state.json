@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 43,
+ "scans": 44,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -12,83 +12,6 @@
   "GL2WNFyD1Uf3UjjCCcqPmzHRaAsFQEBuvdVntupeM6xk": 1797562118.574132
  },
  "log": [
-  {
-   "ts": "2026-12-18T00:21:05Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "Ollie / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "GEN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "ARTEX / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "Worgl / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "\ud83e\udd1d / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "\ud83e\udd1d / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "EDGE / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "EDGE / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "BLOCK",
-   "name": "Ollie / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T00:30:14Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-18T00:30:14Z",
    "kind": "PASS",
@@ -1411,6 +1334,83 @@
    "name": "COLOSSE / SOL",
    "why": "Rug check: RugCheck hasn't indexed it yet",
    "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "BYTE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "X Money / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "Santadia / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "PARW / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "PARW / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "KATAKANA / SOL",
+   "why": "Holders: top 10 hold 43%",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "PARW / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "BLOCK",
+   "name": "SAKURA / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T03:07:04Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1421,9 +1421,9 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 20,
-   "checked": 223,
-   "eligible": 36,
+   "scans": 21,
+   "checked": 234,
+   "eligible": 39,
    "wheel": 4
   }
  },
