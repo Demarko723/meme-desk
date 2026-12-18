@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 100,
+ "scans": 101,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -22,90 +22,6 @@
   "EMjbuimTa6MWjnHdWULT7UXh63NMnjHZX5MjUshzYZTm": 1797598008.713791
  },
  "log": [
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "PASS",
-   "name": "CHADMAS / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "PEERSWAP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "X Money / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T10:46:00Z",
-   "kind": "BLOCK",
-   "name": "TASKR / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:46:00Z",
-   "kind": "BLOCK",
-   "name": "CONSO / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:46:00Z",
-   "kind": "BLOCK",
-   "name": "PEERSWAP / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:46:00Z",
-   "kind": "BLOCK",
-   "name": "PEERSWAP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:46:00Z",
-   "kind": "BLOCK",
-   "name": "SECRETWAR / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:46:00Z",
-   "kind": "BLOCK",
-   "name": "BYTE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-18T10:46:00Z",
    "kind": "PASS",
@@ -1421,6 +1337,90 @@
    "name": "EARTH / SOL",
    "why": "time after 20 min",
    "value": -0.1249
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "BYTE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "Candle / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "ASS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "BALL / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "ASTRA 6.3 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "NFT / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "NFT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "Epstein / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "TENEO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "BLOCK",
+   "name": "GRINCH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "PASS",
+   "name": "EARTH / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T13:05:38Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1431,9 +1431,9 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 77,
-   "checked": 906,
-   "eligible": 191,
+   "scans": 78,
+   "checked": 918,
+   "eligible": 193,
    "wheel": 24
   }
  },
