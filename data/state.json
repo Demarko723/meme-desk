@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 99,
+ "scans": 100,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -22,97 +22,6 @@
   "EMjbuimTa6MWjnHdWULT7UXh63NMnjHZX5MjUshzYZTm": 1797598008.713791
  },
  "log": [
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "BLOCK",
-   "name": "SECRETWAR / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "BLOCK",
-   "name": "X Money / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "BLOCK",
-   "name": "PEERSWAP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "BUY",
-   "name": "CHADMAS / SOL",
-   "why": "votes 0.8 \u00b7 1h volume 11.2x liquidity; last 5m volume 1.54x the hour's pace; 15m 1592 buyers vs 408 sellers; insider wallets hold 0.",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T10:27:21Z",
-   "kind": "RANDOM",
-   "name": "CHADMAS / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "DOC / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "CatFi / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "QUTA / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "CONSO / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "PEERSWAP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T10:36:37Z",
-   "kind": "BLOCK",
-   "name": "SECRETWAR / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
   {
    "ts": "2026-12-18T10:36:37Z",
    "kind": "PASS",
@@ -1421,6 +1330,97 @@
    "name": "FOLIO / SOL",
    "why": "time after 20 min",
    "value": 0.0396
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "BYTE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "CatFi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "Candle / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "KABO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "BALL / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "Epstein / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "ARLO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "ASTRA 6.3 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "BLOCK",
+   "name": "EARTH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "PASS",
+   "name": "EARTH / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-18T12:56:21Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-18T12:56:43Z",
+   "kind": "SELL",
+   "name": "EARTH / SOL",
+   "why": "time after 20 min",
+   "value": -0.1249
   }
  ],
  "daily": {
@@ -1431,9 +1431,9 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 76,
-   "checked": 894,
-   "eligible": 188,
+   "scans": 77,
+   "checked": 906,
+   "eligible": 191,
    "wheel": 24
   }
  },
