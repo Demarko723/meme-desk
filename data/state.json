@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 119,
+ "scans": 120,
  "last_pick": {
   "4ssjaCuPBRShpZC3T3NPTqn42HeXKUomCW9X8n8mm5Hw": 1797548846.0731423,
   "7RWsYMGumYm9UCSV3VpBLqZf98usFRsMBGdnbTAMFDT": 1797531994.943007,
@@ -27,83 +27,6 @@
   "DwnYfTZyGfyVrpEEdE6FBvMfypQypcUM8oLEXihXqVG7": 1797608015.1329296
  },
  "log": [
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "BLOCK",
-   "name": "AVENGERS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "BLOCK",
-   "name": "Epstein / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "BLOCK",
-   "name": "Loom / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "BLOCK",
-   "name": "KUMAMON / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "PASS",
-   "name": "EARTH / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T13:33:20Z",
-   "kind": "PASS",
-   "name": "ABTC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-18T13:42:32Z",
-   "kind": "BLOCK",
-   "name": "BALL / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:42:32Z",
-   "kind": "BLOCK",
-   "name": "ASTRA 6.3 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-18T13:42:32Z",
-   "kind": "BLOCK",
-   "name": "SoraJiro / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-18T13:42:32Z",
    "kind": "BLOCK",
@@ -1426,6 +1349,83 @@
    "name": "TENEO / SOL",
    "why": "time after 20 min",
    "value": 0.0284
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "BLOCK",
+   "name": "ZELDA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "BLOCK",
+   "name": "BYTE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "BLOCK",
+   "name": "Pampuh / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "BLOCK",
+   "name": "Friday / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "BLOCK",
+   "name": "MULTIPOOL / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "BLOCK",
+   "name": "MULTIPOOL / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "PASS",
+   "name": "ABTC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "PASS",
+   "name": "EARTH / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "PASS",
+   "name": "CHADMAS / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-18T16:01:21Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1436,11 +1436,15 @@
    "wheel": 10
   },
   "2026-12-18": {
-   "scans": 96,
-   "checked": 1134,
-   "eligible": 248,
+   "scans": 97,
+   "checked": 1145,
+   "eligible": 253,
    "wheel": 31
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429",
+  "gt HTTP 429",
+  "gt HTTP 429"
+ ]
 }
