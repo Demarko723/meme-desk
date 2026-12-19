@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 173,
+ "scans": 174,
  "last_pick": {
   "GL2WNFyD1Uf3UjjCCcqPmzHRaAsFQEBuvdVntupeM6xk": 1797572623.141904,
   "HhN1pADs9BAcDfttwcUdtW4Vx8KMnMzousm7LzKiWsbQ": 1797595221.682408,
@@ -36,100 +36,10 @@
   "3u2inGYK8YGJkSrnMKfrbYWrCyFYnN2px9TbqU5YJBRB": 1797644880.0309916,
   "7zbGmsZg5zBf1Cz51pjpGSgGQXWXHy1Ro48X6HLnLtnR": 1797645989.5316234,
   "6kZR4MQv9uJFt6QwscJ9FrEjKRsADNiVWdszGuu8NuDi": 1797647100.2442935,
-  "6QTyCcqGE2Gtdeg1H962W9JLTps7tunVchQx32YXKCZ": 1797648772.2349076
+  "6QTyCcqGE2Gtdeg1H962W9JLTps7tunVchQx32YXKCZ": 1797648772.2349076,
+  "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od": 1797652152.1960375
  },
  "log": [
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "\u6881\u6770\u8d22 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "Shonen / SOL",
-   "why": "Rug check: Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "ANT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "TRD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "GEN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "TRD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "Clavicular / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "Clavicular / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "Shonen / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "TRD / SOL",
-   "why": "Rug check: Creator history of rugged tokens",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BLOCK",
-   "name": "Clavicul / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.3%, 1h +1.4%; 1h volume 11.8x liquidity; last 5m volume 11.60x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-19T01:29:27Z",
-   "kind": "RANDOM",
-   "name": "USFF / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-19T01:38:41Z",
    "kind": "PASS",
@@ -1438,6 +1348,97 @@
    "name": "USFF / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "Google / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "WBTC / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "Marvin / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "GEMINI HEL / SOL",
+   "why": "Rug check: Symbol Mismatch",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "SCHRO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "MERSE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "SANTAHAT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "\u6076\u9b54\u5c0f\u732b / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "SACK / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BLOCK",
+   "name": "CLAVICULAR / SOL",
+   "why": "Rug check: Creator history of rugged tokens",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "BUY",
+   "name": "Santa / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 10.0x liquidity; last 5m volume 1.81x the hour's pace; 15m 1007 buyers vs 709 sellers; insider wallets hold 0.",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-19T03:49:12Z",
+   "kind": "RANDOM",
+   "name": "Santa / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1454,10 +1455,10 @@
    "wheel": 49
   },
   "2026-12-19": {
-   "scans": 24,
-   "checked": 288,
-   "eligible": 91,
-   "wheel": 13
+   "scans": 25,
+   "checked": 300,
+   "eligible": 93,
+   "wheel": 14
   }
  },
  "last_errors": []
