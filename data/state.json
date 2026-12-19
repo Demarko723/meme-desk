@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 264,
+ "scans": 265,
  "last_pick": {
   "HcP5ucKkfDVDjM1RVyeXVBxfrHhr5K7XtqmhUbqeiXbS": 1797634807.946857,
   "GjmeZbzmihRNDQ1rHCGqMwFjurTwxau71MxUCigcLhYe": 1797638142.1078074,
@@ -45,97 +45,6 @@
   "9T7G5SxPT6WG4WDQraCBD8SLArvvpNAvvV45JXpQq1hj": 1797701012.1297722
  },
  "log": [
-  {
-   "ts": "2026-12-19T15:23:22Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-19T15:23:22Z",
-   "kind": "BLOCK",
-   "name": "XPAY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:23:22Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-19T15:23:22Z",
-   "kind": "BUY",
-   "name": "TAYA / SOL",
-   "why": "votes 1.0 \u00b7 5m +31.9%, 1h +131.5%; 1h volume 11.6x liquidity; last 5m volume 1.95x the hour's pace; 15m 570 buyers vs 286 sellers; i",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-19T15:23:22Z",
-   "kind": "RANDOM",
-   "name": "TAYA / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "PQAI / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "three / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "BANTHROPIC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "Merry Chri / SOL",
-   "why": "Rug check: Symbol Mismatch",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "PQAI / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "NR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "Banthropic / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T15:32:33Z",
-   "kind": "BLOCK",
-   "name": "XPAY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-19T15:32:33Z",
    "kind": "BLOCK",
@@ -1444,6 +1353,97 @@
    "name": "XPAY / SOL",
    "why": "time after 20 min",
    "value": 0.0104
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "\u6881\u6770\u8d22 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "WHOSRIGHT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "INUTILITY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "GEMINI HEL / SOL",
+   "why": "Rug check: Symbol Mismatch",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "GEN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "4 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "AI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "BLOCK",
+   "name": "DERP / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-19T17:51:13Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-19T17:51:36Z",
+   "kind": "SELL",
+   "name": "CSM / SOL",
+   "why": "time after 20 min",
+   "value": 0.044
   }
  ],
  "daily": {
@@ -1460,9 +1460,9 @@
    "wheel": 49
   },
   "2026-12-19": {
-   "scans": 115,
-   "checked": 1380,
-   "eligible": 387,
+   "scans": 116,
+   "checked": 1392,
+   "eligible": 391,
    "wheel": 50
   }
  },
