@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 277,
+ "scans": 278,
  "last_pick": {
   "HcP5ucKkfDVDjM1RVyeXVBxfrHhr5K7XtqmhUbqeiXbS": 1797634807.946857,
   "GjmeZbzmihRNDQ1rHCGqMwFjurTwxau71MxUCigcLhYe": 1797638142.1078074,
@@ -48,90 +48,6 @@
   "5jUWCq5Z7RZGXuP6xt5cpPvwYB1zXPJPoii5fiNL7Kts": 1797706019.2908416
  },
  "log": [
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "BLOCK",
-   "name": "GDSAT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "BLOCK",
-   "name": "AI / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "PASS",
-   "name": "RATTLE / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "BUY",
-   "name": "CSM / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.3%, 1h +4.4%; 1h volume 7.8x liquidity; last 5m volume 0.72x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-19T17:23:32Z",
-   "kind": "RANDOM",
-   "name": "RATTLE / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T17:32:46Z",
-   "kind": "BLOCK",
-   "name": "\u6881\u6770\u8d22 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T17:32:46Z",
-   "kind": "BLOCK",
-   "name": "WHOSRIGHT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T17:32:46Z",
-   "kind": "BLOCK",
-   "name": "GEMINI HEL / SOL",
-   "why": "Rug check: Symbol Mismatch",
-   "value": null
-  },
   {
    "ts": "2026-12-19T17:32:46Z",
    "kind": "BLOCK",
@@ -1447,6 +1363,90 @@
    "name": "GEMINI HEL / SOL",
    "why": "Rug check: Symbol Mismatch",
    "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "\ud835\udd4f / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "SixM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "FRONTROOMS / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "PASS",
+   "name": "INSTAR / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "CRAWLER / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "GEN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "PQAI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "PASS",
+   "name": "MISANTHROPIC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "BLOCK",
+   "name": "GEMINI HEL / SOL",
+   "why": "Rug check: Symbol Mismatch",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "PASS",
+   "name": "SixM / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T19:51:54Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1463,9 +1463,9 @@
    "wheel": 49
   },
   "2026-12-19": {
-   "scans": 128,
-   "checked": 1536,
-   "eligible": 418,
+   "scans": 129,
+   "checked": 1548,
+   "eligible": 423,
    "wheel": 53
   }
  },
