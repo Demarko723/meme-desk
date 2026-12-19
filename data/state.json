@@ -1,12 +1,11 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 255,
+ "scans": 256,
  "last_pick": {
   "HcP5ucKkfDVDjM1RVyeXVBxfrHhr5K7XtqmhUbqeiXbS": 1797634807.946857,
   "GjmeZbzmihRNDQ1rHCGqMwFjurTwxau71MxUCigcLhYe": 1797638142.1078074,
   "Hbu4tao6steVcbW9HFWESB9K4Bb6YFH4sqZFWik8bEwX": 1797644321.1133823,
-  "DShq6133yvQFkaCtNr4gEzb33o316zu74Cy7UiR8eUWq": 1797610792.390214,
   "CzeGwbV5nf8hUwFyUwqeqhgPMAjc9UhiWuN6xQCnzNja": 1797647653.5229483,
   "4c4E8AvMUxAiXuNTMYVfyGRHYUi2T4eEArcr1prwCT1B": 1797624786.2726908,
   "B9rhyFQMzRtcDAoTHUFbEt3YKQV3Nu3H8w1aoUkbjQob": 1797626997.2715497,
@@ -37,111 +36,13 @@
   "6wu1o5T26EA4oiLFEWfaZDSbkTQP4L37evpVoQH9DQ1V": 1797683787.729218,
   "EUZjF8rZhdWVNsUkJKsHVDQfN76xRp8YQDybvuGXXVac": 1797685457.9911742,
   "GsVhVz69sduARfKSzHRhq4fxuyVceRfdf5eBryQZgHxp": 1797686567.5981321,
-  "8NbytZ8XmmYrTmf4PVp9CBBS7SJtAcCuTMsZswqTyonh": 1797689921.4804037,
+  "8NbytZ8XmmYrTmf4PVp9CBBS7SJtAcCuTMsZswqTyonh": 1797697674.7868106,
   "DzaYLkFUani1Si4KATbsQf1aSj8X3k6tLKaPgnSUAUXW": 1797693802.41546,
   "3TBaxbZR2ALafSErCf7eczK9YkoVoh8kPvRJD9VUVMfi": 1797694905.2641993,
   "CzGu3WootvgmcWvABbeqPWydzrQNbBXw9mt8rW7SWKvX": 1797695457.4291327,
   "HTc9jEygqxw5gG2pE36s8ywz1zBZ7iJ8F6CNN1dPLgGQ": 1797696011.3882322
  },
  "log": [
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "CEIDEON / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "INUTILITY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "SuperGeorg / SOL",
-   "why": "Rug check: Symbol Mismatch",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "RENTR / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "\u5584\u7ef5\u7ef5 / SOL",
-   "why": "Rug check: Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "COMPUTE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "SHRINK / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "INUTILITY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "\u7965\u7ef5\u7ef5 / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:14Z",
-   "kind": "BLOCK",
-   "name": "CONCRETE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:00:32Z",
-   "kind": "SELL",
-   "name": "WHOSRIGHT / SOL",
-   "why": "stop after 13 min",
-   "value": -0.25
-  },
-  {
-   "ts": "2026-12-19T14:09:28Z",
-   "kind": "BLOCK",
-   "name": "Merry Chri / SOL",
-   "why": "Rug check: Symbol Mismatch",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:09:28Z",
-   "kind": "BLOCK",
-   "name": "\u559c\u7f8a\u7f8a / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-19T14:09:28Z",
-   "kind": "BLOCK",
-   "name": "CEIDEON / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
   {
    "ts": "2026-12-19T14:09:28Z",
    "kind": "BLOCK",
@@ -1443,6 +1344,104 @@
    "name": "Banthropic / SOL",
    "why": "trail after 2 min",
    "value": 0.377
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "\u6881\u6770\u8d22 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "Banthropic / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "Banthropic / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "NR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "PAWSED / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "BTDR / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "SOLCAT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BLOCK",
+   "name": "DJUNGELSKO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "BUY",
+   "name": "TENEO / SOL",
+   "why": "votes 0.8 \u00b7 5m +1.4%, 1h +11.4%; 1h volume 8.3x liquidity; 15m 222 buyers vs 96 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-19T16:27:54Z",
+   "kind": "RANDOM",
+   "name": "TENEO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-19T16:28:24Z",
+   "kind": "SELL",
+   "name": "FOLIO / SOL",
+   "why": "time after 20 min",
+   "value": 0.0003
   }
  ],
  "daily": {
@@ -1459,10 +1458,10 @@
    "wheel": 49
   },
   "2026-12-19": {
-   "scans": 106,
-   "checked": 1272,
-   "eligible": 352,
-   "wheel": 45
+   "scans": 107,
+   "checked": 1284,
+   "eligible": 356,
+   "wheel": 46
   }
  },
  "last_errors": []
