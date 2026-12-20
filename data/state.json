@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 395,
+ "scans": 396,
  "last_pick": {
   "GsVhVz69sduARfKSzHRhq4fxuyVceRfdf5eBryQZgHxp": 1797714355.0682185,
   "8NbytZ8XmmYrTmf4PVp9CBBS7SJtAcCuTMsZswqTyonh": 1797719361.0110152,
@@ -48,34 +48,6 @@
   "F2qdZ281Enuwj2nUgaxwpDBAsyhDqRTmLDridknhj4SL": 1797774335.6958125
  },
  "log": [
-  {
-   "ts": "2026-12-20T11:35:55Z",
-   "kind": "BLOCK",
-   "name": "Dariowa / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T11:35:55Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-20T11:35:55Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-20T11:35:55Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-20T11:35:55Z",
    "kind": "BUY",
@@ -1447,6 +1419,34 @@
    "name": "LP / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-20T14:03:59Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T14:03:59Z",
+   "kind": "BLOCK",
+   "name": "GUNGUN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T14:03:59Z",
+   "kind": "BLOCK",
+   "name": "INSTAR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T14:03:59Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, volume, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1469,9 +1469,9 @@
    "wheel": 71
   },
   "2026-12-20": {
-   "scans": 91,
-   "checked": 1091,
-   "eligible": 265,
+   "scans": 92,
+   "checked": 1095,
+   "eligible": 266,
    "wheel": 36
   }
  },
