@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 338,
+ "scans": 339,
  "last_pick": {
   "3u2inGYK8YGJkSrnMKfrbYWrCyFYnN2px9TbqU5YJBRB": 1797676028.5784209,
   "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od": 1797661579.7917972,
@@ -48,100 +48,10 @@
   "EEPewRCTsB5c5VfyWF7NnoACDegzVMDdTwNzqoTfe9K": 1797728255.5672176,
   "Am5jNfLHoDZu1ocKpUhAnPo11c1Lc7KogYkVcWH4oftM": 1797730483.0895524,
   "55F4usdxC8zzqiBhchUQHn1QParD6xToA6DaC8gjJ1z5": 1797732726.4986703,
-  "81B1yD52EQK8rovDDJ2jbpfCC8MH2Enmostgi7KZqjZX": 1797736607.76985
+  "81B1yD52EQK8rovDDJ2jbpfCC8MH2Enmostgi7KZqjZX": 1797736607.76985,
+  "BXpTEFs3FbQT5etf3GfEoUW5915gD5LHpnvQmZmK4p21": 1797743799.7764173
  },
  "log": [
-  {
-   "ts": "2026-12-20T02:39:50Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-20T02:39:50Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-20T02:40:13Z",
-   "kind": "SELL",
-   "name": "Claudn't / SOL",
-   "why": "trail after 20 min",
-   "value": 0.1341
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "\u6881\u6770\u8d22 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "LOLCOIN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "LOLCOIN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "LOLCOIN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "GUNGUN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "LOLCOIN / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "Crust / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "BLOCK",
-   "name": "GEMINI HEL / SOL",
-   "why": "Rug check: Symbol Mismatch",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "PASS",
-   "name": "SANTABALLS / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T02:49:04Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-20T02:49:04Z",
    "kind": "PASS",
@@ -1450,6 +1360,97 @@
    "name": "CSM / SOL",
    "why": "time after 20 min",
    "value": 0.067
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "SANTA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "USPR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "INSTAR / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "INSTAR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "GEMINI HEL / SOL",
+   "why": "Rug check: Symbol Mismatch",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "v / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "NOSAAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "BallTC / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "BUY",
+   "name": "XPAY / SOL",
+   "why": "votes 0.8 \u00b7 5m +1.4%, 1h +11.7%; 1h volume 7.8x liquidity; 15m 155 buyers vs 137 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-20T05:16:39Z",
+   "kind": "RANDOM",
+   "name": "XPAY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1472,10 +1473,10 @@
    "wheel": 71
   },
   "2026-12-20": {
-   "scans": 34,
-   "checked": 408,
-   "eligible": 117,
-   "wheel": 14
+   "scans": 35,
+   "checked": 420,
+   "eligible": 120,
+   "wheel": 15
   }
  },
  "last_errors": []
