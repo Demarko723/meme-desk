@@ -1,10 +1,9 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 319,
+ "scans": 320,
  "last_pick": {
   "CzeGwbV5nf8hUwFyUwqeqhgPMAjc9UhiWuN6xQCnzNja": 1797647653.5229483,
-  "3UM9StjGQgHpQ9RmxMYtt2C4EdtHMSXnKPeD7YX6LcnJ": 1797646543.3557925,
   "FKmNsFKaVA2wZnZxfWWyBBZP29Yc5sQeUNcyCMYCWDtE": 1797651035.4745214,
   "3u2inGYK8YGJkSrnMKfrbYWrCyFYnN2px9TbqU5YJBRB": 1797676028.5784209,
   "6kZR4MQv9uJFt6QwscJ9FrEjKRsADNiVWdszGuu8NuDi": 1797647100.2442935,
@@ -56,97 +55,6 @@
   "55F4usdxC8zzqiBhchUQHn1QParD6xToA6DaC8gjJ1z5": 1797732726.4986703
  },
  "log": [
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "SANTABALLS / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "XMASCOIN / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "GNOYD / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "DECLAUDE / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "OSTR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "PASS",
-   "name": "SANTANA / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "BUY",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.8%, 1h +12.2%; 1h volume 8.3x liquidity; 15m 138 buyers vs 98 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-20T00:01:50Z",
-   "kind": "RANDOM",
-   "name": "XMASCOIN / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T00:02:28Z",
-   "kind": "SELL",
-   "name": "CSM / SOL",
-   "why": "time after 20 min",
-   "value": 0.0655
-  },
-  {
-   "ts": "2026-12-20T00:11:03Z",
-   "kind": "BLOCK",
-   "name": "UGOS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T00:11:03Z",
-   "kind": "BLOCK",
-   "name": "\u6881\u6770\u8d22 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-20T00:11:03Z",
    "kind": "BLOCK",
@@ -1455,6 +1363,97 @@
    "name": "Claudn't / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "\u6881\u6770\u8d22 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "LOLCOIN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "TFD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "GUNGUN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "GEMINI HEL / SOL",
+   "why": "Rug check: Symbol Mismatch",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "LOLCOIN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "LOLCOIN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "LOLCOIN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "DECLAUDE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "BLOCK",
+   "name": "DECLAUDE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "PASS",
+   "name": "Claudn't / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-20T02:21:21Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-20T02:21:42Z",
+   "kind": "SELL",
+   "name": "CSM / SOL",
+   "why": "time after 20 min",
+   "value": 0.0565
   }
  ],
  "daily": {
@@ -1477,13 +1476,11 @@
    "wheel": 71
   },
   "2026-12-20": {
-   "scans": 15,
-   "checked": 180,
-   "eligible": 78,
+   "scans": 16,
+   "checked": 192,
+   "eligible": 80,
    "wheel": 11
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
