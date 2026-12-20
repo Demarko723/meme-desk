@@ -1,10 +1,9 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 435,
+ "scans": 436,
  "last_pick": {
   "8NbytZ8XmmYrTmf4PVp9CBBS7SJtAcCuTMsZswqTyonh": 1797719361.0110152,
-  "71KpoDJSnLEk5gc5J5xMCUdwN4JaEWnEh4wDkY5qjaiU": 1797718805.4388208,
   "9Qohqmc536KzTHcSkGSzaDbujwkq2B8HPgqdSKnyhCy6": 1797772666.7734528,
   "BgipFw4n815GdYPQr8RcRTAVS9TNAJcdN6PAqAQBvgDw": 1797720478.5814133,
   "3JkmvLkyMeapXB6gS1ud5VuiK3ci7pVSZ5ke8zvpfsJc": 1797721033.8081207,
@@ -46,83 +45,6 @@
   "CWx1sTWpgkKzLuHfBYo6zVYcq52LC2Z7QpuUdeYDc5SH": 1797803597.1880386
  },
  "log": [
-  {
-   "ts": "2026-12-20T19:20:35Z",
-   "kind": "BUY",
-   "name": "GPU / SOL",
-   "why": "votes 1.0 \u00b7 5m +5.4%, 1h +278.3%; 1h volume 11.6x liquidity; last 5m volume 2.21x the hour's pace; 15m 2239 buyers vs 1339 sellers; ",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-20T19:20:35Z",
-   "kind": "RANDOM",
-   "name": "GPU / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "INSTAR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "ELSE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "Steven / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "AgenC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "SI / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "BLOCK",
-   "name": "LACKER / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "PASS",
-   "name": "GPU / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-20T19:29:48Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "another coin scored higher",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-20T19:29:48Z",
    "kind": "PASS",
@@ -1445,6 +1367,83 @@
    "name": "VAR / SOL",
    "why": "time after 20 min",
    "value": 0.0339
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "BLOCK",
+   "name": "ELSE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "BLOCK",
+   "name": "HOOD / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "BLOCK",
+   "name": "GRANT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "BLOCK",
+   "name": "AgenC / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "BLOCK",
+   "name": "INSTAR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-20T22:20:57Z",
+   "kind": "PASS",
+   "name": "AMP / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-20T22:21:17Z",
+   "kind": "SELL",
+   "name": "SANTAMOUSE / SOL",
+   "why": "stop after 9 min",
+   "value": -0.25
   }
  ],
  "daily": {
@@ -1467,9 +1466,9 @@
    "wheel": 71
   },
   "2026-12-20": {
-   "scans": 131,
-   "checked": 1559,
-   "eligible": 423,
+   "scans": 132,
+   "checked": 1569,
+   "eligible": 427,
    "wheel": 58
   }
  },
