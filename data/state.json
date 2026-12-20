@@ -1,10 +1,9 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 346,
+ "scans": 347,
  "last_pick": {
   "3u2inGYK8YGJkSrnMKfrbYWrCyFYnN2px9TbqU5YJBRB": 1797676028.5784209,
-  "AZQvhqNywuGhxTsgbueptztncTQ3Q8FTWnMffwrCu6od": 1797661579.7917972,
   "DtgpqRVcqrwXiER3FRKDSqmHZ8vXjVxBNj7H1DHZdiVQ": 1797684338.6827543,
   "DTaJnAgJUEm2nkm1Sn19ULGp9WD5JmmyXLxJQrF1JTND": 1797681002.3103664,
   "Bi2WyVFEeEPVBB4fPKzuXKmLCXYMcMEoyDpBYYUKziga": 1797673817.4700127,
@@ -52,90 +51,6 @@
   "BXpTEFs3FbQT5etf3GfEoUW5915gD5LHpnvQmZmK4p21": 1797743799.7764173
  },
  "log": [
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "INSTAR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "NONCE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "SANTA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "INSTAR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "SOLANA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "INSTAR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "USPR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "GUNGUN / SOL",
-   "why": "Rug check: Creator history of rugged tokens",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "DOGEMAS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:02:53Z",
-   "kind": "BLOCK",
-   "name": "GEMINI HEL / SOL",
-   "why": "Rug check: Symbol Mismatch",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:12:06Z",
-   "kind": "BLOCK",
-   "name": "LOLCOIN / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T04:12:06Z",
-   "kind": "BLOCK",
-   "name": "NONCE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-20T04:12:06Z",
    "kind": "BLOCK",
@@ -1451,6 +1366,90 @@
    "name": "XPAY / SOL",
    "why": "votes 0.6 (no: momentum, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "USPR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "FIBONACCI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "SANTA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "FIBONACCI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "LAMPORT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "\u6d3b\u51fa\u4e2a\u7f8a / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "Vanta / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "RATTLE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "BLOCK",
+   "name": "GEMINI HEL / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, Symbol Mismatch, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-20T06:30:22Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
   }
  ],
  "daily": {
@@ -1473,9 +1472,9 @@
    "wheel": 71
   },
   "2026-12-20": {
-   "scans": 42,
-   "checked": 504,
-   "eligible": 139,
+   "scans": 43,
+   "checked": 516,
+   "eligible": 140,
    "wheel": 16
   }
  },
