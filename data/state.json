@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 463,
+ "scans": 464,
  "last_pick": {
   "9Qohqmc536KzTHcSkGSzaDbujwkq2B8HPgqdSKnyhCy6": 1797772666.7734528,
   "6GBj1xMoW2qubRtBaMoR3gDJUwyhHDrgseJzweRy6HVb": 1797756002.5983324,
@@ -38,111 +38,13 @@
   "9Z7iu2bBjKNRLFLwdCWtNhL2tHzfwi2yaPbMTyYWR1m6": 1797811358.8043745,
   "DARZfoKC5df9Qxvt75azYExWaFL3cdwvWfNFpEdK2tzV": 1797811910.7009196,
   "9wpWvzMwgWN6fXJACUXu7AAGYBRLRNqSu2VhZJHYThYG": 1797819664.7574613,
-  "BPpbk1Qmjn87RJBdBNYXg2hvuR86LydBnGdcMT34ge2": 1797813020.6610916,
+  "BPpbk1Qmjn87RJBdBNYXg2hvuR86LydBnGdcMT34ge2": 1797820773.1502285,
   "9zd11SQ69nGAoHr5qmGye9gxUquuWvtpTfCpvZjfbyhV": 1797816893.9731147,
   "qNboLpUxCiUMqkCWAagoyUL43u9LF3n4RhDs8ZyTTbk": 1797817447.2244372,
   "YQdjXfQEKem4mbpFZscxfPuBeNBxhu4ejnXYCbUZ8aF": 1797819109.7193997,
   "3EEzxPgc5z3Ezx1YmqmxYEko96hohke8DXpNQAq9qnTC": 1797820219.2039833
  },
  "log": [
-  {
-   "ts": "2026-12-21T00:11:50Z",
-   "kind": "BLOCK",
-   "name": "daughter / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:11:50Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T00:11:50Z",
-   "kind": "PASS",
-   "name": "Dariowa / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T00:11:50Z",
-   "kind": "PASS",
-   "name": "SCLAUDE / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T00:11:50Z",
-   "kind": "BUY",
-   "name": "PUMPMAS / SOL",
-   "why": "votes 1.0 \u00b7 5m +6.3%, 1h +143.5%; 1h volume 9.0x liquidity; last 5m volume 9.49x the hour's pace; 15m 609 buyers vs 92 sellers; insi",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-21T00:11:50Z",
-   "kind": "RANDOM",
-   "name": "PUMPMAS / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:12:22Z",
-   "kind": "SELL",
-   "name": "MISANTHROPIC / SOL",
-   "why": "trail after 4 min",
-   "value": 0.1727
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "BLOCK",
-   "name": "MONCHY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "BLOCK",
-   "name": "PINKY / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "BLOCK",
-   "name": "SCLAUDE / SOL",
-   "why": "Sell test: $100 round trip costs 8.5%",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "BLOCK",
-   "name": "daughter / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "BLOCK",
-   "name": "brrrrrr / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T00:21:04Z",
-   "kind": "BLOCK",
-   "name": "AgenC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-21T00:21:04Z",
    "kind": "PASS",
@@ -1444,6 +1346,104 @@
    "name": "SOLC / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "RENTR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "\u5584\u7ef5\u7ef5 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "DMR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "FatBird / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "Jesus / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "Electrician / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "DIGICASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "INSTAR / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BLOCK",
+   "name": "SORA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "PASS",
+   "name": "SOLC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "BUY",
+   "name": "USFF / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 17.9x liquidity; last 5m volume 0.73x the hour's pace; 15m 11 buyers vs 10 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T02:39:33Z",
+   "kind": "RANDOM",
+   "name": "USFF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T02:40:02Z",
+   "kind": "SELL",
+   "name": "SCLAUDE / SOL",
+   "why": "time after 20 min",
+   "value": 0.1497
   }
  ],
  "daily": {
@@ -1472,10 +1472,10 @@
    "wheel": 64
   },
   "2026-12-21": {
-   "scans": 17,
-   "checked": 204,
-   "eligible": 71,
-   "wheel": 9
+   "scans": 18,
+   "checked": 216,
+   "eligible": 74,
+   "wheel": 10
   }
  },
  "last_errors": []
