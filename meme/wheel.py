@@ -1,13 +1,15 @@
 """The wheel: 10 agents, each one rule. Five are safety checks (any failure blocks the coin); five are votes.
-Rules v1, written 2026-12-17 before any picks were made (RULES.md). Change only with a dated note there."""
+Rules v2, written 2026-12-21 before any v2 picks were made (RULES.md). Change only with a dated note there."""
 import random
 
-RULES = "v1"
+RULES = "v2"
 
-# Universe: young, liquid, actively traded Solana pools quoted in SOL or USDC
+# Universe: young, liquid, actively traded Solana pools quoted in SOL or USDC that are up, but not up a lot, this hour.
+# These are hard filters, so the random control follows them too.
 MAX_AGE_H = 24.0
-MIN_LIQ = 20_000.0
+MIN_LIQ = 40_000.0
 MIN_VOL_H1 = 25_000.0
+MAX_CHG_H1 = 30.0           # % change over the last hour must be above 0 and at most this
 QUOTES = {"So11111111111111111111111111111111111111112", "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"}
 MAX_CHECKED = 12            # RugCheck reports pulled per scan (busiest first)
 
@@ -22,12 +24,12 @@ COOLDOWN_H = 2.0            # no new pick on a pool within 2 hours of the last o
 SAFETY = ["Rug check", "Dev watch", "LP lock", "Holders", "Sell test"]
 VOTES = ["Momentum", "Volume", "Fresh flow", "Buyers", "Insiders"]
 AGENTS = SAFETY + VOTES
-OFF = ["Smart money", "Whale wallets", "KOL posts"]   # need paid data; not used in v1
+OFF = ["Smart money", "Whale wallets", "KOL posts"]   # need paid data; not used
 
 
 def in_universe(p):
     return (p["age_h"] <= MAX_AGE_H and p["liq"] >= MIN_LIQ and p["vol"]["h1"] >= MIN_VOL_H1
-            and p["quote"] in QUOTES and p["price"] > 0)
+            and 0 < p["chg"]["h1"] <= MAX_CHG_H1 and p["quote"] in QUOTES and p["price"] > 0)
 
 
 def _known(rc, pool):
@@ -118,7 +120,7 @@ def votes(p, rc):
     m15 = p["m15"]
     ins = sum(float(h.get("pct") or 0) for h in (rc or {}).get("topHolders") or [] if h.get("insider"))
     v = [
-        ("Momentum", p["chg"]["m5"] > 0 and 0 < p["chg"]["h1"] < 300,
+        ("Momentum", p["chg"]["m5"] > 0 and 0 < p["chg"]["h1"] <= MAX_CHG_H1,
          f"5m {p['chg']['m5']:+.1f}%, 1h {p['chg']['h1']:+.1f}%"),
         ("Volume", p["vol"]["h1"] >= 2 * p["liq"], f"1h volume {p['vol']['h1'] / max(p['liq'], 1):.1f}x liquidity"),
         ("Fresh flow", p["vol"]["m5"] >= 0.7 * p["vol"]["h1"] / 12,

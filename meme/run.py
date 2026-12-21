@@ -3,6 +3,7 @@ and write data/summary.json for the Options Lab Meme Desk page. Run: python3 -m 
 import datetime as dt
 import json
 import os
+import shutil
 import statistics
 import time
 
@@ -38,6 +39,29 @@ def iso(ts):
 def log(state, ts, kind, name, why, value=None):
     state["log"].append({"ts": iso(ts), "kind": kind, "name": name, "why": why, "value": value})
     state["log"] = state["log"][-LOG_KEEP:]
+
+
+def archive_old_rules(state, now_ts):
+    """When the rules version changes, keep the old version's files in data/<old version>/ and start over from zero.
+    Returns the fresh state, or the same state if the rules haven't changed."""
+    old = state.get("rules")
+    if old == wheel.RULES:
+        return state
+    dest = os.path.join(DATA, old)
+    os.makedirs(dest, exist_ok=True)
+    for path in (PICKS, STATE, SUMMARY):
+        if os.path.exists(path):
+            target = os.path.join(dest, os.path.basename(path))
+            if os.path.exists(target):
+                raise RuntimeError(f"{target} already exists; not overwriting an archive")
+    for path in (SUMMARY, PICKS, STATE):          # state last: it is what marks the old version as archived
+        if os.path.exists(path):
+            shutil.move(path, os.path.join(dest, os.path.basename(path)))
+    return new_state(now_ts)
+
+
+def new_state(now_ts):
+    return {"rules": wheel.RULES, "started": iso(now_ts), "scans": 0, "last_pick": {}, "log": [], "daily": {}}
 
 
 def scan(http, state, picks, now_ts):
@@ -168,9 +192,9 @@ def summarize(state, picks, last_scan, now_ts, errors, calls):
     return {
         "rules": wheel.RULES, "updated": iso(now_ts), "started": state["started"], "scans": state["scans"],
         "agents": wheel.AGENTS, "safety": wheel.SAFETY, "votes": wheel.VOTES, "off": wheel.OFF,
-        "params": {"universe": {"max_age_h": wheel.MAX_AGE_H, "min_liq": wheel.MIN_LIQ, "min_vol_h1": wheel.MIN_VOL_H1},
+        "params": {"universe": {"max_age_h": wheel.MAX_AGE_H, "min_liq": wheel.MIN_LIQ, "min_vol_h1": wheel.MIN_VOL_H1, "max_chg_h1": wheel.MAX_CHG_H1},
                    "max_top10": wheel.MAX_TOP10, "max_rt_cost": wheel.MAX_RT_COST,
-                   "vote_need": wheel.VOTE_NEED, "stop": grade.STOP, "trail_arm": grade.TRAIL_ARM, "trail": grade.TRAIL,
+                   "vote_need": wheel.VOTE_NEED, "stop": grade.STOP, "stop_slip": grade.STOP_SLIP, "trail_arm": grade.TRAIL_ARM, "trail": grade.TRAIL,
                    "time_min": grade.TIME_MIN, "fee_swap_usd": grade.FEE_SWAP_USD, "max_open": grade.MAX_OPEN, "start": grade.START},
         "last_scan": last_scan, "errors": errors[-10:], "calls": calls,
         "lines": grade.run_lines(picks, now_ts),
@@ -185,7 +209,7 @@ def summarize(state, picks, last_scan, now_ts, errors, calls):
 
 def main():
     now_ts = time.time()
-    state = load(STATE, None) or {"rules": wheel.RULES, "started": iso(now_ts), "scans": 0, "last_pick": {}, "log": [], "daily": {}}
+    state = archive_old_rules(load(STATE, None) or new_state(now_ts), now_ts)
     picks = load(PICKS, [])
     http = sources.Http()
     try:
