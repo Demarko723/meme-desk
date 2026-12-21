@@ -1,18 +1,18 @@
-"""Grading: replay each paper pick on 1-minute candles, then run the bankroll lines. Rules v1 (RULES.md)."""
+"""Grading: replay each paper pick on 1-minute candles, then run the bankroll lines. Rules v2 (RULES.md)."""
 import math
 
 STOP = -0.25          # exit if price falls 25% below entry
 TRAIL_ARM = 0.30      # once up 30%, a trailing stop switches on...
 TRAIL = 0.15          # ...15% below the highest price since entry
+STOP_SLIP = 0.05      # stops and trailing stops fill 5% below the price that triggered them
 TIME_MIN = 20         # otherwise out at the close of minute 20
 FILL_WINDOW = 180     # entry needs a trade within 3 minutes of the planned minute
 FEE_SWAP_USD = 0.05   # network + priority fee per swap (assumption, RULES.md)
 MAX_OPEN = 2          # open positions per line
-START = 30.0
+START = 200.0
 
 LINES = {
-    "video": {"name": "Video sizing", "pct": 0.5, "source": "wheel"},
-    "small": {"name": "Small sizing", "pct": 0.1, "source": "wheel"},
+    "small": {"name": "Wheel picks", "pct": 0.1, "source": "wheel"},
     "random": {"name": "Random pick", "pct": 0.1, "source": "random"},
 }
 
@@ -36,7 +36,7 @@ def replay(entry_ts, candles):
         if armed:
             level = max(level, high * (1 - TRAIL))
         if l <= level:
-            px = min(o, level)
+            px = min(o, level) * (1 - STOP_SLIP)
             path.append([int((ts - t0) / 60), round(px / e - 1, 4)])
             return {"entry_ts": t0, "entry": e, "exit_ts": ts + 60, "exit": px, "ret": round(px / e - 1, 4),
                     "reason": "Trail" if armed and level > e * (1 + STOP) else "Stop", "high": round(high / e - 1, 4), "path": path}
