@@ -1,14 +1,15 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 9,
+ "scans": 10,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797887504.7526922,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797888609.850643,
   "6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2": 1797889166.621798,
   "DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r": 1797889724.4573793,
-  "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY": 1797890279.5003152
+  "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY": 1797890279.5003152,
+  "3xqJF3JKHc7mPraLJ1uE3j53N1gfQPuaUwmk1336q6yH": 1797891951.5279682
  },
  "log": [
   {
@@ -535,14 +536,84 @@
    "name": "CC / SOL",
    "why": "trail after 7 min",
    "value": 0.1477
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "PASS",
+   "name": "CC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "BUY",
+   "name": "P27 / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.4%, 1h +0.4%; 1h volume 9.6x liquidity; last 5m volume 12.00x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T22:25:51Z",
+   "kind": "RANDOM",
+   "name": "P27 / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T22:26:22Z",
+   "kind": "SELL",
+   "name": "VAR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0161
   }
  ],
  "daily": {
   "2026-12-21": {
-   "scans": 9,
-   "checked": 64,
-   "eligible": 45,
-   "wheel": 6
+   "scans": 10,
+   "checked": 72,
+   "eligible": 52,
+   "wheel": 7
   }
  },
  "last_errors": []
