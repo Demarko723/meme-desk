@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 568,
+ "scans": 569,
  "last_pick": {
   "8gVRZzP58w27BYyt6gSDyeNM9ppojBZZvCB24fgHZFy3": 1797805811.1923769,
   "6v6oZKpbkvEi8nDpZPiFqtPgjZw7aftWJCoKiy9hgwRG": 1797806364.5572524,
@@ -59,90 +59,6 @@
   "HVtbbrmpnchrebGpsKBWdcpRx3M5dfAdU9CgMFTDg8dS": 1797879704.5785677
  },
  "log": [
-  {
-   "ts": "2026-12-21T16:51:05Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T16:51:05Z",
-   "kind": "BUY",
-   "name": "P27 / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +1.8%; 1h volume 28.0x liquidity; last 5m volume 2.54x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T16:51:05Z",
-   "kind": "RANDOM",
-   "name": "P27 / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "SOLC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "Library / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "Dream / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "PURRETO / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "Bears / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "Shitlana / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "BLOCK",
-   "name": "Bears / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T17:00:37Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-21T17:00:37Z",
    "kind": "PASS",
@@ -1458,6 +1374,90 @@
    "name": "SANTACHEESE / SOL",
    "why": "trail after 13 min",
    "value": 0.265
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "NODAL / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "ROOST / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "SOLC / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "SOLC / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "VYCKA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "CATMAS / SOL",
+   "why": "Sell test: $100 round trip costs 11.6%",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "FI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "BLOCK",
+   "name": "PUMPILLIONS / SOL",
+   "why": "Sell test: $100 round trip costs 10.5%",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T19:20:15Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1486,9 +1486,9 @@
    "wheel": 64
   },
   "2026-12-21": {
-   "scans": 122,
-   "checked": 1464,
-   "eligible": 603,
+   "scans": 123,
+   "checked": 1476,
+   "eligible": 606,
    "wheel": 71
   }
  },
