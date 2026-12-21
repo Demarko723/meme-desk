@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 14,
+ "scans": 15,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797887504.7526922,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -859,13 +859,69 @@
    "name": "TENEO / SOL",
    "why": "time after 20 min",
    "value": -0.0001
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "BANTHROPIC / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T23:12:03Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
   "2026-12-21": {
-   "scans": 14,
-   "checked": 105,
-   "eligible": 77,
+   "scans": 15,
+   "checked": 113,
+   "eligible": 84,
    "wheel": 8
   }
  },
