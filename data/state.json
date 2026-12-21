@@ -1,13 +1,12 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 449,
+ "scans": 450,
  "last_pick": {
   "9Qohqmc536KzTHcSkGSzaDbujwkq2B8HPgqdSKnyhCy6": 1797772666.7734528,
   "6GBj1xMoW2qubRtBaMoR3gDJUwyhHDrgseJzweRy6HVb": 1797756002.5983324,
   "34BrqNJDWf8zjKQEHcNeRCs8NxVx2kkueHRP7LZB8b1s": 1797757123.0120265,
   "4ES7wiCEUdhsbv7M2FsTW9akyaKTT6cjjQHRvvQxQuwp": 1797750433.5698488,
-  "CdtHrH7x3o6L6zZGEuQ7kzs51ncEWX3gipcEmg1gzmZL": 1797726598.0041065,
   "9bNcXeHDxpBWT4GkhRTAoeyBJejBH6A3ZLCynwZedqsP": 1797727151.1918309,
   "EEPewRCTsB5c5VfyWF7NnoACDegzVMDdTwNzqoTfe9K": 1797728255.5672176,
   "Am5jNfLHoDZu1ocKpUhAnPo11c1Lc7KogYkVcWH4oftM": 1797730483.0895524,
@@ -42,107 +41,10 @@
   "DckxsvzbRf9a1AEWBQ2yBUT24mivSpKeqxSeZPJJRaHw": 1797810236.9881756,
   "9Z7iu2bBjKNRLFLwdCWtNhL2tHzfwi2yaPbMTyYWR1m6": 1797811358.8043745,
   "DARZfoKC5df9Qxvt75azYExWaFL3cdwvWfNFpEdK2tzV": 1797811910.7009196,
-  "9wpWvzMwgWN6fXJACUXu7AAGYBRLRNqSu2VhZJHYThYG": 1797812464.4157565
+  "9wpWvzMwgWN6fXJACUXu7AAGYBRLRNqSu2VhZJHYThYG": 1797812464.4157565,
+  "BPpbk1Qmjn87RJBdBNYXg2hvuR86LydBnGdcMT34ge2": 1797813020.6610916
  },
  "log": [
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "BLOCK",
-   "name": "PUMPCAT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "BLOCK",
-   "name": "Crust / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "BLOCK",
-   "name": "Marvin / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "BLOCK",
-   "name": "INSTAR / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T22:02:30Z",
-   "kind": "PASS",
-   "name": "FROGBOY / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-20T22:11:42Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:11:42Z",
-   "kind": "BLOCK",
-   "name": "ELSE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:11:42Z",
-   "kind": "BLOCK",
-   "name": "COOKED / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:11:42Z",
-   "kind": "BLOCK",
-   "name": "cooked / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:11:42Z",
-   "kind": "BLOCK",
-   "name": "Marvin / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-20T22:11:42Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-20T22:11:42Z",
    "kind": "PASS",
@@ -1444,6 +1346,104 @@
    "name": "USFF / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BLOCK",
+   "name": "GARY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BLOCK",
+   "name": "daughter / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BLOCK",
+   "name": "PINKY / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "PASS",
+   "name": "Dariowa / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "PASS",
+   "name": "SCLAUDE / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "PASS",
+   "name": "MISANTHROPIC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BLOCK",
+   "name": "brrrrrr / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BLOCK",
+   "name": "GEN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BLOCK",
+   "name": "AgenC / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "PASS",
+   "name": "PUMPMAS / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "BUY",
+   "name": "USFF / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +1.9%; 1h volume 20.9x liquidity; last 5m volume 1.00x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T00:30:20Z",
+   "kind": "RANDOM",
+   "name": "USFF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T00:30:52Z",
+   "kind": "SELL",
+   "name": "Dariowa / SOL",
+   "why": "trail after 12 min",
+   "value": 0.5903
   }
  ],
  "daily": {
@@ -1472,10 +1472,10 @@
    "wheel": 64
   },
   "2026-12-21": {
-   "scans": 3,
-   "checked": 36,
-   "eligible": 18,
-   "wheel": 3
+   "scans": 4,
+   "checked": 48,
+   "eligible": 24,
+   "wheel": 4
   }
  },
  "last_errors": []
