@@ -1,12 +1,13 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 5,
+ "scans": 6,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797887504.7526922,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797888609.850643,
-  "6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2": 1797889166.621798
+  "6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2": 1797889166.621798,
+  "DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r": 1797889724.4573793
  },
  "log": [
   {
@@ -323,14 +324,91 @@
    "name": "FOLIO / SOL",
    "why": "time after 20 min",
    "value": -0.0222
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "PASS",
+   "name": "BANTHROPIC / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "BUY",
+   "name": "CC / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +2.6%; last 5m volume 0.71x the hour's pace; 15m 566 buyers vs 266 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T21:48:44Z",
+   "kind": "RANDOM",
+   "name": "BANTHROPIC / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T21:49:16Z",
+   "kind": "SELL",
+   "name": "P27 / SOL",
+   "why": "time after 20 min",
+   "value": 0.0185
   }
  ],
  "daily": {
   "2026-12-21": {
-   "scans": 5,
-   "checked": 40,
-   "eligible": 26,
-   "wheel": 4
+   "scans": 6,
+   "checked": 49,
+   "eligible": 33,
+   "wheel": 5
   }
  },
  "last_errors": []
