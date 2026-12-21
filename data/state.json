@@ -1,7 +1,7 @@
 {
  "rules": "v1",
  "started": "2026-12-17T18:00:39Z",
- "scans": 531,
+ "scans": 532,
  "last_pick": {
   "C7AJhAPCSwzXXNGvv7rjWJbUfjA35wDej9VQyAjoSKaC": 1797790558.069893,
   "F2qdZ281Enuwj2nUgaxwpDBAsyhDqRTmLDridknhj4SL": 1797774335.6958125,
@@ -52,97 +52,6 @@
   "71HS8ogRmsWXS88ct6tjrkDjZz55ugUqgCNB7okGUBYL": 1797859110.123492
  },
  "log": [
-  {
-   "ts": "2026-12-21T11:08:29Z",
-   "kind": "RANDOM",
-   "name": "FOLIO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T11:09:04Z",
-   "kind": "SELL",
-   "name": "USFF / SOL",
-   "why": "time after 20 min",
-   "value": 0.0213
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "BLOCK",
-   "name": "MIRIN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "BLOCK",
-   "name": "POPCAT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "BLOCK",
-   "name": "COLONY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "BLOCK",
-   "name": "COLONY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "BLOCK",
-   "name": "CCM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T11:17:48Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-21T11:17:48Z",
    "kind": "BLOCK",
@@ -1451,6 +1360,97 @@
    "name": "FOLIO / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "Predicat / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "MTRA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "PREDICAT / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "MTRA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "MTRA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "Predicat / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T13:36:56Z",
+   "kind": "BLOCK",
+   "name": "VAR / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T13:37:19Z",
+   "kind": "SELL",
+   "name": "CSM / SOL",
+   "why": "time after 20 min",
+   "value": 0.0374
   }
  ],
  "daily": {
@@ -1479,9 +1479,9 @@
    "wheel": 64
   },
   "2026-12-21": {
-   "scans": 85,
-   "checked": 1020,
-   "eligible": 415,
+   "scans": 86,
+   "checked": 1032,
+   "eligible": 420,
    "wheel": 51
   }
  },
