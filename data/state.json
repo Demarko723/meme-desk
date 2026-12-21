@@ -1,8 +1,10 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1,
- "last_pick": {},
+ "scans": 2,
+ "last_pick": {
+  "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797887504.7526922
+ },
  "log": [
   {
    "ts": "2026-12-21T21:02:30Z",
@@ -45,14 +47,63 @@
    "name": "CSM / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "BLOCK",
+   "name": "SOLC / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "BUY",
+   "name": "FOLIO / SOL",
+   "why": "votes 1.0 \u00b7 5m +3.0%, 1h +12.0%; 1h volume 8.4x liquidity; last 5m volume 1.10x the hour's pace; 15m 247 buyers vs 139 sellers; insi",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-21T21:11:44Z",
+   "kind": "RANDOM",
+   "name": "USFF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
   "2026-12-21": {
-   "scans": 1,
-   "checked": 6,
-   "eligible": 3,
-   "wheel": 0
+   "scans": 2,
+   "checked": 12,
+   "eligible": 7,
+   "wheel": 1
   }
  },
  "last_errors": []
