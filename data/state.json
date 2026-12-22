@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 140,
+ "scans": 141,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -29,7 +29,7 @@
   "GywMKogaTncGJH4Qs9unR54FHeLcSvjj6vETapizXinM": 1797942069.9586668,
   "5PzyYrpF46pgix2qqbC1MQYpHgmCweb46JcN81d6RtrK": 1797944848.0303643,
   "F7cRNUVXirgshdzCbGMAcBPrbF8MyDEQcbE7wweYTQbr": 1797945403.8597567,
-  "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797957634.7757335,
+  "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797964877.5347977,
   "5dy5P2ViqGdrsZrzhxkFUHTgKqB3VPvoh4sXGwuS4Wqk": 1797958198.1735125,
   "ExokHBa9V2JBCmrXa3EJWTQsHYnXGEGYx9kzEkfVBafe": 1797958754.2450507,
   "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p": 1797953177.653174,
@@ -39,76 +39,6 @@
   "AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58": 1797962090.1271293
  },
  "log": [
-  {
-   "ts": "2026-12-22T15:07:46Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T15:07:46Z",
-   "kind": "BLOCK",
-   "name": "TRC20 / USDC",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T15:07:46Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T15:08:04Z",
-   "kind": "SELL",
-   "name": "SPILLY / SOL",
-   "why": "time after 20 min",
-   "value": 0.1279
-  },
-  {
-   "ts": "2026-12-22T15:17:03Z",
-   "kind": "BLOCK",
-   "name": "BUNK / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T15:17:03Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T15:17:03Z",
-   "kind": "BLOCK",
-   "name": "Grinch / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T15:17:03Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T15:17:03Z",
-   "kind": "BLOCK",
-   "name": "QPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T15:17:03Z",
-   "kind": "BLOCK",
-   "name": "FIGHT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-22T15:17:03Z",
    "kind": "PASS",
@@ -1438,6 +1368,76 @@
    "name": "TENEO / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "BLOCK",
+   "name": "FIGHT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "CLANKER / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "SWEENY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "BUY",
+   "name": "CSM / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.0%, 1h +4.5%; 1h volume 7.5x liquidity; last 5m volume 1.11x the hour's pace; 15m 183 buyers vs 120 sellers; insid",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-22T18:41:17Z",
+   "kind": "RANDOM",
+   "name": "Grinch / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1448,10 +1448,10 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 120,
-   "checked": 774,
-   "eligible": 496,
-   "wheel": 49
+   "scans": 121,
+   "checked": 783,
+   "eligible": 504,
+   "wheel": 50
   }
  },
  "last_errors": []
