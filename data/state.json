@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 57,
+ "scans": 58,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -20,34 +20,6 @@
   "9RSkHAeUvVYsNFxzc5LHVwJu3ESB9x3Qwob1kERvnG1W": 1797913695.6913593
  },
  "log": [
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "BUY",
-   "name": "P27 / SOL",
-   "why": "votes 0.8 \u00b7 5m +1.3%, 1h +3.2%; 1h volume 11.3x liquidity; last 5m volume 3.60x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-22T01:50:15Z",
    "kind": "RANDOM",
@@ -1419,6 +1391,34 @@
    "name": "CSM / SOL",
    "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T05:51:29Z",
+   "kind": "BLOCK",
+   "name": "J*B / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T05:51:29Z",
+   "kind": "BLOCK",
+   "name": "USFF / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T05:51:29Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T05:51:29Z",
+   "kind": "PASS",
+   "name": "CLANKER / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1429,9 +1429,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 37,
-   "checked": 271,
-   "eligible": 193,
+   "scans": 38,
+   "checked": 275,
+   "eligible": 195,
    "wheel": 16
   }
  },
