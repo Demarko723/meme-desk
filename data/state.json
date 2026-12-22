@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 76,
+ "scans": 77,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -23,48 +23,6 @@
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797927617.367409
  },
  "log": [
-  {
-   "ts": "2026-12-22T03:13:44Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T03:13:44Z",
-   "kind": "BUY",
-   "name": "P27 / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +0.7%; 1h volume 22.4x liquidity; last 5m volume 0.95x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T03:13:44Z",
-   "kind": "RANDOM",
-   "name": "USFF / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T03:14:17Z",
-   "kind": "SELL",
-   "name": "CSM / SOL",
-   "why": "time after 20 min",
-   "value": 0.0095
-  },
-  {
-   "ts": "2026-12-22T03:22:55Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T03:22:55Z",
-   "kind": "BLOCK",
-   "name": "CATEXE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-22T03:22:55Z",
    "kind": "PASS",
@@ -1422,6 +1380,48 @@
    "name": "USFF / SOL",
    "why": "time after 20 min",
    "value": 0.0195
+  },
+  {
+   "ts": "2026-12-22T08:47:58Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T08:47:58Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T08:47:58Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T08:47:58Z",
+   "kind": "PASS",
+   "name": "Cheesemas / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T08:47:58Z",
+   "kind": "PASS",
+   "name": "CLANKER / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T08:48:15Z",
+   "kind": "SELL",
+   "name": "P27 / SOL",
+   "why": "time after 20 min",
+   "value": 0.0117
   }
  ],
  "daily": {
@@ -1432,9 +1432,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 56,
-   "checked": 351,
-   "eligible": 238,
+   "scans": 57,
+   "checked": 356,
+   "eligible": 243,
    "wheel": 21
   }
  },
