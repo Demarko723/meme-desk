@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 164,
+ "scans": 165,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797904215.7378442,
@@ -39,20 +39,6 @@
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1797969332.9094193
  },
  "log": [
-  {
-   "ts": "2026-12-22T18:22:32Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T18:22:51Z",
-   "kind": "SELL",
-   "name": "SWEENY / SOL",
-   "why": "time after 20 min",
-   "value": -0.154
-  },
   {
    "ts": "2026-12-22T18:31:46Z",
    "kind": "PASS",
@@ -1438,6 +1424,20 @@
    "name": "P27 / SOL",
    "why": "time after 20 min",
    "value": 0.0252
+  },
+  {
+   "ts": "2026-12-22T22:23:24Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T22:23:24Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1448,13 +1448,11 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 144,
-   "checked": 941,
-   "eligible": 629,
+   "scans": 145,
+   "checked": 943,
+   "eligible": 631,
    "wheel": 61
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
