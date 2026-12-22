@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 20,
+ "scans": 21,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797895833.9389744,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -10,7 +10,8 @@
   "DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r": 1797889724.4573793,
   "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY": 1797890279.5003152,
   "3xqJF3JKHc7mPraLJ1uE3j53N1gfQPuaUwmk1336q6yH": 1797891951.5279682,
-  "Ab4APRHaQqjKuUeF2FtKXJM3E5hiikV42q84rZpFYvbu": 1797892504.8027368
+  "Ab4APRHaQqjKuUeF2FtKXJM3E5hiikV42q84rZpFYvbu": 1797892504.8027368,
+  "Gue9yVRBEkbLP46QVyQWRxsFzedHatSWd3562179DYuz": 1797898062.6679454
  },
  "log": [
   {
@@ -1244,6 +1245,69 @@
    "name": "FOLIO / SOL",
    "why": "time after 20 min",
    "value": 0.0376
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "BLOCK",
+   "name": "OBLIT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "BLOCK",
+   "name": "Starship / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "BUY",
+   "name": "P27 / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +1.8%; 1h volume 14.1x liquidity; last 5m volume 1.84x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T00:07:42Z",
+   "kind": "RANDOM",
+   "name": "CSM / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1252,6 +1316,12 @@
    "checked": 158,
    "eligible": 110,
    "wheel": 9
+  },
+  "2026-12-22": {
+   "scans": 1,
+   "checked": 8,
+   "eligible": 5,
+   "wheel": 1
   }
  },
  "last_errors": []
