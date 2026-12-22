@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 32,
+ "scans": 33,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797903110.851303,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -15,76 +15,6 @@
   "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797899724.420279
  },
  "log": [
-  {
-   "ts": "2026-12-21T22:26:22Z",
-   "kind": "SELL",
-   "name": "VAR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0161
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "BLOCK",
-   "name": "MN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "BLOCK",
-   "name": "MN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "PASS",
-   "name": "CC / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "PASS",
-   "name": "MISANTHROPIC / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-21T22:35:04Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-21T22:35:04Z",
    "kind": "PASS",
@@ -1414,6 +1344,76 @@
    "name": "P27 / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "BLOCK",
+   "name": "CATEXE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "BLOCK",
+   "name": "Pilly / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "BLOCK",
+   "name": "CASHCAT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T01:59:28Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-22T01:59:49Z",
+   "kind": "SELL",
+   "name": "FOLIO / SOL",
+   "why": "time after 20 min",
+   "value": 0.0327
   }
  ],
  "daily": {
@@ -1424,9 +1424,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 12,
-   "checked": 96,
-   "eligible": 66,
+   "scans": 13,
+   "checked": 105,
+   "eligible": 72,
    "wheel": 7
   }
  },
