@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 51,
+ "scans": 52,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -20,41 +20,6 @@
   "9RSkHAeUvVYsNFxzc5LHVwJu3ESB9x3Qwob1kERvnG1W": 1797913695.6913593
  },
  "log": [
-  {
-   "ts": "2026-12-22T01:31:50Z",
-   "kind": "BLOCK",
-   "name": "CATEXE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T01:31:50Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T01:31:50Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T01:31:50Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T01:31:50Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-22T01:31:50Z",
    "kind": "PASS",
@@ -1419,6 +1384,41 @@
    "name": "CLANKER / SOL",
    "why": "votes 0.4 (no: momentum, volume, fresh flow)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T04:55:57Z",
+   "kind": "BLOCK",
+   "name": "J*B / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T04:55:57Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T04:55:57Z",
+   "kind": "PASS",
+   "name": "CLANKER / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T04:55:57Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T04:56:10Z",
+   "kind": "SELL",
+   "name": "USFF / SOL",
+   "why": "time after 20 min",
+   "value": 0.0035
   }
  ],
  "daily": {
@@ -1429,9 +1429,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 31,
-   "checked": 250,
-   "eligible": 182,
+   "scans": 32,
+   "checked": 254,
+   "eligible": 185,
    "wheel": 16
   }
  },
