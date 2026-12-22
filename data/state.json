@@ -1,13 +1,12 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 165,
+ "scans": 166,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797904215.7378442,
   "DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r": 1797898616.1795893,
   "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY": 1797907008.9225805,
-  "3xqJF3JKHc7mPraLJ1uE3j53N1gfQPuaUwmk1336q6yH": 1797891951.5279682,
   "Ab4APRHaQqjKuUeF2FtKXJM3E5hiikV42q84rZpFYvbu": 1797900291.6746354,
   "Gue9yVRBEkbLP46QVyQWRxsFzedHatSWd3562179DYuz": 1797905889.5705657,
   "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797919250.610611,
@@ -39,13 +38,6 @@
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1797969332.9094193
  },
  "log": [
-  {
-   "ts": "2026-12-22T18:31:46Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-22T18:31:46Z",
    "kind": "BLOCK",
@@ -1438,6 +1430,13 @@
    "name": "USQR / SOL",
    "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T22:32:56Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1448,9 +1447,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 145,
-   "checked": 943,
-   "eligible": 631,
+   "scans": 146,
+   "checked": 944,
+   "eligible": 632,
    "wheel": 61
   }
  },
