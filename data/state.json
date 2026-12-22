@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 109,
+ "scans": 110,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -31,41 +31,6 @@
   "F7cRNUVXirgshdzCbGMAcBPrbF8MyDEQcbE7wweYTQbr": 1797945403.8597567
  },
  "log": [
-  {
-   "ts": "2026-12-22T08:47:58Z",
-   "kind": "PASS",
-   "name": "Cheesemas / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T08:47:58Z",
-   "kind": "PASS",
-   "name": "CLANKER / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T08:48:15Z",
-   "kind": "SELL",
-   "name": "P27 / SOL",
-   "why": "time after 20 min",
-   "value": 0.0117
-  },
-  {
-   "ts": "2026-12-22T08:57:13Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T08:57:13Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-22T08:57:13Z",
    "kind": "PASS",
@@ -1430,6 +1395,41 @@
    "name": "P27 / SOL",
    "why": "time after 20 min",
    "value": 0.004
+  },
+  {
+   "ts": "2026-12-22T13:53:53Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T13:53:53Z",
+   "kind": "BLOCK",
+   "name": "Grinch / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T13:53:53Z",
+   "kind": "BLOCK",
+   "name": "FIGHT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T13:53:53Z",
+   "kind": "BLOCK",
+   "name": "QPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T13:53:53Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1440,9 +1440,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 89,
-   "checked": 528,
-   "eligible": 332,
+   "scans": 90,
+   "checked": 533,
+   "eligible": 333,
    "wheel": 34
   }
  },
