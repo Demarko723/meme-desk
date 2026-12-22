@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 158,
+ "scans": 159,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
-  "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797904215.7378442,
   "6aLwHr91ymevfSacUmifqRDqzPwGJteLsEi3kh1wnyP2": 1797889166.621798,
   "DQNTZfY8DbcDkXyT9qL1bBoMEFx1dKBGg7d63HUGzH1r": 1797898616.1795893,
@@ -41,34 +40,6 @@
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1797969332.9094193
  },
  "log": [
-  {
-   "ts": "2026-12-22T17:54:50Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T17:54:50Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T17:54:50Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T17:54:50Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-22T17:54:50Z",
    "kind": "PASS",
@@ -1440,6 +1411,34 @@
    "name": "CSM / SOL",
    "why": "time after 20 min",
    "value": 0.0122
+  },
+  {
+   "ts": "2026-12-22T21:27:52Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T21:27:52Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T21:27:52Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-22T21:27:52Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1450,9 +1449,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 138,
-   "checked": 915,
-   "eligible": 612,
+   "scans": 139,
+   "checked": 919,
+   "eligible": 615,
    "wheel": 59
   }
  },
