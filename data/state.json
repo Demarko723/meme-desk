@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 93,
+ "scans": 94,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -22,58 +22,10 @@
   "4uTyMh1zk6YxT2GAryZ9XsCw7vhaKTA5FvZyRDfiDa3X": 1797934298.2588546,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797927617.367409,
   "B3KL2yvxMXrUSDigqhEjuG89C7g7VENMPWXJmiAPMAU3": 1797929833.7544224,
-  "6QhM2pVf3ArnMYfoGB9bKGrtcYn4ZbZyH75Qe7LB5HiX": 1797932621.3428593
+  "6QhM2pVf3ArnMYfoGB9bKGrtcYn4ZbZyH75Qe7LB5HiX": 1797932621.3428593,
+  "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo": 1797938742.84161
  },
  "log": [
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "BLOCK",
-   "name": "J*B / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "BLOCK",
-   "name": "J*B / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "BLOCK",
-   "name": "\u5584\u7ef5\u7ef5 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "BLOCK",
-   "name": "VAR / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T04:28:15Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +1.0%; 1h volume 2.6x liquidity; last 5m volume 2.84x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-22T04:28:15Z",
    "kind": "RANDOM",
@@ -1424,6 +1376,55 @@
    "name": "JENTRI / SOL",
    "why": "Rug check: no RugCheck report",
    "value": null
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "BLOCK",
+   "name": "P27 / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "BLOCK",
+   "name": "JENTRI / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "BLOCK",
+   "name": "USFF / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "BLOCK",
+   "name": "BUNK / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "BUY",
+   "name": "SPILLY / SOL",
+   "why": "votes 0.8 \u00b7 5m +12.6%, 1h +9.5%; 1h volume 2.8x liquidity; 15m 925 buyers vs 303 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T11:25:42Z",
+   "kind": "RANDOM",
+   "name": "SPILLY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1434,10 +1435,10 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 73,
-   "checked": 415,
-   "eligible": 273,
-   "wheel": 25
+   "scans": 74,
+   "checked": 421,
+   "eligible": 275,
+   "wheel": 26
   }
  },
  "last_errors": []
