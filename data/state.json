@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 58,
+ "scans": 59,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -12,7 +12,7 @@
   "3xqJF3JKHc7mPraLJ1uE3j53N1gfQPuaUwmk1336q6yH": 1797891951.5279682,
   "Ab4APRHaQqjKuUeF2FtKXJM3E5hiikV42q84rZpFYvbu": 1797900291.6746354,
   "Gue9yVRBEkbLP46QVyQWRxsFzedHatSWd3562179DYuz": 1797905889.5705657,
-  "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797907564.8161395,
+  "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797919250.610611,
   "4n61sj1toDSch7jyQkjpJmKvm38YK6UBRJ1MNLqL22xv": 1797908118.0680163,
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797909224.273399,
   "EqyNu3FSET7yJXjtpEq2awhEXy1QAQoSqYc9wUD6tx7g": 1797909775.4839177,
@@ -20,27 +20,6 @@
   "9RSkHAeUvVYsNFxzc5LHVwJu3ESB9x3Qwob1kERvnG1W": 1797913695.6913593
  },
  "log": [
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "RANDOM",
-   "name": "P27 / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T01:59:28Z",
-   "kind": "BLOCK",
-   "name": "CATEXE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T01:59:28Z",
-   "kind": "BLOCK",
-   "name": "Pilly / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-22T01:59:28Z",
    "kind": "PASS",
@@ -1419,6 +1398,27 @@
    "name": "CLANKER / SOL",
    "why": "votes 0.6 (no: volume, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T06:00:50Z",
+   "kind": "BLOCK",
+   "name": "J*B / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T06:00:50Z",
+   "kind": "BUY",
+   "name": "CSM / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +2.8%; 1h volume 7.7x liquidity; last 5m volume 1.10x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-22T06:00:50Z",
+   "kind": "RANDOM",
+   "name": "CSM / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1429,10 +1429,10 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 38,
-   "checked": 275,
-   "eligible": 195,
-   "wheel": 16
+   "scans": 39,
+   "checked": 277,
+   "eligible": 196,
+   "wheel": 17
   }
  },
  "last_errors": []
