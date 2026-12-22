@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 55,
+ "scans": 56,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "DppCTTTZhXVc1s446kCDsrWN1RN1Qvs45PRw24F2k8rd": 1797888056.8432014,
@@ -20,27 +20,6 @@
   "9RSkHAeUvVYsNFxzc5LHVwJu3ESB9x3Qwob1kERvnG1W": 1797913695.6913593
  },
  "log": [
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "BLOCK",
-   "name": "CATEXE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "BLOCK",
-   "name": "SOLC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T01:50:15Z",
-   "kind": "BLOCK",
-   "name": "Pilly / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-22T01:50:15Z",
    "kind": "PASS",
@@ -1419,6 +1398,27 @@
    "name": "CSM / SOL",
    "why": "votes 0.6 (no: fresh flow, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-22T05:32:48Z",
+   "kind": "BLOCK",
+   "name": "J*B / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T05:32:48Z",
+   "kind": "BLOCK",
+   "name": "SOLCASH / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-22T05:32:48Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1429,9 +1429,9 @@
    "wheel": 9
   },
   "2026-12-22": {
-   "scans": 35,
-   "checked": 266,
-   "eligible": 191,
+   "scans": 36,
+   "checked": 269,
+   "eligible": 192,
    "wheel": 16
   }
  },
