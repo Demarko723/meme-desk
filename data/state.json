@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 307,
+ "scans": 308,
  "last_pick": {
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
   "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p": 1797972104.3925993,
@@ -29,20 +29,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:07:30Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T12:07:30Z",
-   "kind": "PASS",
-   "name": "Qavvi / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-23T12:07:30Z",
    "kind": "BUY",
@@ -1428,6 +1414,20 @@
    "name": "KEKIUS / SOL",
    "why": "votes 0.4 (no: volume, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T20:37:24Z",
+   "kind": "BLOCK",
+   "name": "CASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T20:37:24Z",
+   "kind": "PASS",
+   "name": "KEKIUS / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1444,9 +1444,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 132,
-   "checked": 608,
-   "eligible": 367,
+   "scans": 133,
+   "checked": 610,
+   "eligible": 368,
    "wheel": 39
   }
  },
