@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 292,
+ "scans": 293,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
@@ -33,27 +33,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798041583.8807418
  },
  "log": [
-  {
-   "ts": "2026-12-23T10:53:33Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T10:53:44Z",
-   "kind": "SELL",
-   "name": "ROBO / SOL",
-   "why": "trail after 14 min",
-   "value": 0.0314
-  },
-  {
-   "ts": "2026-12-23T11:02:48Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T11:02:48Z",
    "kind": "BLOCK",
@@ -1432,6 +1411,27 @@
    "name": "USOV / SOL",
    "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T18:18:37Z",
+   "kind": "BLOCK",
+   "name": "Wifmas / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T18:18:37Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T18:18:37Z",
+   "kind": "BLOCK",
+   "name": "Cybercab / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1448,9 +1448,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 117,
-   "checked": 570,
-   "eligible": 360,
+   "scans": 118,
+   "checked": 573,
+   "eligible": 361,
    "wheel": 38
   }
  },
