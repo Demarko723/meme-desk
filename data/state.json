@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 256,
+ "scans": 257,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
@@ -32,79 +32,10 @@
   "CHZXjBqByVXWnDAEQ9jJAGPcfB3GV4oZLFD5rjbFgKTe": 1798008786.7582211,
   "7XHRxVjJtts7sM4RxSC994W5rZq65KaE4oDhefvWZ3jZ": 1798011555.171771,
   "G9o4hAf3rYRNhbzoTasEs7h1B3W9aTEEFhYvXXfEbMqT": 1798026541.9280808,
-  "6fDqNXm2vxsDVB7BHaT5prNPrLcV5NAQwsTsynf1nqxW": 1798027650.7350922
+  "6fDqNXm2vxsDVB7BHaT5prNPrLcV5NAQwsTsynf1nqxW": 1798027650.7350922,
+  "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj": 1798029315.5633056
  },
  "log": [
-  {
-   "ts": "2026-12-23T06:53:06Z",
-   "kind": "BUY",
-   "name": "Monkey / SOL",
-   "why": "votes 1.0 \u00b7 5m +36.2%, 1h +3.1%; 1h volume 4.2x liquidity; last 5m volume 0.73x the hour's pace; 15m 250 buyers vs 219 sellers; insi",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T06:53:06Z",
-   "kind": "RANDOM",
-   "name": "Monkey / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T06:53:36Z",
-   "kind": "SELL",
-   "name": "TENEO / SOL",
-   "why": "time after 20 min",
-   "value": 0.0891
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "Rug check: Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "BLOCK",
-   "name": "Monkey / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T07:02:18Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-23T07:02:37Z",
    "kind": "SELL",
@@ -1434,6 +1365,76 @@
    "name": "Monkey / SOL",
    "why": "votes 0.6 (no: momentum, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "PASS",
+   "name": "P27 / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "BLOCK",
+   "name": "KIMCHI / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "BLOCK",
+   "name": "ZPAD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "BLOCK",
+   "name": "Clint / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "PASS",
+   "name": "ROBO / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "BUY",
+   "name": "Qavvi / SOL",
+   "why": "votes 1.0 \u00b7 5m +1.1%, 1h +28.5%; 1h volume 2.0x liquidity; last 5m volume 0.73x the hour's pace; 15m 186 buyers vs 163 sellers; insi",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-23T12:35:15Z",
+   "kind": "RANDOM",
+   "name": "ROBO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T12:35:42Z",
+   "kind": "SELL",
+   "name": "P27 / SOL",
+   "why": "time after 15 min",
+   "value": 0.0125
   }
  ],
  "daily": {
@@ -1450,10 +1451,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 81,
-   "checked": 444,
-   "eligible": 300,
-   "wheel": 31
+   "scans": 82,
+   "checked": 452,
+   "eligible": 304,
+   "wheel": 32
   }
  },
  "last_errors": []
