@@ -1,11 +1,10 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 297,
+ "scans": 298,
  "last_pick": {
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
   "5dy5P2ViqGdrsZrzhxkFUHTgKqB3VPvoh4sXGwuS4Wqk": 1797966542.1287618,
-  "ExokHBa9V2JBCmrXa3EJWTQsHYnXGEGYx9kzEkfVBafe": 1797965988.6390245,
   "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p": 1797972104.3925993,
   "7Esvzr6GTTTM4CJbqFXQAwBEhy2KtfSx93hBYpopyZYF": 1797969889.471585,
   "B7MPUZkiXnjeMTSGrzzi3dspo42bb7GfiX4SYsZ5MyM6": 1797975980.4310808,
@@ -32,20 +31,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753
  },
  "log": [
-  {
-   "ts": "2026-12-23T11:21:17Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T11:21:17Z",
-   "kind": "BLOCK",
-   "name": "20267 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T11:21:17Z",
    "kind": "BLOCK",
@@ -1431,6 +1416,20 @@
    "name": "USOV / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T19:04:40Z",
+   "kind": "BLOCK",
+   "name": "Wifmas / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T19:04:40Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1447,9 +1446,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 122,
-   "checked": 582,
-   "eligible": 365,
+   "scans": 123,
+   "checked": 584,
+   "eligible": 366,
    "wheel": 39
   }
  },
