@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 321,
+ "scans": 322,
  "last_pick": {
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -28,27 +28,6 @@
   "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:44:29Z",
-   "kind": "BLOCK",
-   "name": "KIMCHI / SOL",
-   "why": "Rug check: Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T12:44:29Z",
-   "kind": "BUY",
-   "name": "USQR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.7%, 1h +1.9%; 1h volume 16.0x liquidity; last 5m volume 0.91x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T12:44:29Z",
-   "kind": "RANDOM",
-   "name": "USQR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-23T12:53:43Z",
    "kind": "BLOCK",
@@ -1427,6 +1406,27 @@
    "name": "ELONIUS / SOL",
    "why": "votes 0.4 (no: momentum, volume, fresh flow)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T22:47:09Z",
+   "kind": "BLOCK",
+   "name": "SINGULARIT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T22:47:09Z",
+   "kind": "PASS",
+   "name": "PLAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T22:47:18Z",
+   "kind": "SELL",
+   "name": "PLAY / SOL",
+   "why": "time after 20 min",
+   "value": 0.0532
   }
  ],
  "daily": {
@@ -1443,11 +1443,13 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 146,
-   "checked": 636,
-   "eligible": 376,
+   "scans": 147,
+   "checked": 638,
+   "eligible": 377,
    "wheel": 41
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
