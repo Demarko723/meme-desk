@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 240,
+ "scans": 241,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4uTyMh1zk6YxT2GAryZ9XsCw7vhaKTA5FvZyRDfiDa3X": 1797934298.2588546,
@@ -36,20 +36,6 @@
   "7XHRxVjJtts7sM4RxSC994W5rZq65KaE4oDhefvWZ3jZ": 1798011555.171771
  },
  "log": [
-  {
-   "ts": "2026-12-23T05:39:22Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T05:39:22Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-23T05:39:22Z",
    "kind": "BUY",
@@ -1435,6 +1421,20 @@
    "name": "Grinch / SOL",
    "why": "time after 20 min",
    "value": -0.0316
+  },
+  {
+   "ts": "2026-12-23T10:07:04Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T10:07:04Z",
+   "kind": "PASS",
+   "name": "ROBO / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1451,9 +1451,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 65,
-   "checked": 370,
-   "eligible": 264,
+   "scans": 66,
+   "checked": 372,
+   "eligible": 265,
    "wheel": 28
   }
  },
