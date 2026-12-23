@@ -1,11 +1,10 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 304,
+ "scans": 305,
  "last_pick": {
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
   "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p": 1797972104.3925993,
-  "7Esvzr6GTTTM4CJbqFXQAwBEhy2KtfSx93hBYpopyZYF": 1797969889.471585,
   "B7MPUZkiXnjeMTSGrzzi3dspo42bb7GfiX4SYsZ5MyM6": 1797975980.4310808,
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -30,20 +29,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753
  },
  "log": [
-  {
-   "ts": "2026-12-23T11:49:01Z",
-   "kind": "RANDOM",
-   "name": "USQR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T11:58:14Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T11:58:14Z",
    "kind": "PASS",
@@ -1429,6 +1414,20 @@
    "name": "PLAY / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T20:09:38Z",
+   "kind": "BLOCK",
+   "name": "CASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T20:09:38Z",
+   "kind": "BLOCK",
+   "name": "PLAY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1445,8 +1444,8 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 129,
-   "checked": 600,
+   "scans": 130,
+   "checked": 602,
    "eligible": 366,
    "wheel": 39
   }
