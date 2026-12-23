@@ -1,13 +1,12 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 260,
+ "scans": 261,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
   "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo": 1797950405.2287314,
   "Bwwd1yttD5toyw9UWdRoj9VzTN9kiY6kiha8aQ5dwntz": 1797959310.235657,
-  "5PzyYrpF46pgix2qqbC1MQYpHgmCweb46JcN81d6RtrK": 1797944848.0303643,
   "F7cRNUVXirgshdzCbGMAcBPrbF8MyDEQcbE7wweYTQbr": 1797945403.8597567,
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
   "5dy5P2ViqGdrsZrzhxkFUHTgKqB3VPvoh4sXGwuS4Wqk": 1797966542.1287618,
@@ -37,34 +36,6 @@
   "FmrdSWSLyf6auNvdsmRhRXFkYa767VwgMUiSRs6RZ85c": 1798029869.8952434
  },
  "log": [
-  {
-   "ts": "2026-12-23T07:30:02Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T07:30:02Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T07:30:02Z",
-   "kind": "BLOCK",
-   "name": "SOLG / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T07:30:02Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-23T07:30:02Z",
    "kind": "PASS",
@@ -1436,6 +1407,34 @@
    "name": "Qavvi / SOL",
    "why": "trail after 18 min",
    "value": 0.4774
+  },
+  {
+   "ts": "2026-12-23T13:12:10Z",
+   "kind": "BLOCK",
+   "name": "ZPAD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T13:12:10Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T13:12:10Z",
+   "kind": "PASS",
+   "name": "Monkey / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T13:12:21Z",
+   "kind": "NOFILL",
+   "name": "USQR / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
   }
  ],
  "daily": {
@@ -1452,11 +1451,13 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 85,
-   "checked": 464,
-   "eligible": 307,
+   "scans": 86,
+   "checked": 467,
+   "eligible": 308,
    "wheel": 33
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
