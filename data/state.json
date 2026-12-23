@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 214,
+ "scans": 215,
  "last_pick": {
-  "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797919250.610611,
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797930941.8126616,
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4uTyMh1zk6YxT2GAryZ9XsCw7vhaKTA5FvZyRDfiDa3X": 1797934298.2588546,
@@ -36,69 +35,6 @@
   "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578
  },
  "log": [
-  {
-   "ts": "2026-12-23T01:38:36Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T01:47:48Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T01:47:48Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T01:47:59Z",
-   "kind": "SELL",
-   "name": "XPAY / SOL",
-   "why": "time after 20 min",
-   "value": 0.0253
-  },
-  {
-   "ts": "2026-12-23T01:57:01Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T01:57:01Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T02:06:34Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T02:06:34Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T02:15:51Z",
-   "kind": "BLOCK",
-   "name": "VAR / SOL",
-   "why": "Rug check: no RugCheck report",
-   "value": null
-  },
   {
    "ts": "2026-12-23T02:15:51Z",
    "kind": "PASS",
@@ -1435,6 +1371,69 @@
    "name": "P27 / SOL",
    "why": "time after 20 min",
    "value": 0.0085
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "BLOCK",
+   "name": "KIMCHI / SOL",
+   "why": "Rug check: Creator history of rugged tokens",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T06:07:00Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T06:07:21Z",
+   "kind": "SELL",
+   "name": "VAR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0326
   }
  ],
  "daily": {
@@ -1451,11 +1450,13 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 39,
-   "checked": 218,
-   "eligible": 150,
+   "scans": 40,
+   "checked": 226,
+   "eligible": 156,
    "wheel": 17
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
