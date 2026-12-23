@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 301,
+ "scans": 302,
  "last_pick": {
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
   "55KMghKNUrVCcns6H2DJvgLDgsLmCaVJkvPSGuSa163p": 1797972104.3925993,
@@ -30,13 +30,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753
  },
  "log": [
-  {
-   "ts": "2026-12-23T11:39:45Z",
-   "kind": "BLOCK",
-   "name": "\u80d6\u4e94 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T11:39:45Z",
    "kind": "PASS",
@@ -1429,6 +1422,13 @@
    "name": "Clint / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T19:41:54Z",
+   "kind": "BLOCK",
+   "name": "CASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1445,8 +1445,8 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 126,
-   "checked": 592,
+   "scans": 127,
+   "checked": 593,
    "eligible": 366,
    "wheel": 39
   }
