@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 318,
+ "scans": 319,
  "last_pick": {
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -24,30 +24,10 @@
   "2BZZLaEeFKC2PUsqvRake9p6nEa8fnLSQse2KGiy44sK": 1798032085.4987192,
   "Buu4FfNUHjj79yqrE5C3Rqrqa9KNhXStC36iLKSwmHJf": 1798038786.8053882,
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753,
-  "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798062135.2535937
+  "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798062135.2535937,
+  "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:35:15Z",
-   "kind": "RANDOM",
-   "name": "ROBO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T12:35:42Z",
-   "kind": "SELL",
-   "name": "P27 / SOL",
-   "why": "time after 15 min",
-   "value": 0.0125
-  },
-  {
-   "ts": "2026-12-23T12:44:29Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T12:44:29Z",
    "kind": "PASS",
@@ -1426,6 +1406,27 @@
    "name": "ELONIUS / SOL",
    "why": "time after 20 min",
    "value": 0.2101
+  },
+  {
+   "ts": "2026-12-23T22:19:12Z",
+   "kind": "PASS",
+   "name": "KEKIUS / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T22:19:12Z",
+   "kind": "BUY",
+   "name": "PLAY / SOL",
+   "why": "votes 0.8 \u00b7 5m +20.3%, 1h +17.0%; 1h volume 2.5x liquidity; last 5m volume 1.79x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T22:19:12Z",
+   "kind": "RANDOM",
+   "name": "PLAY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1442,10 +1443,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 143,
-   "checked": 632,
-   "eligible": 373,
-   "wheel": 40
+   "scans": 144,
+   "checked": 634,
+   "eligible": 375,
+   "wheel": 41
   }
  },
  "last_errors": []
