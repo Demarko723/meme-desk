@@ -1,12 +1,11 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 238,
+ "scans": 239,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4uTyMh1zk6YxT2GAryZ9XsCw7vhaKTA5FvZyRDfiDa3X": 1797934298.2588546,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
-  "6QhM2pVf3ArnMYfoGB9bKGrtcYn4ZbZyH75Qe7LB5HiX": 1797932621.3428593,
   "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo": 1797950405.2287314,
   "Bwwd1yttD5toyw9UWdRoj9VzTN9kiY6kiha8aQ5dwntz": 1797959310.235657,
   "CLM8WJebwQw3oujH5BW7em5SzXnYZFRkz6mccMg7zNsQ": 1797940403.382391,
@@ -37,20 +36,6 @@
   "7XHRxVjJtts7sM4RxSC994W5rZq65KaE4oDhefvWZ3jZ": 1798011555.171771
  },
  "log": [
-  {
-   "ts": "2026-12-23T05:39:22Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "Rug check: Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T05:39:22Z",
-   "kind": "BLOCK",
-   "name": "KIMCHI / SOL",
-   "why": "Rug check: Creator history of rugged tokens",
-   "value": null
-  },
   {
    "ts": "2026-12-23T05:39:22Z",
    "kind": "BLOCK",
@@ -1436,6 +1421,20 @@
    "name": "FOLIO / SOL",
    "why": "time after 20 min",
    "value": 0.0468
+  },
+  {
+   "ts": "2026-12-23T09:48:20Z",
+   "kind": "BLOCK",
+   "name": "Clint / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T09:48:20Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1452,13 +1451,11 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 63,
-   "checked": 366,
-   "eligible": 263,
+   "scans": 64,
+   "checked": 368,
+   "eligible": 264,
    "wheel": 28
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
