@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 211,
+ "scans": 212,
  "last_pick": {
   "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797919250.610611,
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797930941.8126616,
@@ -30,82 +30,12 @@
   "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4": 1797995479.1522546,
   "4swinT3eK6mz2g2YxYs1ePdYTLfHH71Yx9WcoUuWGZH7": 1797999353.5603228,
   "9tuWgR6EmGmqLeAcUHsgdNXqPgyaiTtbsJtXef61jAYh": 1798000473.8697019,
-  "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1797993256.8178148,
+  "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1798004362.06153,
   "DS7uAyXiAJPDSk8EQyMUw4vpDoYddMFis7PpNdnCGBF4": 1797998246.846352,
   "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2": 1798002700.0033522,
   "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578
  },
  "log": [
-  {
-   "ts": "2026-12-23T00:33:22Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T00:33:22Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T00:33:22Z",
-   "kind": "BLOCK",
-   "name": "USPR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T00:33:22Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T00:33:36Z",
-   "kind": "SELL",
-   "name": "USQR / SOL",
-   "why": "time after 20 min",
-   "value": 0.003
-  },
-  {
-   "ts": "2026-12-23T00:42:34Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T00:42:43Z",
-   "kind": "SELL",
-   "name": "ROBO / SOL",
-   "why": "time after 20 min",
-   "value": 0.0007
-  },
-  {
-   "ts": "2026-12-23T00:51:49Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T00:51:49Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T00:52:00Z",
-   "kind": "SELL",
-   "name": "Grinch / SOL",
-   "why": "trail after 17 min",
-   "value": 0.0591
-  },
   {
    "ts": "2026-12-23T01:01:02Z",
    "kind": "BLOCK",
@@ -1435,6 +1365,76 @@
    "name": "VAR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "BLOCK",
+   "name": "KIMCHI / SOL",
+   "why": "Rug check: Creator history of rugged tokens",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "BLOCK",
+   "name": "SOLG / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "BUY",
+   "name": "VAR / SOL",
+   "why": "votes 1.0 \u00b7 5m +1.5%, 1h +10.2%; 1h volume 8.0x liquidity; last 5m volume 0.79x the hour's pace; 15m 193 buyers vs 168 sellers; insi",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-23T05:39:22Z",
+   "kind": "RANDOM",
+   "name": "VAR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T05:39:50Z",
+   "kind": "SELL",
+   "name": "SOLG / SOL",
+   "why": "stop after 11 min",
+   "value": -0.2875
   }
  ],
  "daily": {
@@ -1451,10 +1451,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 36,
-   "checked": 193,
-   "eligible": 134,
-   "wheel": 15
+   "scans": 37,
+   "checked": 201,
+   "eligible": 139,
+   "wheel": 16
   }
  },
  "last_errors": []
