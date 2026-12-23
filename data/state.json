@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 215,
+ "scans": 216,
  "last_pick": {
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797930941.8126616,
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
@@ -32,79 +32,10 @@
   "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1798004362.06153,
   "DS7uAyXiAJPDSk8EQyMUw4vpDoYddMFis7PpNdnCGBF4": 1797998246.846352,
   "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2": 1798002700.0033522,
-  "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578
+  "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578,
+  "EF2NMvQLDMK6ThaSruJAQzAK9HGEJricM3ML3V4PXnrf": 1798006574.5588965
  },
  "log": [
-  {
-   "ts": "2026-12-23T02:15:51Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T02:15:51Z",
-   "kind": "BUY",
-   "name": "USQR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +0.6%; 1h volume 26.4x liquidity; last 5m volume 1.01x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T02:15:51Z",
-   "kind": "RANDOM",
-   "name": "USQR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T02:25:04Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T02:25:04Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T02:25:04Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "another coin scored higher",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T02:25:04Z",
-   "kind": "PASS",
-   "name": "SYRUP / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T02:25:04Z",
-   "kind": "BUY",
-   "name": "CSM / SOL",
-   "why": "votes 1.0 \u00b7 5m +1.4%, 1h +4.6%; 1h volume 8.5x liquidity; last 5m volume 0.88x the hour's pace; 15m 201 buyers vs 159 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T02:25:04Z",
-   "kind": "RANDOM",
-   "name": "VAR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T02:34:16Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T02:34:16Z",
    "kind": "PASS",
@@ -1434,6 +1365,76 @@
    "name": "VAR / SOL",
    "why": "time after 20 min",
    "value": 0.0326
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "BLOCK",
+   "name": "KIMCHI / SOL",
+   "why": "Rug check: Creator history of rugged tokens",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "BLOCK",
+   "name": "XPAY / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "PASS",
+   "name": "ROBO / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "BUY",
+   "name": "USQR / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +0.9%; 1h volume 5.4x liquidity; last 5m volume 9.44x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T06:16:14Z",
+   "kind": "RANDOM",
+   "name": "TENEO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:16:43Z",
+   "kind": "SELL",
+   "name": "XPAY / SOL",
+   "why": "time after 20 min",
+   "value": 0.0232
   }
  ],
  "daily": {
@@ -1450,13 +1451,11 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 40,
-   "checked": 226,
-   "eligible": 156,
-   "wheel": 17
+   "scans": 41,
+   "checked": 234,
+   "eligible": 161,
+   "wheel": 18
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
