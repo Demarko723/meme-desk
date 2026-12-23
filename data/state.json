@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 315,
+ "scans": 316,
  "last_pick": {
-  "B7MPUZkiXnjeMTSGrzzi3dspo42bb7GfiX4SYsZ5MyM6": 1797975980.4310808,
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -28,20 +27,6 @@
   "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798062135.2535937
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:35:15Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T12:35:15Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-23T12:35:15Z",
    "kind": "BLOCK",
@@ -1427,6 +1412,20 @@
    "name": "ELONIUS / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T21:51:29Z",
+   "kind": "BLOCK",
+   "name": "LOAD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T21:51:29Z",
+   "kind": "BLOCK",
+   "name": "CASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1443,8 +1442,8 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 140,
-   "checked": 625,
+   "scans": 141,
+   "checked": 627,
    "eligible": 371,
    "wheel": 40
   }
