@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 285,
+ "scans": 286,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
-  "Bwwd1yttD5toyw9UWdRoj9VzTN9kiY6kiha8aQ5dwntz": 1797959310.235657,
   "5EjqpdVvrLeSbZqjsqFub6oqopieNXxDr452PZH5o8kA": 1797972659.754404,
   "5dy5P2ViqGdrsZrzhxkFUHTgKqB3VPvoh4sXGwuS4Wqk": 1797966542.1287618,
   "ExokHBa9V2JBCmrXa3EJWTQsHYnXGEGYx9kzEkfVBafe": 1797965988.6390245,
@@ -35,27 +34,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798041583.8807418
  },
  "log": [
-  {
-   "ts": "2026-12-23T10:07:04Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T10:16:20Z",
-   "kind": "BLOCK",
-   "name": "20267 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T10:16:20Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T10:16:20Z",
    "kind": "PASS",
@@ -1434,6 +1412,27 @@
    "name": "USOV / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T17:14:02Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T17:14:02Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T17:14:02Z",
+   "kind": "BLOCK",
+   "name": "Morgan / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1450,9 +1449,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 110,
-   "checked": 550,
-   "eligible": 351,
+   "scans": 111,
+   "checked": 553,
+   "eligible": 352,
    "wheel": 38
   }
  },
