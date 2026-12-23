@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 317,
+ "scans": 318,
  "last_pick": {
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -27,27 +27,6 @@
   "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798062135.2535937
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:35:15Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T12:35:15Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T12:35:15Z",
-   "kind": "BUY",
-   "name": "Qavvi / SOL",
-   "why": "votes 1.0 \u00b7 5m +1.1%, 1h +28.5%; 1h volume 2.0x liquidity; last 5m volume 0.73x the hour's pace; 15m 186 buyers vs 163 sellers; insi",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-23T12:35:15Z",
    "kind": "RANDOM",
@@ -1426,6 +1405,27 @@
    "name": "KEKIUS / SOL",
    "why": "votes 0.6 (no: volume, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T22:09:57Z",
+   "kind": "BLOCK",
+   "name": "LOAD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T22:09:57Z",
+   "kind": "PASS",
+   "name": "KEKIUS / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T22:10:06Z",
+   "kind": "SELL",
+   "name": "ELONIUS / SOL",
+   "why": "time after 20 min",
+   "value": 0.2101
   }
  ],
  "daily": {
@@ -1442,9 +1442,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 142,
-   "checked": 630,
-   "eligible": 372,
+   "scans": 143,
+   "checked": 632,
+   "eligible": 373,
    "wheel": 40
   }
  },
