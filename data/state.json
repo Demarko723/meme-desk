@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 275,
+ "scans": 276,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
@@ -30,40 +30,12 @@
   "7XHRxVjJtts7sM4RxSC994W5rZq65KaE4oDhefvWZ3jZ": 1798011555.171771,
   "G9o4hAf3rYRNhbzoTasEs7h1B3W9aTEEFhYvXXfEbMqT": 1798026541.9280808,
   "6fDqNXm2vxsDVB7BHaT5prNPrLcV5NAQwsTsynf1nqxW": 1798027650.7350922,
-  "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj": 1798029315.5633056,
+  "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj": 1798039906.4515061,
   "FmrdSWSLyf6auNvdsmRhRXFkYa767VwgMUiSRs6RZ85c": 1798029869.8952434,
   "2BZZLaEeFKC2PUsqvRake9p6nEa8fnLSQse2KGiy44sK": 1798032085.4987192,
   "Buu4FfNUHjj79yqrE5C3Rqrqa9KNhXStC36iLKSwmHJf": 1798038786.8053882
  },
  "log": [
-  {
-   "ts": "2026-12-23T08:34:32Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T08:34:32Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T08:34:32Z",
-   "kind": "BUY",
-   "name": "TENEO / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.2%, 1h +8.9%; 1h volume 7.4x liquidity; last 5m volume 0.79x the hour's pace; 15m 225 buyers vs 192 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T08:34:32Z",
-   "kind": "RANDOM",
-   "name": "TENEO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-23T08:43:44Z",
    "kind": "BLOCK",
@@ -1435,6 +1407,34 @@
    "name": "USOV / SOL",
    "why": "votes 0.6 (no: fresh flow, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T15:31:46Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T15:31:46Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T15:31:46Z",
+   "kind": "BUY",
+   "name": "Qavvi / SOL",
+   "why": "votes 0.8 \u00b7 5m +7.0%, 1h +6.3%; last 5m volume 1.59x the hour's pace; 15m 178 buyers vs 159 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T15:31:46Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1451,10 +1451,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 100,
-   "checked": 503,
-   "eligible": 325,
-   "wheel": 36
+   "scans": 101,
+   "checked": 506,
+   "eligible": 328,
+   "wheel": 37
   }
  },
  "last_errors": []
