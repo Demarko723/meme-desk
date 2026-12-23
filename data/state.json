@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 192,
+ "scans": 193,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
-  "HxTXLSzhV3EfhRxS8QhfGKnRc9iv61ZVUGs6xB6tboyY": 1797907008.9225805,
   "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797919250.610611,
   "4n61sj1toDSch7jyQkjpJmKvm38YK6UBRJ1MNLqL22xv": 1797908118.0680163,
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797930941.8126616,
@@ -39,48 +38,6 @@
   "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1797993256.8178148
  },
  "log": [
-  {
-   "ts": "2026-12-22T20:04:49Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T20:04:49Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T20:04:49Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T20:04:49Z",
-   "kind": "PASS",
-   "name": "OBLIT / SOL",
-   "why": "votes 0.4 (no: momentum, volume, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T20:04:49Z",
-   "kind": "PASS",
-   "name": "P27 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T20:04:49Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-22T20:04:49Z",
    "kind": "PASS",
@@ -1438,6 +1395,48 @@
    "name": "VAR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T02:43:33Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T02:43:33Z",
+   "kind": "BLOCK",
+   "name": "SYRUP / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T02:43:33Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T02:43:33Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T02:43:33Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T02:43:48Z",
+   "kind": "SELL",
+   "name": "USQR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0016
   }
  ],
  "daily": {
@@ -1454,9 +1453,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 17,
-   "checked": 62,
-   "eligible": 40,
+   "scans": 18,
+   "checked": 67,
+   "eligible": 43,
    "wheel": 7
   }
  },
