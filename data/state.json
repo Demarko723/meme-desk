@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 277,
+ "scans": 278,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
@@ -32,58 +32,10 @@
   "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj": 1798039906.4515061,
   "FmrdSWSLyf6auNvdsmRhRXFkYa767VwgMUiSRs6RZ85c": 1798029869.8952434,
   "2BZZLaEeFKC2PUsqvRake9p6nEa8fnLSQse2KGiy44sK": 1798032085.4987192,
-  "Buu4FfNUHjj79yqrE5C3Rqrqa9KNhXStC36iLKSwmHJf": 1798038786.8053882
+  "Buu4FfNUHjj79yqrE5C3Rqrqa9KNhXStC36iLKSwmHJf": 1798038786.8053882,
+  "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798041583.8807418
  },
  "log": [
-  {
-   "ts": "2026-12-23T08:43:44Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T08:44:00Z",
-   "kind": "SELL",
-   "name": "VAR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0241
-  },
-  {
-   "ts": "2026-12-23T08:52:56Z",
-   "kind": "BLOCK",
-   "name": "SOLG / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T08:52:56Z",
-   "kind": "BLOCK",
-   "name": "KIMCHI / SOL",
-   "why": "Rug check: Creator history of rugged tokens",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T08:52:56Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T08:52:56Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T08:52:56Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-23T08:52:56Z",
    "kind": "PASS",
@@ -1434,6 +1386,55 @@
    "name": "USQR / SOL",
    "why": "time after 20 min",
    "value": -0.0023
+  },
+  {
+   "ts": "2026-12-23T15:59:43Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T15:59:43Z",
+   "kind": "BLOCK",
+   "name": "Wifmas / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T15:59:43Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T15:59:43Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T15:59:43Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +0.4%; 1h volume 18.4x liquidity; last 5m volume 0.89x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T15:59:43Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T16:00:04Z",
+   "kind": "SELL",
+   "name": "Qavvi / SOL",
+   "why": "time after 20 min",
+   "value": 0.0651
   }
  ],
  "daily": {
@@ -1450,10 +1451,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 102,
-   "checked": 509,
-   "eligible": 331,
-   "wheel": 37
+   "scans": 103,
+   "checked": 514,
+   "eligible": 333,
+   "wheel": 38
   }
  },
  "last_errors": []
