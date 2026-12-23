@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 272,
+ "scans": 273,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
@@ -35,27 +35,6 @@
   "2BZZLaEeFKC2PUsqvRake9p6nEa8fnLSQse2KGiy44sK": 1798032085.4987192
  },
  "log": [
-  {
-   "ts": "2026-12-23T08:16:08Z",
-   "kind": "RANDOM",
-   "name": "ROBO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T08:25:19Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.4 (no: momentum, volume, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T08:25:19Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-23T08:25:19Z",
    "kind": "PASS",
@@ -1434,6 +1413,27 @@
    "name": "USOV / SOL",
    "why": "votes 0.6 (no: momentum, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T15:03:37Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T15:03:37Z",
+   "kind": "BLOCK",
+   "name": "PUMPC / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T15:03:46Z",
+   "kind": "SELL",
+   "name": "Monkey / SOL",
+   "why": "time after 20 min",
+   "value": -0.1468
   }
  ],
  "daily": {
@@ -1450,9 +1450,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 97,
-   "checked": 498,
-   "eligible": 321,
+   "scans": 98,
+   "checked": 500,
+   "eligible": 322,
    "wheel": 35
   }
  },
