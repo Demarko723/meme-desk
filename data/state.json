@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 181,
+ "scans": 182,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797904215.7378442,
@@ -38,34 +38,6 @@
   "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4": 1797984892.3070009
  },
  "log": [
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "BLOCK",
-   "name": "FIGHT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "BLOCK",
-   "name": "botbook / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-22T19:27:46Z",
    "kind": "PASS",
@@ -1437,6 +1409,34 @@
    "name": "Grinch / SOL",
    "why": "trail after 17 min",
    "value": 0.0591
+  },
+  {
+   "ts": "2026-12-23T01:01:02Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T01:01:02Z",
+   "kind": "BLOCK",
+   "name": "Sophisticat / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T01:01:02Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T01:01:02Z",
+   "kind": "PASS",
+   "name": "ROBO / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1453,9 +1453,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 6,
-   "checked": 25,
-   "eligible": 16,
+   "scans": 7,
+   "checked": 29,
+   "eligible": 18,
    "wheel": 3
   }
  },
