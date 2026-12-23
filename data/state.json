@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 282,
+ "scans": 283,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "Bwwd1yttD5toyw9UWdRoj9VzTN9kiY6kiha8aQ5dwntz": 1797959310.235657,
@@ -35,48 +35,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798041583.8807418
  },
  "log": [
-  {
-   "ts": "2026-12-23T09:29:51Z",
-   "kind": "BLOCK",
-   "name": "SOLC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T09:29:51Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T09:29:51Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T09:29:51Z",
-   "kind": "BUY",
-   "name": "Grinch / SOL",
-   "why": "votes 0.8 \u00b7 5m +7.6%, 1h +8.9%; last 5m volume 0.90x the hour's pace; 15m 63 buyers vs 38 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T09:29:51Z",
-   "kind": "RANDOM",
-   "name": "Grinch / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T09:30:15Z",
-   "kind": "SELL",
-   "name": "CSM / SOL",
-   "why": "time after 19 min",
-   "value": 0.0943
-  },
   {
    "ts": "2026-12-23T09:39:04Z",
    "kind": "BLOCK",
@@ -1434,6 +1392,48 @@
    "name": "Qavvi / SOL",
    "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T16:46:07Z",
+   "kind": "BLOCK",
+   "name": "CSM / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T16:46:07Z",
+   "kind": "BLOCK",
+   "name": "GAY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T16:46:07Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T16:46:07Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T16:46:07Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T16:46:07Z",
+   "kind": "PASS",
+   "name": "Qavvi / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1450,9 +1450,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 107,
-   "checked": 533,
-   "eligible": 342,
+   "scans": 108,
+   "checked": 539,
+   "eligible": 345,
    "wheel": 38
   }
  },
