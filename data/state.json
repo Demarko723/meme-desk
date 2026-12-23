@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 265,
+ "scans": 266,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
@@ -36,41 +36,6 @@
   "2BZZLaEeFKC2PUsqvRake9p6nEa8fnLSQse2KGiy44sK": 1798032085.4987192
  },
  "log": [
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-23T07:57:41Z",
    "kind": "PASS",
@@ -1435,6 +1400,41 @@
    "name": "GTFS / SOL",
    "why": "time after 20 min",
    "value": -0.0036
+  },
+  {
+   "ts": "2026-12-23T13:58:24Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T13:58:24Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T13:58:24Z",
+   "kind": "PASS",
+   "name": "Qavvi / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T13:58:24Z",
+   "kind": "PASS",
+   "name": "Monkey / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T13:58:24Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1451,13 +1451,11 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 90,
-   "checked": 478,
-   "eligible": 310,
+   "scans": 91,
+   "checked": 483,
+   "eligible": 314,
    "wheel": 34
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
