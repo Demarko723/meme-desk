@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 264,
+ "scans": 265,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4QHSiwHJN6Xn75d8sHf5wyqg7yYYme3B5zMT8fCHCuTx": 1797957073.2806787,
@@ -36,27 +36,6 @@
   "2BZZLaEeFKC2PUsqvRake9p6nEa8fnLSQse2KGiy44sK": 1798032085.4987192
  },
  "log": [
-  {
-   "ts": "2026-12-23T07:39:15Z",
-   "kind": "RANDOM",
-   "name": "Grinch / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "BLOCK",
-   "name": "\u23f9\ufe0f / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T07:48:29Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-23T07:48:29Z",
    "kind": "PASS",
@@ -1435,6 +1414,27 @@
    "name": "AGE / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T13:49:10Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T13:49:10Z",
+   "kind": "BLOCK",
+   "name": "AGE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T13:49:19Z",
+   "kind": "SELL",
+   "name": "GTFS / SOL",
+   "why": "time after 20 min",
+   "value": -0.0036
   }
  ],
  "daily": {
@@ -1451,11 +1451,13 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 89,
-   "checked": 476,
-   "eligible": 309,
+   "scans": 90,
+   "checked": 478,
+   "eligible": 310,
    "wheel": 34
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
