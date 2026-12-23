@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 237,
+ "scans": 238,
  "last_pick": {
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
   "4uTyMh1zk6YxT2GAryZ9XsCw7vhaKTA5FvZyRDfiDa3X": 1797934298.2588546,
@@ -37,41 +37,6 @@
   "7XHRxVjJtts7sM4RxSC994W5rZq65KaE4oDhefvWZ3jZ": 1798011555.171771
  },
  "log": [
-  {
-   "ts": "2026-12-23T05:30:07Z",
-   "kind": "PASS",
-   "name": "Grinch / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T05:30:07Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T05:30:07Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T05:30:07Z",
-   "kind": "BUY",
-   "name": "P27 / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.6%, 1h +1.6%; 1h volume 23.6x liquidity; last 5m volume 0.96x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T05:30:07Z",
-   "kind": "RANDOM",
-   "name": "VAR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-23T05:39:22Z",
    "kind": "BLOCK",
@@ -1436,6 +1401,41 @@
    "name": "CSM / SOL",
    "why": "time after 19 min",
    "value": 0.0943
+  },
+  {
+   "ts": "2026-12-23T09:39:04Z",
+   "kind": "BLOCK",
+   "name": "JENTRI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T09:39:04Z",
+   "kind": "BLOCK",
+   "name": "20267 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T09:39:04Z",
+   "kind": "BLOCK",
+   "name": "Clint / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T09:39:04Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.4 (no: momentum, volume, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T09:39:16Z",
+   "kind": "SELL",
+   "name": "FOLIO / SOL",
+   "why": "time after 20 min",
+   "value": 0.0468
   }
  ],
  "daily": {
@@ -1452,11 +1452,13 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 62,
-   "checked": 362,
-   "eligible": 262,
+   "scans": 63,
+   "checked": 366,
+   "eligible": 263,
    "wheel": 28
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
