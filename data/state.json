@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 182,
+ "scans": 183,
  "last_pick": {
   "5Z9u57RSKUUBjUkTqHNLGDcs1sxwgeQtCnYWVThkFs3f": 1797911455.428435,
   "2ZVEJq2TZDnhu8wJs4uE6FnMXT8AM435YodNzP6MkKAD": 1797904215.7378442,
@@ -38,27 +38,6 @@
   "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4": 1797984892.3070009
  },
  "log": [
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-22T19:27:46Z",
-   "kind": "BUY",
-   "name": "USQR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.5%, 1h +1.5%; 1h volume 9.7x liquidity; last 5m volume 1.50x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-22T19:27:46Z",
    "kind": "RANDOM",
@@ -1437,6 +1416,27 @@
    "name": "ROBO / SOL",
    "why": "votes 0.6 (no: volume, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T01:10:17Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T01:10:17Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T01:10:17Z",
+   "kind": "PASS",
+   "name": "ROBO / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1453,9 +1453,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 7,
-   "checked": 29,
-   "eligible": 18,
+   "scans": 8,
+   "checked": 32,
+   "eligible": 20,
    "wheel": 3
   }
  },
