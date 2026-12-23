@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 217,
+ "scans": 218,
  "last_pick": {
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797930941.8126616,
   "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8": 1797965434.6092894,
@@ -33,72 +33,10 @@
   "DS7uAyXiAJPDSk8EQyMUw4vpDoYddMFis7PpNdnCGBF4": 1798007127.3533971,
   "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2": 1798002700.0033522,
   "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578,
-  "EF2NMvQLDMK6ThaSruJAQzAK9HGEJricM3ML3V4PXnrf": 1798006574.5588965
+  "EF2NMvQLDMK6ThaSruJAQzAK9HGEJricM3ML3V4PXnrf": 1798006574.5588965,
+  "DAMRJeT4wfwLGcrP5zc5pycz9y5Gyz9HroAsCdYxWsv9": 1798007680.127404
  },
  "log": [
-  {
-   "ts": "2026-12-23T02:43:48Z",
-   "kind": "SELL",
-   "name": "USQR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0016
-  },
-  {
-   "ts": "2026-12-23T02:52:45Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T02:52:45Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T02:52:45Z",
-   "kind": "BLOCK",
-   "name": "Grinch / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T02:52:57Z",
-   "kind": "SELL",
-   "name": "CSM / SOL",
-   "why": "time after 20 min",
-   "value": 0.0405
-  },
-  {
-   "ts": "2026-12-23T03:01:56Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T03:01:56Z",
-   "kind": "BLOCK",
-   "name": "Grinch / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T03:01:56Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T03:01:56Z",
-   "kind": "PASS",
-   "name": "CSM / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-23T03:01:56Z",
    "kind": "PASS",
@@ -1435,6 +1373,69 @@
    "name": "ROBO / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "BLOCK",
+   "name": "KIMCHI / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "PASS",
+   "name": "ROBO / SOL",
+   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
+   "value": 0.2
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "BUY",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 8.4x liquidity; last 5m volume 0.85x the hour's pace; 15m 147 buyers vs 126 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T06:34:40Z",
+   "kind": "RANDOM",
+   "name": "FOLIO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1451,10 +1452,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 42,
-   "checked": 242,
-   "eligible": 167,
-   "wheel": 19
+   "scans": 43,
+   "checked": 250,
+   "eligible": 173,
+   "wheel": 20
   }
  },
  "last_errors": []
