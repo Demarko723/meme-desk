@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 320,
+ "scans": 321,
  "last_pick": {
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -28,13 +28,6 @@
   "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:44:29Z",
-   "kind": "BLOCK",
-   "name": "ZPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T12:44:29Z",
    "kind": "BLOCK",
@@ -1427,6 +1420,13 @@
    "name": "GPRO / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T22:37:54Z",
+   "kind": "PASS",
+   "name": "ELONIUS / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1443,9 +1443,9 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 145,
-   "checked": 635,
-   "eligible": 375,
+   "scans": 146,
+   "checked": 636,
+   "eligible": 376,
    "wheel": 41
   }
  },
