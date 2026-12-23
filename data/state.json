@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 326,
+ "scans": 327,
  "last_pick": {
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -25,51 +25,10 @@
   "Buu4FfNUHjj79yqrE5C3Rqrqa9KNhXStC36iLKSwmHJf": 1798038786.8053882,
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753,
   "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798062135.2535937,
-  "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046
+  "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046,
+  "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p": 1798068796.5798469
  },
  "log": [
-  {
-   "ts": "2026-12-23T13:02:56Z",
-   "kind": "BLOCK",
-   "name": "Clint / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T13:03:06Z",
-   "kind": "SELL",
-   "name": "Qavvi / SOL",
-   "why": "trail after 18 min",
-   "value": 0.4774
-  },
-  {
-   "ts": "2026-12-23T13:12:10Z",
-   "kind": "BLOCK",
-   "name": "ZPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T13:12:10Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T13:12:10Z",
-   "kind": "PASS",
-   "name": "Monkey / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T13:12:21Z",
-   "kind": "NOFILL",
-   "name": "USQR / SOL",
-   "why": "no trade within 3 minutes of the planned entry",
-   "value": null
-  },
   {
    "ts": "2026-12-23T13:21:25Z",
    "kind": "BLOCK",
@@ -1427,6 +1386,48 @@
    "name": "ELONIUS / SOL",
    "why": "votes 0.4 (no: momentum, volume, fresh flow)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T23:33:16Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T23:33:16Z",
+   "kind": "BLOCK",
+   "name": "PLEDGY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T23:33:16Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T23:33:16Z",
+   "kind": "PASS",
+   "name": "ELONIUS / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T23:33:16Z",
+   "kind": "BUY",
+   "name": "KEKIUS / SOL",
+   "why": "votes 1.0 \u00b7 5m +10.8%, 1h +4.6%; 1h volume 2.5x liquidity; last 5m volume 0.87x the hour's pace; 15m 562 buyers vs 476 sellers; insi",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-23T23:33:16Z",
+   "kind": "RANDOM",
+   "name": "KEKIUS / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1443,10 +1444,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 151,
-   "checked": 644,
-   "eligible": 379,
-   "wheel": 41
+   "scans": 152,
+   "checked": 649,
+   "eligible": 381,
+   "wheel": 42
   }
  },
  "last_errors": []
