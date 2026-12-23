@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 312,
+ "scans": 313,
  "last_pick": {
   "B7MPUZkiXnjeMTSGrzzi3dspo42bb7GfiX4SYsZ5MyM6": 1797975980.4310808,
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
@@ -27,20 +27,6 @@
   "Ftk9quJvF2ju4Mxb5QPWpfwqiGuf5ppeHHMDCYneJo2F": 1798051574.3853753
  },
  "log": [
-  {
-   "ts": "2026-12-23T12:16:44Z",
-   "kind": "PASS",
-   "name": "Qavvi / SOL",
-   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
-   "value": 0.2
-  },
-  {
-   "ts": "2026-12-23T12:17:03Z",
-   "kind": "SELL",
-   "name": "USQR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0067
-  },
   {
    "ts": "2026-12-23T12:25:59Z",
    "kind": "PASS",
@@ -1426,6 +1412,20 @@
    "name": "GPRO / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-23T21:23:34Z",
+   "kind": "BLOCK",
+   "name": "CASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T21:23:34Z",
+   "kind": "BLOCK",
+   "name": "GPRO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1442,8 +1442,8 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 137,
-   "checked": 618,
+   "scans": 138,
+   "checked": 620,
    "eligible": 370,
    "wheel": 39
   }
