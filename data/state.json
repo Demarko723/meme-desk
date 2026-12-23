@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 210,
+ "scans": 211,
  "last_pick": {
   "8WWtj3iPJd8vvQn8Z3ioShTSpUoLUzxLHqAgFFjKBoYm": 1797919250.610611,
   "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC": 1797930941.8126616,
@@ -32,72 +32,10 @@
   "9tuWgR6EmGmqLeAcUHsgdNXqPgyaiTtbsJtXef61jAYh": 1798000473.8697019,
   "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1797993256.8178148,
   "DS7uAyXiAJPDSk8EQyMUw4vpDoYddMFis7PpNdnCGBF4": 1797998246.846352,
-  "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2": 1798002700.0033522
+  "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2": 1798002700.0033522,
+  "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578
  },
  "log": [
-  {
-   "ts": "2026-12-23T00:14:52Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-23T00:14:52Z",
-   "kind": "BUY",
-   "name": "ROBO / SOL",
-   "why": "votes 0.8 \u00b7 5m +1.4%, 1h +4.0%; 1h volume 3.9x liquidity; 15m 561 buyers vs 497 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T00:14:52Z",
-   "kind": "RANDOM",
-   "name": "ROBO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T00:24:06Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T00:24:06Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T00:24:06Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T00:24:06Z",
-   "kind": "BUY",
-   "name": "Grinch / SOL",
-   "why": "votes 0.8 \u00b7 5m +2.1%, 1h +4.9%; 1h volume 2.2x liquidity; 15m 154 buyers vs 124 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T00:24:06Z",
-   "kind": "RANDOM",
-   "name": "Grinch / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T00:33:22Z",
-   "kind": "BLOCK",
-   "name": "QUANTAPAWS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T00:33:22Z",
    "kind": "PASS",
@@ -1434,6 +1372,69 @@
    "name": "TENEO / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "BLOCK",
+   "name": "QUANTAPAWS / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "PASS",
+   "name": "USQR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "PASS",
+   "name": "Grinch / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "PASS",
+   "name": "CSM / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "BUY",
+   "name": "P27 / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.6%, 1h +1.6%; 1h volume 23.6x liquidity; last 5m volume 0.96x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-23T05:30:07Z",
+   "kind": "RANDOM",
+   "name": "VAR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1450,10 +1451,10 @@
    "wheel": 62
   },
   "2026-12-23": {
-   "scans": 35,
-   "checked": 185,
-   "eligible": 127,
-   "wheel": 14
+   "scans": 36,
+   "checked": 193,
+   "eligible": 134,
+   "wheel": 15
   }
  },
  "last_errors": []
