@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 375,
+ "scans": 376,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4": 1798021532.558012,
@@ -21,7 +21,7 @@
   "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798074365.202497,
   "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046,
   "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p": 1798068796.5798469,
-  "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798086045.316893,
+  "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798096052.803437,
   "6M1hz5KwybrYnPp44tqr1pWV92dMGGKHeB3B8mH3DrfF": 1798079921.7305562,
   "E2j6nFL6dpX3RuGbLxkXgHq68uQu619UUdNTvjVDy8xH": 1798089383.669093,
   "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx": 1798087153.392908,
@@ -29,83 +29,6 @@
   "66WUfjkWBw2QLS2ZFvAdd4k58dQADF9RpWV13pwU2caX": 1798093279.456699
  },
  "log": [
-  {
-   "ts": "2026-12-24T01:34:01Z",
-   "kind": "PASS",
-   "name": "ELONIUS / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-24T01:34:01Z",
-   "kind": "PASS",
-   "name": "QBTC / SOL",
-   "why": "votes 0.4 (no: momentum, volume, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-24T01:34:01Z",
-   "kind": "PASS",
-   "name": "PLAY / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-24T01:34:17Z",
-   "kind": "SELL",
-   "name": "ELONIUS / SOL",
-   "why": "stop after 12 min",
-   "value": -0.2875
-  },
-  {
-   "ts": "2026-12-24T01:43:16Z",
-   "kind": "BLOCK",
-   "name": "DGAi / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T01:43:16Z",
-   "kind": "PASS",
-   "name": "QBTC / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-24T01:43:16Z",
-   "kind": "PASS",
-   "name": "PLAY / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-24T01:52:30Z",
-   "kind": "PASS",
-   "name": "ELONIUS / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-24T01:52:30Z",
-   "kind": "PASS",
-   "name": "PLAY / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-24T01:52:30Z",
-   "kind": "PASS",
-   "name": "QBTC / SOL",
-   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
-   "value": 0.2
-  },
-  {
-   "ts": "2026-12-24T01:52:30Z",
-   "kind": "BLOCK",
-   "name": "USFF / SOL",
-   "why": "Holders: top 10 hold 38%",
-   "value": null
-  },
   {
    "ts": "2026-12-24T02:01:45Z",
    "kind": "BLOCK",
@@ -1428,6 +1351,83 @@
    "name": "JUNE / SOL",
    "why": "votes 0.4 (no: volume, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "PASS",
+   "name": "KolMas / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "BLOCK",
+   "name": "SA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "PASS",
+   "name": "QSOLC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "BUY",
+   "name": "QBTC / SOL",
+   "why": "votes 0.8 \u00b7 5m +11.5%, 1h +9.4%; last 5m volume 3.61x the hour's pace; 15m 386 buyers vs 113 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-24T07:07:32Z",
+   "kind": "RANDOM",
+   "name": "QBTC / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1450,10 +1450,10 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 46,
-   "checked": 235,
-   "eligible": 103,
-   "wheel": 9
+   "scans": 47,
+   "checked": 245,
+   "eligible": 109,
+   "wheel": 10
   }
  },
  "last_errors": []
