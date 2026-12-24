@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 412,
+ "scans": 413,
  "last_pick": {
   "57ejDqmeyj5ghXMyV1j5MeWn5bjdxUbJZ1FjRRn9SZb7": 1798074365.202497,
   "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046,
@@ -20,76 +20,13 @@
   "Hp4NKR8BGobj8Y4bRR9SrzNG4h5wKo5zvCTbdt9qRBtx": 1798128743.3705497,
   "6jh3xKMu4DDmReHSgBGWbPr2jkFxTZbjRS9CRuwvVhoy": 1798129296.70578,
   "3zi1vHKm8QsauofdGmcF8fnb4k5SRUjqjiom1RruSLbG": 1798129849.1128187,
-  "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ": 1798132059.3195486,
+  "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ": 1798142605.8493202,
   "HRvcCAvzgVixNb73t8tX1MMpEiFHAMHXhvYxeFDJsRPj": 1798140397.1180725,
   "GwsFMu1Qi7nPtjXw3TzdvWcbx3PvBXzqHucngEN77uXZ": 1798135944.0455484,
   "vtYo89kk1hcVREr1SaTNSEj2ftkppHJamaEZvEDZvZF": 1798137602.7337978,
   "2EyFjszjQdEdk3Q1bx4wMsbz2BeQ11DsnpWQULBmk6EW": 1798142054.0532012
  },
  "log": [
-  {
-   "ts": "2026-12-24T15:07:30Z",
-   "kind": "BUY",
-   "name": "USQR / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.6%, 1h +3.7%; 1h volume 123.7x liquidity; last 5m volume 0.70x the hour's pace; 15m 165 buyers vs 22 sellers; insi",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-24T15:07:30Z",
-   "kind": "RANDOM",
-   "name": "USQR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "BLOCK",
-   "name": "DONOR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "BLOCK",
-   "name": "GPRO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-24T15:16:43Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "another coin scored higher",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-24T15:16:43Z",
    "kind": "PASS",
@@ -1426,6 +1363,69 @@
    "name": "VAR / SOL",
    "why": "time after 20 min",
    "value": 0.004
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "BLOCK",
+   "name": "Clint / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "BLOCK",
+   "name": "APEWIRE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "BUY",
+   "name": "KEKIUS / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.9%, 1h +1.2%; last 5m volume 0.84x the hour's pace; 15m 471 buyers vs 348 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-24T20:03:25Z",
+   "kind": "RANDOM",
+   "name": "KEKIUS / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1448,10 +1448,10 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 83,
-   "checked": 452,
-   "eligible": 250,
-   "wheel": 27
+   "scans": 84,
+   "checked": 460,
+   "eligible": 256,
+   "wheel": 28
   }
  },
  "last_errors": []
