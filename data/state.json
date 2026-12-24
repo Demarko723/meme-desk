@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 348,
+ "scans": 349,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -27,44 +27,10 @@
   "7FZSueLX1r2T6vx8jzHyGfG4QH27JfYhrU7LehjVEbHS": 1798064352.5320046,
   "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p": 1798068796.5798469,
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798072131.3187578,
-  "6M1hz5KwybrYnPp44tqr1pWV92dMGGKHeB3B8mH3DrfF": 1798079921.7305562
+  "6M1hz5KwybrYnPp44tqr1pWV92dMGGKHeB3B8mH3DrfF": 1798079921.7305562,
+  "E2j6nFL6dpX3RuGbLxkXgHq68uQu619UUdNTvjVDy8xH": 1798081027.4042132
  },
  "log": [
-  {
-   "ts": "2026-12-23T16:55:23Z",
-   "kind": "PASS",
-   "name": "Qavvi / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T17:04:46Z",
-   "kind": "BLOCK",
-   "name": "CSM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T17:04:46Z",
-   "kind": "BLOCK",
-   "name": "Morgan / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership, High ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T17:04:46Z",
-   "kind": "PASS",
-   "name": "Qavvi / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T17:04:46Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-23T17:04:46Z",
    "kind": "PASS",
@@ -1429,6 +1395,41 @@
    "name": "USOV / SOL",
    "why": "votes 0.4 (no: momentum, volume, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T02:57:07Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T02:57:07Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T02:57:07Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T02:57:07Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 0.8 \u00b7 5m +1.1%, 1h +0.7%; 1h volume 5.9x liquidity; last 5m volume 1.43x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-24T02:57:07Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1451,10 +1452,10 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 19,
-   "checked": 73,
-   "eligible": 29,
-   "wheel": 3
+   "scans": 20,
+   "checked": 77,
+   "eligible": 31,
+   "wheel": 4
   }
  },
  "last_errors": []
