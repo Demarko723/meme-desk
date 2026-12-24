@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 340,
+ "scans": 341,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -29,27 +29,6 @@
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798072131.3187578
  },
  "log": [
-  {
-   "ts": "2026-12-23T16:27:39Z",
-   "kind": "BLOCK",
-   "name": "Wifmas / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T16:27:39Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T16:27:39Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-23T16:27:50Z",
    "kind": "SELL",
@@ -1428,6 +1407,27 @@
    "name": "ELONIUS / SOL",
    "why": "stop after 12 min",
    "value": -0.2875
+  },
+  {
+   "ts": "2026-12-24T01:43:16Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T01:43:16Z",
+   "kind": "PASS",
+   "name": "QBTC / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T01:43:16Z",
+   "kind": "PASS",
+   "name": "PLAY / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1450,13 +1450,11 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 11,
-   "checked": 53,
-   "eligible": 17,
+   "scans": 12,
+   "checked": 56,
+   "eligible": 19,
    "wheel": 2
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
