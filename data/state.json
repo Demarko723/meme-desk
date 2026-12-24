@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 342,
+ "scans": 343,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -29,13 +29,6 @@
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798072131.3187578
  },
  "log": [
-  {
-   "ts": "2026-12-23T16:36:53Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T16:36:53Z",
    "kind": "BLOCK",
@@ -1428,6 +1421,13 @@
    "name": "USFF / SOL",
    "why": "Holders: top 10 hold 38%",
    "value": null
+  },
+  {
+   "ts": "2026-12-24T02:01:45Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1450,8 +1450,8 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 13,
-   "checked": 60,
+   "scans": 14,
+   "checked": 61,
    "eligible": 22,
    "wheel": 2
   }
