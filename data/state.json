@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 329,
+ "scans": 330,
  "last_pick": {
   "DXepxEyZqMQeabM81mFSjnUcatzWbmkE58pxpR6LFCwQ": 1797984338.087894,
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
@@ -29,48 +29,6 @@
   "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p": 1798068796.5798469
  },
  "log": [
-  {
-   "ts": "2026-12-23T13:39:55Z",
-   "kind": "BLOCK",
-   "name": "ZPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T13:39:55Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T13:49:10Z",
-   "kind": "PASS",
-   "name": "GTFS / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T13:49:10Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T13:49:19Z",
-   "kind": "SELL",
-   "name": "GTFS / SOL",
-   "why": "time after 20 min",
-   "value": -0.0036
-  },
-  {
-   "ts": "2026-12-23T13:58:24Z",
-   "kind": "PASS",
-   "name": "GTFS / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-23T13:58:24Z",
    "kind": "BLOCK",
@@ -1428,6 +1386,48 @@
    "name": "KEKIUS / SOL",
    "why": "votes 0.4 (no: volume, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T00:01:13Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:01:13Z",
+   "kind": "BLOCK",
+   "name": "PLEDGY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:01:13Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:01:13Z",
+   "kind": "BLOCK",
+   "name": "GPRO / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:01:13Z",
+   "kind": "PASS",
+   "name": "KEKIUS / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T00:01:26Z",
+   "kind": "SELL",
+   "name": "KEKIUS / SOL",
+   "why": "time after 20 min",
+   "value": 0.0165
   }
  ],
  "daily": {
@@ -1448,6 +1448,12 @@
    "checked": 658,
    "eligible": 383,
    "wheel": 42
+  },
+  "2026-12-24": {
+   "scans": 1,
+   "checked": 5,
+   "eligible": 1,
+   "wheel": 0
   }
  },
  "last_errors": []
