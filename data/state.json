@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 345,
+ "scans": 346,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -29,20 +29,6 @@
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798072131.3187578
  },
  "log": [
-  {
-   "ts": "2026-12-23T16:46:07Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T16:46:07Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-23T16:46:07Z",
    "kind": "PASS",
@@ -1428,6 +1414,20 @@
    "name": "PLAY / SOL",
    "why": "votes 0.6 (no: volume, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T02:29:26Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T02:29:26Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1450,9 +1450,9 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 16,
-   "checked": 65,
-   "eligible": 25,
+   "scans": 17,
+   "checked": 67,
+   "eligible": 26,
    "wheel": 2
   }
  },
