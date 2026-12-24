@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 331,
+ "scans": 332,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -28,41 +28,6 @@
   "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p": 1798068796.5798469
  },
  "log": [
-  {
-   "ts": "2026-12-23T14:07:38Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T14:07:38Z",
-   "kind": "PASS",
-   "name": "Qavvi / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T14:07:38Z",
-   "kind": "PASS",
-   "name": "ROBO / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-23T14:17:07Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T14:26:34Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-23T14:26:34Z",
    "kind": "PASS",
@@ -1427,6 +1392,41 @@
    "name": "ELONIUS / SOL",
    "why": "votes 0.6 (no: momentum, volume)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T00:19:38Z",
+   "kind": "BLOCK",
+   "name": "PLEDGY / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:19:38Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:19:38Z",
+   "kind": "BLOCK",
+   "name": "GPRO / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:19:38Z",
+   "kind": "PASS",
+   "name": "KEKIUS / SOL",
+   "why": "votes 0.4 (no: momentum, volume, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T00:19:38Z",
+   "kind": "PASS",
+   "name": "PLAY / SOL",
+   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
+   "value": 0.2
   }
  ],
  "daily": {
@@ -1449,9 +1449,9 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 2,
-   "checked": 10,
-   "eligible": 3,
+   "scans": 3,
+   "checked": 15,
+   "eligible": 5,
    "wheel": 0
   }
  },
