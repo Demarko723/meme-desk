@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 334,
+ "scans": 335,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -29,27 +29,6 @@
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798072131.3187578
  },
  "log": [
-  {
-   "ts": "2026-12-23T15:03:37Z",
-   "kind": "BLOCK",
-   "name": "PUMPC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T15:03:46Z",
-   "kind": "SELL",
-   "name": "Monkey / SOL",
-   "why": "time after 20 min",
-   "value": -0.1468
-  },
-  {
-   "ts": "2026-12-23T15:13:06Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-23T15:13:06Z",
    "kind": "BUY",
@@ -1428,6 +1407,27 @@
    "name": "ELONIUS / SOL",
    "why": "votes 0.6 (no: volume, fresh flow)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T00:47:34Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:47:34Z",
+   "kind": "BLOCK",
+   "name": "BRO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T00:47:34Z",
+   "kind": "BLOCK",
+   "name": "GPRO / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
   }
  ],
  "daily": {
@@ -1450,8 +1450,8 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 5,
-   "checked": 25,
+   "scans": 6,
+   "checked": 28,
    "eligible": 8,
    "wheel": 1
   }
