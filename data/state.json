@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 367,
+ "scans": 368,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
-  "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
   "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4": 1798021532.558012,
   "9tuWgR6EmGmqLeAcUHsgdNXqPgyaiTtbsJtXef61jAYh": 1798016529.8095174,
   "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1798013768.2355256,
@@ -30,34 +29,6 @@
   "3NsVmmCi5GdJzQkrSHPbmBio3tY3bvLnCCmR1abxSt5U": 1798088271.596934
  },
  "log": [
-  {
-   "ts": "2026-12-24T00:10:26Z",
-   "kind": "BLOCK",
-   "name": "DGAi / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T00:10:26Z",
-   "kind": "BLOCK",
-   "name": "Clint / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T00:10:26Z",
-   "kind": "PASS",
-   "name": "KEKIUS / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-24T00:10:26Z",
-   "kind": "PASS",
-   "name": "ELONIUS / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-24T00:19:38Z",
    "kind": "BLOCK",
@@ -1429,6 +1400,34 @@
    "name": "USOV / SOL",
    "why": "time after 20 min",
    "value": 0.0026
+  },
+  {
+   "ts": "2026-12-24T05:53:14Z",
+   "kind": "BLOCK",
+   "name": "\u5973\u5152 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:53:14Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:53:14Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:53:14Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1451,13 +1450,11 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 38,
-   "checked": 190,
-   "eligible": 79,
+   "scans": 39,
+   "checked": 194,
+   "eligible": 80,
    "wheel": 8
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
