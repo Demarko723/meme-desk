@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 337,
+ "scans": 338,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -29,41 +29,6 @@
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798072131.3187578
  },
  "log": [
-  {
-   "ts": "2026-12-23T15:59:43Z",
-   "kind": "BLOCK",
-   "name": "AGE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T15:59:43Z",
-   "kind": "PASS",
-   "name": "USQR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T15:59:43Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +0.4%; 1h volume 18.4x liquidity; last 5m volume 0.89x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-23T15:59:43Z",
-   "kind": "RANDOM",
-   "name": "USOV / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T16:00:04Z",
-   "kind": "SELL",
-   "name": "Qavvi / SOL",
-   "why": "time after 20 min",
-   "value": 0.0651
-  },
   {
    "ts": "2026-12-23T16:09:10Z",
    "kind": "PASS",
@@ -1428,6 +1393,41 @@
    "name": "ELONIUS / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-24T01:15:22Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T01:15:22Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T01:15:22Z",
+   "kind": "BLOCK",
+   "name": "Clint / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T01:15:22Z",
+   "kind": "BLOCK",
+   "name": "GPRO / SOL",
+   "why": "Rug check: RugCheck hasn't indexed it yet",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T01:15:22Z",
+   "kind": "PASS",
+   "name": "QBTC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1450,9 +1450,9 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 8,
-   "checked": 39,
-   "eligible": 11,
+   "scans": 9,
+   "checked": 44,
+   "eligible": 12,
    "wheel": 2
   }
  },
