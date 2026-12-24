@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 363,
+ "scans": 364,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "J7EbNq3rNf2WhyBn21JJ3a42HoxWVZZjQD7dFkCiWpYN": 1798004914.2784517,
@@ -9,7 +9,6 @@
   "9tuWgR6EmGmqLeAcUHsgdNXqPgyaiTtbsJtXef61jAYh": 1798016529.8095174,
   "4N9WNvLc1mVBozaiLa8PQLtXn3vtQsHoHXAwfZFXXxR5": 1798013768.2355256,
   "DS7uAyXiAJPDSk8EQyMUw4vpDoYddMFis7PpNdnCGBF4": 1798014872.0988665,
-  "4PCQ1ohpdBUzkzeKK1DbcbgFoo2nbVRpG5QpCrd3LEa2": 1798002700.0033522,
   "Bv5yQfiMeaDRqVxW2STRrkgMHXDmLw8D1BdjC4sFrwac": 1798003807.605578,
   "EF2NMvQLDMK6ThaSruJAQzAK9HGEJricM3ML3V4PXnrf": 1798006574.5588965,
   "DAMRJeT4wfwLGcrP5zc5pycz9y5Gyz9HroAsCdYxWsv9": 1798017085.3412473,
@@ -27,67 +26,11 @@
   "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p": 1798068796.5798469,
   "HvwXn2n8C97TPLGG7yeEKS69fnRG6Lem6GNGvDs738vi": 1798086045.316893,
   "6M1hz5KwybrYnPp44tqr1pWV92dMGGKHeB3B8mH3DrfF": 1798079921.7305562,
-  "E2j6nFL6dpX3RuGbLxkXgHq68uQu619UUdNTvjVDy8xH": 1798081027.4042132,
+  "E2j6nFL6dpX3RuGbLxkXgHq68uQu619UUdNTvjVDy8xH": 1798089383.669093,
   "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx": 1798087153.392908,
   "3NsVmmCi5GdJzQkrSHPbmBio3tY3bvLnCCmR1abxSt5U": 1798088271.596934
  },
  "log": [
-  {
-   "ts": "2026-12-23T22:47:09Z",
-   "kind": "PASS",
-   "name": "PLAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T22:47:18Z",
-   "kind": "SELL",
-   "name": "PLAY / SOL",
-   "why": "time after 20 min",
-   "value": 0.0532
-  },
-  {
-   "ts": "2026-12-23T23:05:37Z",
-   "kind": "PASS",
-   "name": "PLAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-23T23:14:51Z",
-   "kind": "BLOCK",
-   "name": "DGAi / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T23:24:04Z",
-   "kind": "BLOCK",
-   "name": "CHRISTMAS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T23:24:04Z",
-   "kind": "BLOCK",
-   "name": "DGAi / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T23:24:04Z",
-   "kind": "BLOCK",
-   "name": "PLEDGY / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-23T23:24:04Z",
-   "kind": "PASS",
-   "name": "ELONIUS / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-23T23:33:16Z",
    "kind": "BLOCK",
@@ -1431,6 +1374,62 @@
    "name": "JUNE / SOL",
    "why": "time after 20 min",
    "value": 0.0775
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "BLOCK",
+   "name": "LEAR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "BLOCK",
+   "name": "EIM-1 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "BLOCK",
+   "name": "TRC20 / USDC",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.3%, 1h +2.2%; 1h volume 25.9x liquidity; last 5m volume 1.14x the hour's pace; 15m 11 buyers vs 10 sellers; inside",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-24T05:16:23Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1453,13 +1452,11 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 34,
-   "checked": 163,
-   "eligible": 71,
-   "wheel": 7
+   "scans": 35,
+   "checked": 170,
+   "eligible": 73,
+   "wheel": 8
   }
  },
- "last_errors": [
-  "gt HTTP 429"
- ]
+ "last_errors": []
 }
