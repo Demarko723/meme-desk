@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 369,
+ "scans": 370,
  "last_pick": {
   "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN": 1798018191.285632,
   "7rQSkdDivtLtWyEdhA1qwT784LLArtAzYUL6ewnivsb4": 1798021532.558012,
@@ -29,41 +29,6 @@
   "3NsVmmCi5GdJzQkrSHPbmBio3tY3bvLnCCmR1abxSt5U": 1798088271.596934
  },
  "log": [
-  {
-   "ts": "2026-12-24T00:19:38Z",
-   "kind": "PASS",
-   "name": "PLAY / SOL",
-   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
-   "value": 0.2
-  },
-  {
-   "ts": "2026-12-24T00:28:51Z",
-   "kind": "BLOCK",
-   "name": "DGAi / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T00:28:51Z",
-   "kind": "BLOCK",
-   "name": "GPRO / SOL",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T00:28:51Z",
-   "kind": "BLOCK",
-   "name": "Clint / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-24T00:28:51Z",
-   "kind": "BLOCK",
-   "name": "BRO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-24T00:28:51Z",
    "kind": "PASS",
@@ -1428,6 +1393,41 @@
    "name": "JUNE / SOL",
    "why": "votes 0.6 (no: fresh flow, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-24T06:11:54Z",
+   "kind": "BLOCK",
+   "name": "CHRISTMAS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T06:11:54Z",
+   "kind": "BLOCK",
+   "name": "DGAi / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-24T06:11:54Z",
+   "kind": "PASS",
+   "name": "JUNE / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T06:11:54Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-24T06:11:54Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1450,9 +1450,9 @@
    "wheel": 42
   },
   "2026-12-24": {
-   "scans": 40,
-   "checked": 198,
-   "eligible": 82,
+   "scans": 41,
+   "checked": 203,
+   "eligible": 85,
    "wheel": 8
   }
  },
