@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 529,
+ "scans": 530,
  "last_pick": {
-  "DkrQVGW9v9wySkoJzzT2aXfAYfu5tMgtG47FoMDCRMqS": 1798124850.4707248,
   "DgS4awkmGFnPHZcy3fbDTpfHgGkHrEP48jiZy7gHhYhe": 1798125403.6083806,
   "6Xzjw5dmbvwv8hKi7VQhzSpZfkDBx9dJKmjGU8QXwaBi": 1798134829.5914502,
   "pUy6mqaPuLG4GwsWouqvoHTgmzybxRr2D918HRTnqjz": 1798127064.0994914,
@@ -61,65 +60,10 @@
   "AAXobtDH44uGncfhiMfE726szPQavHcEZT2d3qc2jsja": 1798207458.783665,
   "GfVsTyj1NDWEA9bHV9VkbiemP7StgLurSeEp3tamdX51": 1798208013.483288,
   "FGpJKtzuHr53CNzhKyxn9Q5r7SDv8xdizh5qwpnLYByc": 1798209692.7487671,
-  "FcEVzn2YLW3xWmpH29TmqCByTDMESfcF5DBp9KCmKUwX": 1798210247.514037
+  "FcEVzn2YLW3xWmpH29TmqCByTDMESfcF5DBp9KCmKUwX": 1798210247.514037,
+  "9MkWQZhJqCuTkZ2oyoxe3ZbBNgXTsTfDVxh2A4WKoBfv": 1798211356.7970545
  },
  "log": [
-  {
-   "ts": "2026-12-25T12:03:56Z",
-   "kind": "BLOCK",
-   "name": "HELP / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T12:03:56Z",
-   "kind": "PASS",
-   "name": "SANT / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-25T12:03:56Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T12:03:56Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T12:03:56Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T12:04:16Z",
-   "kind": "SELL",
-   "name": "USOV / SOL",
-   "why": "time after 20 min",
-   "value": 0.01
-  },
-  {
-   "ts": "2026-12-25T12:13:09Z",
-   "kind": "BLOCK",
-   "name": "HELP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T12:13:09Z",
-   "kind": "BLOCK",
-   "name": "JELLYT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-25T12:13:09Z",
    "kind": "BLOCK",
@@ -1463,6 +1407,62 @@
    "name": "USOV / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "BLOCK",
+   "name": "JELLYT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "BLOCK",
+   "name": "BOO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "BLOCK",
+   "name": "HELP / SOL",
+   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "BUY",
+   "name": "USFF / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 15.6x liquidity; last 5m volume 3.69x the hour's pace; 15m 231 buyers vs 116 sellers; insider wallets hold 0.0",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-25T15:09:16Z",
+   "kind": "RANDOM",
+   "name": "USFF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T15:09:58Z",
+   "kind": "SELL",
+   "name": "USFF / SOL",
+   "why": "time after 20 min",
+   "value": -0.0091
   }
  ],
  "daily": {
@@ -1491,10 +1491,10 @@
    "wheel": 42
   },
   "2026-12-25": {
-   "scans": 91,
-   "checked": 852,
-   "eligible": 602,
-   "wheel": 57
+   "scans": 92,
+   "checked": 858,
+   "eligible": 605,
+   "wheel": 58
   }
  },
  "last_errors": []
