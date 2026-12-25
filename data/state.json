@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 527,
+ "scans": 528,
  "last_pick": {
   "DkrQVGW9v9wySkoJzzT2aXfAYfu5tMgtG47FoMDCRMqS": 1798124850.4707248,
   "DgS4awkmGFnPHZcy3fbDTpfHgGkHrEP48jiZy7gHhYhe": 1798125403.6083806,
@@ -60,72 +60,10 @@
   "BqnEdDTwAU13CMEAEQYpiLqgNCtVCGqB9isrYukbsD3x": 1798206354.099967,
   "AAXobtDH44uGncfhiMfE726szPQavHcEZT2d3qc2jsja": 1798207458.783665,
   "GfVsTyj1NDWEA9bHV9VkbiemP7StgLurSeEp3tamdX51": 1798208013.483288,
-  "FGpJKtzuHr53CNzhKyxn9Q5r7SDv8xdizh5qwpnLYByc": 1798209692.7487671
+  "FGpJKtzuHr53CNzhKyxn9Q5r7SDv8xdizh5qwpnLYByc": 1798209692.7487671,
+  "FcEVzn2YLW3xWmpH29TmqCByTDMESfcF5DBp9KCmKUwX": 1798210247.514037
  },
  "log": [
-  {
-   "ts": "2026-12-25T11:45:25Z",
-   "kind": "PASS",
-   "name": "JELLYT / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T11:45:25Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-25T11:45:25Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.2%, 1h +2.2%; 1h volume 3.3x liquidity; last 5m volume 1.06x the hour's pace; 15m 322 buyers vs 161 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-25T11:45:25Z",
-   "kind": "RANDOM",
-   "name": "DOF / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T11:54:41Z",
-   "kind": "BLOCK",
-   "name": "JELLYT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T11:54:41Z",
-   "kind": "BLOCK",
-   "name": "YANG / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T11:54:41Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T11:54:41Z",
-   "kind": "BLOCK",
-   "name": "HELP / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T11:54:41Z",
-   "kind": "PASS",
-   "name": "SANT / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-25T11:54:41Z",
    "kind": "PASS",
@@ -1462,6 +1400,69 @@
    "name": "FCR / SOL",
    "why": "time after 20 min",
    "value": 0.0005
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "BLOCK",
+   "name": "JELLYT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "BLOCK",
+   "name": "Christmas / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "BLOCK",
+   "name": "BOO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "BLOCK",
+   "name": "YANG / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.3%, 1h +0.2%; 1h volume 5.1x liquidity; last 5m volume 0.93x the hour's pace; 15m 303 buyers vs 157 sellers; insid",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-25T14:50:47Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1490,10 +1491,10 @@
    "wheel": 42
   },
   "2026-12-25": {
-   "scans": 89,
-   "checked": 837,
-   "eligible": 595,
-   "wheel": 55
+   "scans": 90,
+   "checked": 845,
+   "eligible": 599,
+   "wheel": 56
   }
  },
  "last_errors": []
