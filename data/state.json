@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 572,
+ "scans": 573,
  "last_pick": {
   "HRvcCAvzgVixNb73t8tX1MMpEiFHAMHXhvYxeFDJsRPj": 1798149303.3788934,
   "C8mz1Jngd5Zt3qV54pqoWfqNq66krJzcjpHuhbF6pKxi": 1798157648.7306268,
@@ -64,62 +64,6 @@
   "7zT1QWeAdY6V5XbH6QjqSkQAincUtvH4HuNR3fFaeT1p": 1798230783.4779108
  },
  "log": [
-  {
-   "ts": "2026-12-25T18:24:09Z",
-   "kind": "SELL",
-   "name": "SANT / SOL",
-   "why": "time after 20 min",
-   "value": -0.161
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "BLOCK",
-   "name": "TAPP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "BLOCK",
-   "name": "P27 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "BLOCK",
-   "name": "\u6211\u8981\u4e00\u676f / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-25T18:33:00Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-25T18:33:00Z",
    "kind": "PASS",
@@ -1463,6 +1407,62 @@
    "name": "USFF / SOL",
    "why": "time after 20 min",
    "value": 0.0051
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "BLOCK",
+   "name": "TEX / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "SANT / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-25T21:47:07Z",
+   "kind": "PASS",
+   "name": "JESUS / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1491,9 +1491,9 @@
    "wheel": 42
   },
   "2026-12-25": {
-   "scans": 134,
-   "checked": 1209,
-   "eligible": 853,
+   "scans": 135,
+   "checked": 1217,
+   "eligible": 860,
    "wheel": 81
   }
  },
