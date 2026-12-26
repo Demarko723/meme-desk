@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 701,
+ "scans": 702,
  "last_pick": {
   "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2": 1798221357.7345545,
   "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP": 1798248582.2649326,
@@ -48,48 +48,6 @@
   "J1FfH6e98bojUP7j7gsFLeayNmjPCfhcKrBJu7aFfokV": 1798302542.632065
  },
  "log": [
-  {
-   "ts": "2026-12-26T14:37:37Z",
-   "kind": "BLOCK",
-   "name": "UGR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T14:37:37Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-26T14:37:37Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-26T14:37:37Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T14:37:37Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T14:37:37Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-26T14:37:37Z",
    "kind": "PASS",
@@ -1447,6 +1405,48 @@
    "name": "XPAY / SOL",
    "why": "time after 20 min",
    "value": 0.0259
+  },
+  {
+   "ts": "2026-12-26T17:43:13Z",
+   "kind": "BLOCK",
+   "name": "Freenet / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T17:43:13Z",
+   "kind": "BLOCK",
+   "name": "YANG / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T17:43:13Z",
+   "kind": "BLOCK",
+   "name": "\u91cf\u5b50\u732b / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T17:43:13Z",
+   "kind": "BLOCK",
+   "name": "\u91cf\u5b50\u732b / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T17:43:13Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T17:43:13Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1481,9 +1481,9 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 114,
-   "checked": 961,
-   "eligible": 587,
+   "scans": 115,
+   "checked": 967,
+   "eligible": 589,
    "wheel": 58
   }
  },
