@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 741,
+ "scans": 742,
  "last_pick": {
   "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP": 1798248582.2649326,
   "Go4xffmuQ1hm3mG1oAXrN1otd7uXCnjPu7aw9PwNYqT4": 1798252490.5493248,
@@ -45,51 +45,10 @@
   "tm83imhDx8B92Mq1fcxGg77u7MBX89iLbPb2qFY3kYN": 1798323627.618981,
   "6aa6B56kZwEza6t1QGaXxatadRrbmG3YCiTWZenW21Bg": 1798324181.9371831,
   "9w5KXHrV2sCukBW8P2vN5cDCADwuGKx24M39vNCZf5uS": 1798325856.7698648,
-  "5HwooWcWwjGbqgiURU3vfc6B1c7hXSdoa2MezYMgZsrX": 1798326411.858026
+  "5HwooWcWwjGbqgiURU3vfc6B1c7hXSdoa2MezYMgZsrX": 1798326411.858026,
+  "2s3q4rGCtwZju46dRbhrfum1CNfW4XseGEsk8k9FPji5": 1798329183.1578267
  },
  "log": [
-  {
-   "ts": "2026-12-26T19:34:05Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T19:34:05Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T19:34:05Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T19:34:05Z",
-   "kind": "BUY",
-   "name": "UGR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.4%, 1h +5.8%; 1h volume 78.4x liquidity; last 5m volume 1.67x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T19:34:05Z",
-   "kind": "RANDOM",
-   "name": "USFF / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T19:34:35Z",
-   "kind": "SELL",
-   "name": "XPAY / SOL",
-   "why": "time after 20 min",
-   "value": -0.002
-  },
   {
    "ts": "2026-12-26T19:43:19Z",
    "kind": "BLOCK",
@@ -1447,6 +1406,48 @@
    "name": "FCR / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T23:53:03Z",
+   "kind": "BLOCK",
+   "name": "Cuba / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T23:53:03Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-26T23:53:03Z",
+   "kind": "PASS",
+   "name": "ZANT / SOL",
+   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
+   "value": 0.2
+  },
+  {
+   "ts": "2026-12-26T23:53:03Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T23:53:03Z",
+   "kind": "BUY",
+   "name": "$1PILLY / SOL",
+   "why": "votes 0.8 \u00b7 5m +1.8%, 1h +14.1%; 1h volume 3.0x liquidity; 15m 397 buyers vs 175 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T23:53:03Z",
+   "kind": "RANDOM",
+   "name": "ZANT / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1481,10 +1482,10 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 154,
-   "checked": 1256,
-   "eligible": 778,
-   "wheel": 79
+   "scans": 155,
+   "checked": 1261,
+   "eligible": 782,
+   "wheel": 80
   }
  },
  "last_errors": []
