@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 590,
+ "scans": 591,
  "last_pick": {
   "Ff4mFPY1RbvXs4G5FwGxEZy6AX8oU8B5wKuwiXwHewML": 1798214128.6095579,
   "3NjtPorojLUEcFgX3HobuWNdoFzXJAN1C8bYFnQYPaF7": 1798184695.4099355,
@@ -43,7 +43,7 @@
   "FGpJKtzuHr53CNzhKyxn9Q5r7SDv8xdizh5qwpnLYByc": 1798209692.7487671,
   "FcEVzn2YLW3xWmpH29TmqCByTDMESfcF5DBp9KCmKUwX": 1798210247.514037,
   "9MkWQZhJqCuTkZ2oyoxe3ZbBNgXTsTfDVxh2A4WKoBfv": 1798211356.7970545,
-  "Go4xffmuQ1hm3mG1oAXrN1otd7uXCnjPu7aw9PwNYqT4": 1798219146.6849434,
+  "Go4xffmuQ1hm3mG1oAXrN1otd7uXCnjPu7aw9PwNYqT4": 1798245237.6130023,
   "DYPJ3TEHdf5T5F85DfQoDuJJRBgEh3K39pNUmWT6MecR": 1798226909.7812676,
   "5NPD7SPukh4bXjuBu1xcJH5mwjQWhmb3AWvhciNMuGVf": 1798215237.9285543,
   "DTa7VSgNnkMrGjwbagi3hZToZv6SQCmgoBr7X6sutKhD": 1798235782.221589,
@@ -61,69 +61,6 @@
   "ASFT54SrXivEb34YXUrr8rsqqroouKazcTKp8Mg94ZTj": 1798243567.0834553
  },
  "log": [
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "GOAT / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "JELLYT / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "BLOCK",
-   "name": "MEMEMAS / SOL",
-   "why": "Rug check: Creator history of rugged tokens",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "JESUS / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T21:19:16Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-25T21:28:28Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-25T21:28:28Z",
    "kind": "PASS",
@@ -1460,6 +1397,69 @@
    "name": "ZECARD / SOL",
    "why": "time after 20 min",
    "value": 0.2427
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "BLOCK",
+   "name": "JOB / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "BLOCK",
+   "name": "GOAT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "PASS",
+   "name": "TAPP / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "BUY",
+   "name": "FCR / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 24.2x liquidity; last 5m volume 0.75x the hour's pace; 15m 11 buyers vs 10 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T00:33:57Z",
+   "kind": "RANDOM",
+   "name": "TAPP / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T00:34:24Z",
+   "kind": "SELL",
+   "name": "XPAY / SOL",
+   "why": "time after 20 min",
+   "value": -0.033
   }
  ],
  "daily": {
@@ -1494,10 +1494,10 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 3,
-   "checked": 21,
-   "eligible": 11,
-   "wheel": 2
+   "scans": 4,
+   "checked": 28,
+   "eligible": 15,
+   "wheel": 3
   }
  },
  "last_errors": []
