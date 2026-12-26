@@ -1,12 +1,11 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 646,
+ "scans": 647,
  "last_pick": {
   "Ff4mFPY1RbvXs4G5FwGxEZy6AX8oU8B5wKuwiXwHewML": 1798214128.6095579,
   "4JwFXiSRxS6BLHseaukSe8VV4vCHyKrqYQsjLUCLS7XJ": 1798202460.913934,
   "GaCNMgGQbHkZvSfSaoptF3sm6zY5hh4gP1EwxmjwF26T": 1798194663.8432121,
-  "4WF4hXKHwjh8WMHinQKhyz2K8D81mLPPYECjNd4qdxtm": 1798189684.2973526,
   "3mZGD1NbVc3Mh3aAXT8bFWwgeoGVeva4BsLqnKcnMmSc": 1798190791.2475145,
   "2y331omXXLZM8MBa2dx2L3QMqVR648iZRsuqzqwoRQYG": 1798191897.850671,
   "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2": 1798221357.7345545,
@@ -54,62 +53,6 @@
   "BwoMT9oPKFpj1jkHrjM5t4evbYqkaLqYDytVHE4aXMQU": 1798275832.2381995
  },
  "log": [
-  {
-   "ts": "2026-12-26T06:08:03Z",
-   "kind": "BLOCK",
-   "name": "FMM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T06:08:03Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T06:08:03Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T06:08:03Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-26T06:08:03Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T06:08:03Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T06:08:33Z",
-   "kind": "SELL",
-   "name": "FCR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0136
-  },
-  {
-   "ts": "2026-12-26T06:17:15Z",
-   "kind": "BLOCK",
-   "name": "FMM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-26T06:17:15Z",
    "kind": "PASS",
@@ -1453,6 +1396,62 @@
    "name": "FOLIO / SOL",
    "why": "time after 20 min",
    "value": 0.0207
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "PASS",
+   "name": "TAPP / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T09:13:14Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T09:13:35Z",
+   "kind": "SELL",
+   "name": "USFF / SOL",
+   "why": "time after 20 min",
+   "value": 0.0099
   }
  ],
  "daily": {
@@ -1487,9 +1486,9 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 59,
-   "checked": 455,
-   "eligible": 247,
+   "scans": 60,
+   "checked": 462,
+   "eligible": 253,
    "wheel": 30
   }
  },
