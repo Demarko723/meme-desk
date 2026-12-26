@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 728,
+ "scans": 729,
  "last_pick": {
   "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP": 1798248582.2649326,
   "Go4xffmuQ1hm3mG1oAXrN1otd7uXCnjPu7aw9PwNYqT4": 1798252490.5493248,
@@ -48,27 +48,6 @@
   "3owQyaQ1oZBARfk4Dn9MiQqJbGQjsn8GSXG6XALk4aJz": 1798321417.6872435
  },
  "log": [
-  {
-   "ts": "2026-12-26T18:29:24Z",
-   "kind": "PASS",
-   "name": "ARRAKEEN / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T18:29:24Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-26T18:29:24Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +0.5%; 1h volume 5.9x liquidity; last 5m volume 0.78x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-26T18:29:24Z",
    "kind": "RANDOM",
@@ -1447,6 +1426,27 @@
    "name": "TENEO / SOL",
    "why": "time after 20 min",
    "value": 0.0141
+  },
+  {
+   "ts": "2026-12-26T21:52:50Z",
+   "kind": "BLOCK",
+   "name": "JELLYFUND / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T21:52:50Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T21:52:50Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1481,9 +1481,9 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 141,
-   "checked": 1182,
-   "eligible": 724,
+   "scans": 142,
+   "checked": 1185,
+   "eligible": 726,
    "wheel": 73
   }
  },
