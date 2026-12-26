@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 668,
+ "scans": 669,
  "last_pick": {
   "Ff4mFPY1RbvXs4G5FwGxEZy6AX8oU8B5wKuwiXwHewML": 1798214128.6095579,
   "4JwFXiSRxS6BLHseaukSe8VV4vCHyKrqYQsjLUCLS7XJ": 1798202460.913934,
@@ -54,48 +54,6 @@
   "HzZTRkAMyFejxegZQYMuRjjgpqF7PpwsXZ8F24cm2DpQ": 1798285836.1567032
  },
  "log": [
-  {
-   "ts": "2026-12-26T09:31:54Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T09:31:54Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T09:31:54Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-26T09:31:54Z",
-   "kind": "PASS",
-   "name": "TAPP / SOL",
-   "why": "votes 0.4 (no: momentum, volume, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-26T09:31:54Z",
-   "kind": "BUY",
-   "name": "GTFS / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.6%, 1h +1.2%; 1h volume 5.8x liquidity; last 5m volume 3.38x the hour's pace; 15m 47 buyers vs 29 sellers; insider",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-26T09:31:54Z",
-   "kind": "RANDOM",
-   "name": "NBC / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-26T09:32:28Z",
    "kind": "SELL",
@@ -1453,6 +1411,48 @@
    "name": "FCR / SOL",
    "why": "time after 20 min",
    "value": -0.0045
+  },
+  {
+   "ts": "2026-12-26T12:36:59Z",
+   "kind": "BLOCK",
+   "name": "IFRG / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T12:36:59Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T12:36:59Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-26T12:36:59Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T12:36:59Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T12:36:59Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1487,9 +1487,9 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 81,
-   "checked": 650,
-   "eligible": 377,
+   "scans": 82,
+   "checked": 656,
+   "eligible": 382,
    "wheel": 41
   }
  },
