@@ -1,12 +1,11 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 608,
+ "scans": 609,
  "last_pick": {
   "Ff4mFPY1RbvXs4G5FwGxEZy6AX8oU8B5wKuwiXwHewML": 1798214128.6095579,
   "3NjtPorojLUEcFgX3HobuWNdoFzXJAN1C8bYFnQYPaF7": 1798184695.4099355,
   "CB6LT5hcPVYz5midzfCwnakNC8dzwvsSER8ZszmrkMQb": 1798187472.012007,
-  "GyBe4H9KoTSJHVDkaDSX5kM6eAV8SuNrqBjWgh3k4Zm2": 1798168733.184154,
   "9xxJqTXFR1p8c1AnXyWqmWiVsC9atgtfPj8xcDscg86Q": 1798169287.186317,
   "EV3Uhpu7M3cY7pHsLKBP85Lyu1U8aT3LesrrXBWxVFYQ": 1798169838.2554002,
   "5svf6hwFpgvxcnfJ4dNViFZ3QKTVNWxi2GFDSbyRKmnY": 1798170391.3487394,
@@ -60,48 +59,6 @@
   "9jVScMPu81txq2VqVusJh9P375i4SEHpG6C46YJzQ9CM": 1798253610.1453967
  },
  "log": [
-  {
-   "ts": "2026-12-25T23:38:31Z",
-   "kind": "BLOCK",
-   "name": "HELP / SOL",
-   "why": "Rug check: Top 10 holders high ownership, Single holder ownership",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:38:55Z",
-   "kind": "SELL",
-   "name": "FCR / SOL",
-   "why": "time after 20 min",
-   "value": -0.0042
-  },
-  {
-   "ts": "2026-12-25T23:47:42Z",
-   "kind": "BLOCK",
-   "name": "YANG / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:47:42Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T23:47:42Z",
-   "kind": "BLOCK",
-   "name": "GENESIS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:47:42Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-25T23:47:42Z",
    "kind": "PASS",
@@ -1459,6 +1416,48 @@
    "name": "USOV / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-26T03:21:25Z",
+   "kind": "BLOCK",
+   "name": "GOAT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T03:21:25Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T03:21:25Z",
+   "kind": "BLOCK",
+   "name": "MITNC / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T03:21:25Z",
+   "kind": "PASS",
+   "name": "TAPP / SOL",
+   "why": "votes 0.4 (no: momentum, volume, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-26T03:21:25Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-26T03:21:45Z",
+   "kind": "SELL",
+   "name": "JellyStocks / SOL",
+   "why": "stop after 8 min",
+   "value": -0.2875
   }
  ],
  "daily": {
@@ -1493,9 +1492,9 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 21,
-   "checked": 155,
-   "eligible": 85,
+   "scans": 22,
+   "checked": 160,
+   "eligible": 87,
    "wheel": 12
   }
  },
