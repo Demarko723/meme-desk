@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 709,
+ "scans": 710,
  "last_pick": {
   "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP": 1798248582.2649326,
   "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv": 1798229124.4290013,
@@ -46,107 +46,10 @@
   "J1FfH6e98bojUP7j7gsFLeayNmjPCfhcKrBJu7aFfokV": 1798302542.632065,
   "A15h5GrvjyVTCSVx4TN3MwcQTJBwsERBs6GiMiz6pCcg": 1798308654.3290286,
   "6D3pHTi2KN7MTVEHgv7CgssFWvpJvJMkKmjELqfr792N": 1798310318.0998397,
-  "2Q3s4pjrn5nqguuuUAZfDqNJeewo1iLQvTRGBfZcau1C": 1798310871.8144212
+  "2Q3s4pjrn5nqguuuUAZfDqNJeewo1iLQvTRGBfZcau1C": 1798310871.8144212,
+  "EWph3RaYXnfrcwXfFdEz5EVJQsgToyAThEYg9do8Cg9g": 1798311433.0387373
  },
  "log": [
-  {
-   "ts": "2026-12-26T15:51:52Z",
-   "kind": "PASS",
-   "name": "TAPP / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T15:51:52Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T15:51:52Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T15:51:52Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T15:51:52Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +0.3%; 1h volume 6.4x liquidity; last 5m volume 1.17x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T15:51:52Z",
-   "kind": "RANDOM",
-   "name": "TAPP / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "BLOCK",
-   "name": "Freenet / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "BLOCK",
-   "name": "HELP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "PASS",
-   "name": "TAPP / SOL",
-   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
-   "value": 0.2
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T16:01:06Z",
-   "kind": "BUY",
-   "name": "FCR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +0.7%; 1h volume 6.7x liquidity; last 5m volume 1.17x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-26T16:01:06Z",
    "kind": "RANDOM",
@@ -1448,6 +1351,104 @@
    "name": "FCR / SOL",
    "why": "time after 20 min",
    "value": 0.0056
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "UGR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "BLOCK",
+   "name": "ATTENTION / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "BLOCK",
+   "name": "YANG / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "BLOCK",
+   "name": "\u91cf\u5b50\u732b / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "BLOCK",
+   "name": "Freenet / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "BUY",
+   "name": "UGR / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.0%, 1h +0.1%; 1h volume 11.7x liquidity; last 5m volume 0.85x the hour's pace; 15m 152 buyers vs 36 sellers; insid",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-26T18:57:13Z",
+   "kind": "RANDOM",
+   "name": "TENEO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T18:58:07Z",
+   "kind": "SELL",
+   "name": "USFF / SOL",
+   "why": "time after 3 min",
+   "value": 0.0047
   }
  ],
  "daily": {
@@ -1482,10 +1483,10 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 122,
-   "checked": 1035,
-   "eligible": 631,
-   "wheel": 64
+   "scans": 123,
+   "checked": 1047,
+   "eligible": 639,
+   "wheel": 65
   }
  },
  "last_errors": []
