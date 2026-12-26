@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 602,
+ "scans": 603,
  "last_pick": {
   "Ff4mFPY1RbvXs4G5FwGxEZy6AX8oU8B5wKuwiXwHewML": 1798214128.6095579,
   "3NjtPorojLUEcFgX3HobuWNdoFzXJAN1C8bYFnQYPaF7": 1798184695.4099355,
@@ -59,86 +59,10 @@
   "ASFT54SrXivEb34YXUrr8rsqqroouKazcTKp8Mg94ZTj": 1798243567.0834553,
   "9m2FjyqRDsXvJ17a6uKPDXKTVBae4ZQmjUKDARJhJ3Nv": 1798247474.6088543,
   "2zQGjWS1cDwoexX8GHLYVN3GAC83jJAu8R8VUFne6AGX": 1798249145.8203151,
-  "2wPmLYN8Hcn1uGskWGWaTny4heK3wUM96514nyGxU54W": 1798251383.0779536
+  "2wPmLYN8Hcn1uGskWGWaTny4heK3wUM96514nyGxU54W": 1798251383.0779536,
+  "FeWxkxiCfv1YFaEqWfL8H8vGgFpqr49k3v32dm581x1x": 1798251936.1323452
  },
  "log": [
-  {
-   "ts": "2026-12-25T22:52:33Z",
-   "kind": "SELL",
-   "name": "USOV / SOL",
-   "why": "time after 20 min",
-   "value": 0.0054
-  },
-  {
-   "ts": "2026-12-25T22:52:33Z",
-   "kind": "NOFILL",
-   "name": "USOV / SOL",
-   "why": "no trade within 3 minutes of the planned entry",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "BLOCK",
-   "name": "YANG / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "BLOCK",
-   "name": "OpenBot / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "PASS",
-   "name": "JESUS / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "PASS",
-   "name": "ZECARD / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-25T23:01:24Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-25T23:01:46Z",
    "kind": "SELL",
@@ -1461,6 +1385,83 @@
    "name": "USFF / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "BLOCK",
+   "name": "GOAT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "BLOCK",
+   "name": "Pyon / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "BLOCK",
+   "name": "HELP / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "PASS",
+   "name": "ZECARD / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "PASS",
+   "name": "JELLYT / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "BUY",
+   "name": "VAR / SOL",
+   "why": "votes 1.0 \u00b7 5m +2.3%, 1h +10.8%; 1h volume 8.0x liquidity; last 5m volume 0.97x the hour's pace; 15m 190 buyers vs 84 sellers; insid",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-26T02:25:36Z",
+   "kind": "RANDOM",
+   "name": "ZECARD / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1495,10 +1496,10 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 15,
-   "checked": 104,
-   "eligible": 56,
-   "wheel": 8
+   "scans": 16,
+   "checked": 114,
+   "eligible": 62,
+   "wheel": 9
   }
  },
  "last_errors": []
