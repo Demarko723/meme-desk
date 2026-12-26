@@ -1,14 +1,13 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 640,
+ "scans": 641,
  "last_pick": {
   "Ff4mFPY1RbvXs4G5FwGxEZy6AX8oU8B5wKuwiXwHewML": 1798214128.6095579,
   "CB6LT5hcPVYz5midzfCwnakNC8dzwvsSER8ZszmrkMQb": 1798187472.012007,
   "6sJkZMsFVnRSNrquyd1KQqVwzuFUjmDbywsJsbqohZjL": 1798186917.0200799,
   "4JwFXiSRxS6BLHseaukSe8VV4vCHyKrqYQsjLUCLS7XJ": 1798202460.913934,
   "GaCNMgGQbHkZvSfSaoptF3sm6zY5hh4gP1EwxmjwF26T": 1798194663.8432121,
-  "7mX5SrYEWcHBX56cw52GLHAkBCTYJ4nzuFzuSSgkCdVw": 1798186361.0493507,
   "Ft3gojBMW1Jit5PiidC72EbXQ9s8NoMAPB47wP1bNUaT": 1798188024.2541745,
   "4WF4hXKHwjh8WMHinQKhyz2K8D81mLPPYECjNd4qdxtm": 1798189684.2973526,
   "3mZGD1NbVc3Mh3aAXT8bFWwgeoGVeva4BsLqnKcnMmSc": 1798190791.2475145,
@@ -56,76 +55,6 @@
   "GCyVwv2wZ1cKC7DyR38xcSQeaDYdZAE2vSW7aFGkEQLJ": 1798270824.7747886
  },
  "log": [
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "BLOCK",
-   "name": "FMM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "BLOCK",
-   "name": "FMM / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "BUY",
-   "name": "NBC / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +1.6%; 1h volume 2.9x liquidity; 15m 255 buyers vs 129 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T05:02:55Z",
-   "kind": "RANDOM",
-   "name": "NBC / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T05:03:26Z",
-   "kind": "SELL",
-   "name": "VAR / SOL",
-   "why": "time after 20 min",
-   "value": 0.031
-  },
-  {
-   "ts": "2026-12-26T05:12:06Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-26T05:12:06Z",
    "kind": "BLOCK",
@@ -1455,6 +1384,76 @@
    "name": "XPAY / SOL",
    "why": "time after 8 min",
    "value": 0.0391
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "BLOCK",
+   "name": "FlyTrader / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "BLOCK",
+   "name": "UGR / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "BLOCK",
+   "name": "HELP / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "PASS",
+   "name": "TAPP / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-26T08:17:25Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1489,9 +1488,9 @@
    "wheel": 89
   },
   "2026-12-26": {
-   "scans": 53,
-   "checked": 400,
-   "eligible": 216,
+   "scans": 54,
+   "checked": 410,
+   "eligible": 221,
    "wheel": 26
   }
  },
