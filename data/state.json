@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 760,
+ "scans": 761,
  "last_pick": {
   "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN": 1798257503.6195283,
   "BTEM2Bz9AVS9HLzxU7mYeoLfDZSNacaXaFgux1hPYHtQ": 1798266945.4016523,
@@ -47,41 +47,6 @@
   "VxuABk5mtE7UBLZwN3vFdW5dWeYStJGgt7e61j2a4kN": 1798334724.1138365
  },
  "log": [
-  {
-   "ts": "2026-12-26T22:20:27Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-26T22:20:27Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-26T22:20:27Z",
-   "kind": "BUY",
-   "name": "VAR / SOL",
-   "why": "votes 1.0 \u00b7 5m +2.6%, 1h +8.7%; 1h volume 2.4x liquidity; last 5m volume 0.91x the hour's pace; 15m 231 buyers vs 134 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-26T22:20:27Z",
-   "kind": "RANDOM",
-   "name": "VAR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-26T22:29:41Z",
-   "kind": "BLOCK",
-   "name": "X / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-26T22:29:41Z",
    "kind": "BLOCK",
@@ -1446,6 +1411,41 @@
    "name": "$1PILLY / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T02:49:03Z",
+   "kind": "BLOCK",
+   "name": "HNY2027 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T02:49:03Z",
+   "kind": "BLOCK",
+   "name": "RFN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T02:49:03Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T02:49:03Z",
+   "kind": "PASS",
+   "name": "ZANT / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T02:49:16Z",
+   "kind": "SELL",
+   "name": "FCR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0077
   }
  ],
  "daily": {
@@ -1486,11 +1486,13 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 18,
-   "checked": 112,
-   "eligible": 86,
+   "scans": 19,
+   "checked": 116,
+   "eligible": 88,
    "wheel": 10
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
