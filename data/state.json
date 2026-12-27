@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 846,
+ "scans": 847,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
@@ -54,45 +54,10 @@
   "AgfB2mtN2y1yc6PLnpwNUkP1zSMmzAbE1fCe9pmC5mY7": 1798373108.795329,
   "T4TPwi7BA3p6Zh1Lu8oFJEsicY2T5Cqj1NzUMcPGeui": 1798384221.2967072,
   "6n1toNW55LbnGXGuHatQ1T9jJwyv3bb9mYVTnJ3S2mCu": 1798377564.8167138,
-  "AD4Pcd1jep6JQRqWDykNkEvoCh6Wp8w9XeKKJvHwGbaT": 1798379775.2696707,
+  "AD4Pcd1jep6JQRqWDykNkEvoCh6Wp8w9XeKKJvHwGbaT": 1798387538.0369468,
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798381444.8648748
  },
  "log": [
-  {
-   "ts": "2026-12-27T11:37:13Z",
-   "kind": "BUY",
-   "name": "Hedwig / SOL",
-   "why": "votes 0.8 \u00b7 5m +8.0%, 1h +26.5%; 1h volume 5.3x liquidity; 15m 445 buyers vs 319 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T11:37:13Z",
-   "kind": "RANDOM",
-   "name": "UGR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T11:37:48Z",
-   "kind": "SELL",
-   "name": "UGR / SOL",
-   "why": "time after 20 min",
-   "value": -0.0035
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-27T11:46:39Z",
    "kind": "BLOCK",
@@ -1457,6 +1422,41 @@
    "name": "Hedwig / SOL",
    "why": "votes 0.6 (no: momentum, fresh flow)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T16:05:38Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:05:38Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T16:05:38Z",
+   "kind": "PASS",
+   "name": "Hedwig / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-27T16:05:38Z",
+   "kind": "BUY",
+   "name": "FCR / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.5%, 1h +1.5%; 1h volume 6.7x liquidity; last 5m volume 1.09x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T16:05:38Z",
+   "kind": "RANDOM",
+   "name": "FCR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1497,10 +1497,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 104,
-   "checked": 681,
-   "eligible": 447,
-   "wheel": 54
+   "scans": 105,
+   "checked": 685,
+   "eligible": 450,
+   "wheel": 55
   }
  },
  "last_errors": []
