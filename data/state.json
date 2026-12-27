@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 834,
+ "scans": 835,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
@@ -57,34 +57,6 @@
   "AD4Pcd1jep6JQRqWDykNkEvoCh6Wp8w9XeKKJvHwGbaT": 1798379775.2696707
  },
  "log": [
-  {
-   "ts": "2026-12-27T10:50:07Z",
-   "kind": "BLOCK",
-   "name": "GMC / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T10:50:07Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T10:50:07Z",
-   "kind": "BLOCK",
-   "name": "Hedwig / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T10:50:07Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-27T10:50:07Z",
    "kind": "PASS",
@@ -1456,6 +1428,34 @@
    "name": "Hedwig / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T14:14:53Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T14:14:53Z",
+   "kind": "BLOCK",
+   "name": "67 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T14:14:53Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T14:14:53Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1496,9 +1496,9 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 92,
-   "checked": 620,
-   "eligible": 412,
+   "scans": 93,
+   "checked": 624,
+   "eligible": 414,
    "wheel": 52
   }
  },
