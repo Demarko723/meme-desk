@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 831,
+ "scans": 832,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
@@ -56,41 +56,6 @@
   "6n1toNW55LbnGXGuHatQ1T9jJwyv3bb9mYVTnJ3S2mCu": 1798377564.8167138
  },
  "log": [
-  {
-   "ts": "2026-12-27T10:31:40Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T10:31:40Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-27T10:31:40Z",
-   "kind": "PASS",
-   "name": "LEAN / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T10:31:40Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +1.1%; 1h volume 6.2x liquidity; last 5m volume 1.09x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T10:31:40Z",
-   "kind": "RANDOM",
-   "name": "NBC / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-27T10:32:12Z",
    "kind": "SELL",
@@ -1455,6 +1420,41 @@
    "name": "TENEO / SOL",
    "why": "LP lock: Low Liquidity",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T13:47:02Z",
+   "kind": "BLOCK",
+   "name": "IRA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T13:47:02Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T13:47:02Z",
+   "kind": "BLOCK",
+   "name": "FORK / SOL",
+   "why": "LP lock: Low Liquidity",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T13:47:02Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T13:47:14Z",
+   "kind": "SELL",
+   "name": "UGR / SOL",
+   "why": "time after 1 min",
+   "value": 0.0019
   }
  ],
  "daily": {
@@ -1495,11 +1495,13 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 89,
-   "checked": 605,
-   "eligible": 407,
+   "scans": 90,
+   "checked": 609,
+   "eligible": 408,
    "wheel": 50
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
