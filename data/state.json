@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 778,
+ "scans": 779,
  "last_pick": {
   "BTEM2Bz9AVS9HLzxU7mYeoLfDZSNacaXaFgux1hPYHtQ": 1798266945.4016523,
   "2wPmLYN8Hcn1uGskWGWaTny4heK3wUM96514nyGxU54W": 1798264176.8175414,
@@ -40,54 +40,12 @@
   "9cpVxVzxGAhNfh83bN9KvZXUXHvm2WAWyuFd7PJjiw6a": 1798346391.2915907,
   "FNriJseozm9iPgr4Fbes55Zj2QUw8qzN3fitwvccha56": 1798332514.5643907,
   "VxuABk5mtE7UBLZwN3vFdW5dWeYStJGgt7e61j2a4kN": 1798334724.1138365,
-  "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798340299.9206595,
+  "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798349723.2207167,
   "23W8NXonDAgmpX5KHjAA77PwwNnucBrTTMoCbycsb1u5": 1798348050.6038706,
   "8eG4WGMLfJbWSCoungxHjGey6dmJLNFN57xtirqeJwfe": 1798348614.1427178,
   "HfmnC4a6MnmHQgQbQZ5kUACqXocSfbE4Doj7GNAnjS4X": 1798349170.3983324
  },
  "log": [
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "BLOCK",
-   "name": "CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "1SOL / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-27T00:57:48Z",
    "kind": "PASS",
@@ -1445,6 +1403,48 @@
    "name": "UGR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T05:35:23Z",
+   "kind": "BLOCK",
+   "name": "TRUMPCUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:35:23Z",
+   "kind": "BLOCK",
+   "name": "RFN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:35:23Z",
+   "kind": "BUY",
+   "name": "USFF / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +1.0%; 1h volume 6.7x liquidity; last 5m volume 0.98x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T05:35:23Z",
+   "kind": "RANDOM",
+   "name": "USFF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:35:42Z",
+   "kind": "NOFILL",
+   "name": "FCR / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:35:42Z",
+   "kind": "NOFILL",
+   "name": "FCR / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
   }
  ],
  "daily": {
@@ -1485,10 +1485,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 36,
-   "checked": 207,
-   "eligible": 145,
-   "wheel": 17
+   "scans": 37,
+   "checked": 210,
+   "eligible": 146,
+   "wheel": 18
   }
  },
  "last_errors": []
