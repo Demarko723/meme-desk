@@ -1,12 +1,11 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 779,
+ "scans": 780,
  "last_pick": {
   "BTEM2Bz9AVS9HLzxU7mYeoLfDZSNacaXaFgux1hPYHtQ": 1798266945.4016523,
   "2wPmLYN8Hcn1uGskWGWaTny4heK3wUM96514nyGxU54W": 1798264176.8175414,
   "FeWxkxiCfv1YFaEqWfL8H8vGgFpqr49k3v32dm581x1x": 1798267498.8762593,
-  "3Tg56w1z2a3moEeUNT7xYqZuKsaoqGSN8WWqzSdyftqa": 1798263612.166004,
   "13P2twZiWrQFpvvVquTTy6t1usRHet3YPc13jjwAwnhH": 1798281403.193059,
   "5YTbpj3w7ZsCfCrWk1Tf747vhaeU53Newmmgxpak9H5d": 1798275276.3603134,
   "JB3xLVMNTAdM1sLiAmM3Ta6SxMAv21rYfhfHWjMicd2S": 1798278068.9085069,
@@ -46,62 +45,6 @@
   "HfmnC4a6MnmHQgQbQZ5kUACqXocSfbE4Doj7GNAnjS4X": 1798349170.3983324
  },
  "log": [
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "$1PILLY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T00:57:48Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T00:58:11Z",
-   "kind": "SELL",
-   "name": "USOV / SOL",
-   "why": "time after 20 min",
-   "value": 0.0002
-  },
-  {
-   "ts": "2026-12-27T01:06:59Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T01:06:59Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T01:06:59Z",
-   "kind": "PASS",
-   "name": "$1PILLY / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T01:06:59Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T01:06:59Z",
-   "kind": "BUY",
-   "name": "VAR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +13.4%; 1h volume 2.0x liquidity; last 5m volume 1.13x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-27T01:06:59Z",
    "kind": "RANDOM",
@@ -1445,6 +1388,62 @@
    "name": "FCR / SOL",
    "why": "no trade within 3 minutes of the planned entry",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T05:44:37Z",
+   "kind": "BLOCK",
+   "name": "TRUMPCUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:44:37Z",
+   "kind": "BLOCK",
+   "name": "RFN / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:44:37Z",
+   "kind": "BLOCK",
+   "name": "PRECIOUS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:44:37Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T05:44:37Z",
+   "kind": "BLOCK",
+   "name": "UGR / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:44:37Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T05:44:52Z",
+   "kind": "NOFILL",
+   "name": "FCR / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T05:44:52Z",
+   "kind": "NOFILL",
+   "name": "FCR / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
   }
  ],
  "daily": {
@@ -1485,9 +1484,9 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 37,
-   "checked": 210,
-   "eligible": 146,
+   "scans": 38,
+   "checked": 216,
+   "eligible": 148,
    "wheel": 18
   }
  },
