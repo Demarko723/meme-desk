@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 785,
+ "scans": 786,
  "last_pick": {
-  "BTEM2Bz9AVS9HLzxU7mYeoLfDZSNacaXaFgux1hPYHtQ": 1798266945.4016523,
   "FeWxkxiCfv1YFaEqWfL8H8vGgFpqr49k3v32dm581x1x": 1798267498.8762593,
   "13P2twZiWrQFpvvVquTTy6t1usRHet3YPc13jjwAwnhH": 1798281403.193059,
   "5YTbpj3w7ZsCfCrWk1Tf747vhaeU53Newmmgxpak9H5d": 1798275276.3603134,
@@ -46,27 +45,6 @@
   "EaQukgdaSThibfNcS88yRZudM6znVmQ3rGqZM5VSbWVf": 1798353066.2287133
  },
  "log": [
-  {
-   "ts": "2026-12-27T01:53:29Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T01:53:29Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T01:53:29Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-27T01:54:32Z",
    "kind": "SELL",
@@ -1445,6 +1423,27 @@
    "name": "USOV / SOL",
    "why": "time after 20 min",
    "value": 0.0045
+  },
+  {
+   "ts": "2026-12-27T06:40:19Z",
+   "kind": "BLOCK",
+   "name": "TRUMPCUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T06:40:19Z",
+   "kind": "BLOCK",
+   "name": "PRECIOUS / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T06:40:19Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1485,9 +1484,9 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 43,
-   "checked": 249,
-   "eligible": 164,
+   "scans": 44,
+   "checked": 252,
+   "eligible": 165,
    "wheel": 20
   }
  },
