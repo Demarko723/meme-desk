@@ -1,14 +1,13 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 849,
+ "scans": 850,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
   "5dnvwy4DAZuwQcHf8B94wTUevTa8rsxyD6PzaRgcHnpU": 1798313090.7380445,
   "H3V5X19GdUxhTyktwDaQFpbuHkLMSq17FsqWVMGxAmT7": 1798315856.9172468,
   "Ghjvq7Fr7HhPPEaJSAxXseT72pPwHKxcfcNYrRZwMB9k": 1798311985.8203318,
-  "J1FfH6e98bojUP7j7gsFLeayNmjPCfhcKrBJu7aFfokV": 1798302542.632065,
   "A15h5GrvjyVTCSVx4TN3MwcQTJBwsERBs6GiMiz6pCcg": 1798308654.3290286,
   "6D3pHTi2KN7MTVEHgv7CgssFWvpJvJMkKmjELqfr792N": 1798310318.0998397,
   "2Q3s4pjrn5nqguuuUAZfDqNJeewo1iLQvTRGBfZcau1C": 1798310871.8144212,
@@ -56,27 +55,6 @@
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798381444.8648748
  },
  "log": [
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "RANDOM",
-   "name": "UGR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T11:47:17Z",
-   "kind": "NOFILL",
-   "name": "UGR / SOL",
-   "why": "no trade within 3 minutes of the planned entry",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T11:55:54Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-27T11:55:54Z",
    "kind": "PASS",
@@ -1455,6 +1433,27 @@
    "name": "USFF / SOL",
    "why": "votes 0.6 (no: fresh flow, buyers)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T16:33:19Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:33:19Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T16:33:29Z",
+   "kind": "SELL",
+   "name": "FCR / SOL",
+   "why": "time after 18 min",
+   "value": 0.0029
   }
  ],
  "daily": {
@@ -1495,9 +1494,9 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 107,
-   "checked": 694,
-   "eligible": 454,
+   "scans": 108,
+   "checked": 696,
+   "eligible": 455,
    "wheel": 56
   }
  },
