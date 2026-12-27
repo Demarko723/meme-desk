@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 851,
+ "scans": 852,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
@@ -55,34 +55,6 @@
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798381444.8648748
  },
  "log": [
-  {
-   "ts": "2026-12-27T11:55:54Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T11:55:54Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-27T11:55:54Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-27T11:55:54Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.5%, 1h +1.4%; 1h volume 2.5x liquidity; last 5m volume 0.85x the hour's pace; 15m 296 buyers vs 149 sellers; insid",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-27T11:55:54Z",
    "kind": "RANDOM",
@@ -1454,6 +1426,34 @@
    "name": "Hedwig / SOL",
    "why": "time after 20 min",
    "value": 0.0243
+  },
+  {
+   "ts": "2026-12-27T16:51:57Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:51:57Z",
+   "kind": "BLOCK",
+   "name": "Elf Pepe / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:51:57Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T16:51:57Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1494,9 +1494,9 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 109,
-   "checked": 698,
-   "eligible": 455,
+   "scans": 110,
+   "checked": 702,
+   "eligible": 457,
    "wheel": 56
   }
  },
