@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 852,
+ "scans": 853,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
@@ -52,44 +52,10 @@
   "T4TPwi7BA3p6Zh1Lu8oFJEsicY2T5Cqj1NzUMcPGeui": 1798384221.2967072,
   "6n1toNW55LbnGXGuHatQ1T9jJwyv3bb9mYVTnJ3S2mCu": 1798377564.8167138,
   "AD4Pcd1jep6JQRqWDykNkEvoCh6Wp8w9XeKKJvHwGbaT": 1798387538.0369468,
-  "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798381444.8648748
+  "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798381444.8648748,
+  "2myUNqFZH7o7kYAtWRfxdcHidqrT46XU4gNFqWrWrs8M": 1798390871.4973805
  },
  "log": [
-  {
-   "ts": "2026-12-27T11:55:54Z",
-   "kind": "RANDOM",
-   "name": "XPAY / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T12:05:08Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T12:05:08Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T12:05:08Z",
-   "kind": "BLOCK",
-   "name": "\u7f8a\u7f8a\u5f97\u4ebf / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T12:05:08Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-27T12:05:08Z",
    "kind": "PASS",
@@ -1454,6 +1420,41 @@
    "name": "NBC / SOL",
    "why": "votes 0.6 (no: momentum, fresh flow)",
    "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T17:01:11Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T17:01:11Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T17:01:11Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "another coin scored higher",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T17:01:11Z",
+   "kind": "BUY",
+   "name": "XPAY / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.5%, 1h +12.8%; 1h volume 8.1x liquidity; last 5m volume 1.02x the hour's pace; 15m 203 buyers vs 159 sellers; insi",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-27T17:01:11Z",
+   "kind": "RANDOM",
+   "name": "XPAY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1494,10 +1495,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 110,
-   "checked": 702,
-   "eligible": 457,
-   "wheel": 56
+   "scans": 111,
+   "checked": 706,
+   "eligible": 460,
+   "wheel": 57
   }
  },
  "last_errors": []
