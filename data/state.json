@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 791,
+ "scans": 792,
  "last_pick": {
   "13P2twZiWrQFpvvVquTTy6t1usRHet3YPc13jjwAwnhH": 1798281403.193059,
   "5YTbpj3w7ZsCfCrWk1Tf747vhaeU53Newmmgxpak9H5d": 1798275276.3603134,
@@ -36,7 +36,7 @@
   "9cpVxVzxGAhNfh83bN9KvZXUXHvm2WAWyuFd7PJjiw6a": 1798346391.2915907,
   "FNriJseozm9iPgr4Fbes55Zj2QUw8qzN3fitwvccha56": 1798332514.5643907,
   "VxuABk5mtE7UBLZwN3vFdW5dWeYStJGgt7e61j2a4kN": 1798334724.1138365,
-  "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798349723.2207167,
+  "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798356944.1029317,
   "23W8NXonDAgmpX5KHjAA77PwwNnucBrTTMoCbycsb1u5": 1798348050.6038706,
   "8eG4WGMLfJbWSCoungxHjGey6dmJLNFN57xtirqeJwfe": 1798348614.1427178,
   "HfmnC4a6MnmHQgQbQZ5kUACqXocSfbE4Doj7GNAnjS4X": 1798349170.3983324,
@@ -48,69 +48,6 @@
   "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu": 1798356392.1957085
  },
  "log": [
-  {
-   "ts": "2026-12-27T02:58:19Z",
-   "kind": "RANDOM",
-   "name": "$1PILLY / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T02:58:42Z",
-   "kind": "SELL",
-   "name": "USOV / SOL",
-   "why": "time after 20 min",
-   "value": 0.0056
-  },
-  {
-   "ts": "2026-12-27T03:07:34Z",
-   "kind": "BLOCK",
-   "name": "TAPP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T03:07:34Z",
-   "kind": "BLOCK",
-   "name": "RFN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T03:07:34Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T03:07:34Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T03:07:34Z",
-   "kind": "BUY",
-   "name": "$1PILLY / SOL",
-   "why": "votes 0.8 \u00b7 5m +1.9%, 1h +9.7%; 1h volume 3.1x liquidity; 15m 1221 buyers vs 219 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T03:07:34Z",
-   "kind": "RANDOM",
-   "name": "$1PILLY / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T03:07:58Z",
-   "kind": "SELL",
-   "name": "XPAY / SOL",
-   "why": "time after 20 min",
-   "value": 0.0698
-  },
   {
    "ts": "2026-12-27T03:16:48Z",
    "kind": "BLOCK",
@@ -1447,6 +1384,69 @@
    "name": "GTFS / SOL",
    "why": "no trade within 3 minutes of the planned entry",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "BLOCK",
+   "name": "\u91cf\u5b50\u72d7 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "PASS",
+   "name": "UGR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "BUY",
+   "name": "USFF / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.3%, 1h +1.2%; 1h volume 6.4x liquidity; last 5m volume 0.99x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T07:35:44Z",
+   "kind": "RANDOM",
+   "name": "USFF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:36:08Z",
+   "kind": "NOFILL",
+   "name": "GTFS / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:36:08Z",
+   "kind": "NOFILL",
+   "name": "GTFS / SOL",
+   "why": "no trade within 3 minutes of the planned entry",
+   "value": null
   }
  ],
  "daily": {
@@ -1487,10 +1487,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 49,
-   "checked": 286,
-   "eligible": 183,
-   "wheel": 25
+   "scans": 50,
+   "checked": 292,
+   "eligible": 186,
+   "wheel": 26
   }
  },
  "last_errors": []
