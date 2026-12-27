@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 789,
+ "scans": 790,
  "last_pick": {
   "13P2twZiWrQFpvvVquTTy6t1usRHet3YPc13jjwAwnhH": 1798281403.193059,
   "5YTbpj3w7ZsCfCrWk1Tf747vhaeU53Newmmgxpak9H5d": 1798275276.3603134,
@@ -43,65 +43,10 @@
   "EUPFYUhm5bLagLz84SoPz8PUFdWnD8fhQ6uWS8jfqX3h": 1798351390.330527,
   "EaQukgdaSThibfNcS88yRZudM6znVmQ3rGqZM5VSbWVf": 1798353066.2287133,
   "AUdwKkZxZ297RaTjhDz7NEfSz8p7fWX5eiXKdLQcXojL": 1798354728.6696012,
-  "8N7pu2Yy5JoLGc1zpcYsWe2sLoy9CcDvWBZyTjXsiHCT": 1798355285.0016599
+  "8N7pu2Yy5JoLGc1zpcYsWe2sLoy9CcDvWBZyTjXsiHCT": 1798355285.0016599,
+  "7BntfWFQVXno3L7NkfUPAU26K5iSUXyJE7Eyqi1FStiy": 1798355838.6192274
  },
  "log": [
-  {
-   "ts": "2026-12-27T02:30:37Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.1%, 1h +1.1%; 1h volume 2.5x liquidity; last 5m volume 0.97x the hour's pace; 15m 303 buyers vs 158 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-27T02:30:37Z",
-   "kind": "RANDOM",
-   "name": "$1PILLY / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T02:39:50Z",
-   "kind": "BLOCK",
-   "name": "HNY2027 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T02:39:50Z",
-   "kind": "BLOCK",
-   "name": "CANDLE / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T02:39:50Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T02:39:50Z",
-   "kind": "PASS",
-   "name": "$1PILLY / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T02:39:50Z",
-   "kind": "BLOCK",
-   "name": "RFN / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T02:39:50Z",
-   "kind": "PASS",
-   "name": "TORRES / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-27T02:39:50Z",
    "kind": "PASS",
@@ -1445,6 +1390,62 @@
    "name": "GTFS / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "BLOCK",
+   "name": "Hedwig / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "BLOCK",
+   "name": "$250 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "BUY",
+   "name": "UGR / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.5%, 1h +0.9%; 1h volume 8.1x liquidity; last 5m volume 2.50x the hour's pace; 15m 130 buyers vs 32 sellers; inside",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-27T07:17:18Z",
+   "kind": "RANDOM",
+   "name": "UGR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T07:17:43Z",
+   "kind": "SELL",
+   "name": "FCR / SOL",
+   "why": "time after 20 min",
+   "value": 0.002
   }
  ],
  "daily": {
@@ -1485,10 +1486,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 47,
-   "checked": 270,
-   "eligible": 174,
-   "wheel": 23
+   "scans": 48,
+   "checked": 276,
+   "eligible": 177,
+   "wheel": 24
   }
  },
  "last_errors": []
