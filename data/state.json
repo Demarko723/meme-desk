@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 847,
+ "scans": 848,
  "last_pick": {
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
@@ -9,7 +9,6 @@
   "H3V5X19GdUxhTyktwDaQFpbuHkLMSq17FsqWVMGxAmT7": 1798315856.9172468,
   "Ghjvq7Fr7HhPPEaJSAxXseT72pPwHKxcfcNYrRZwMB9k": 1798311985.8203318,
   "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah": 1798301985.6379848,
-  "9xCD2e7tzmyyPQtKMA4YaFGJbJmf2w6cH8oTfcbdd1RB": 1798301419.8880746,
   "J1FfH6e98bojUP7j7gsFLeayNmjPCfhcKrBJu7aFfokV": 1798302542.632065,
   "A15h5GrvjyVTCSVx4TN3MwcQTJBwsERBs6GiMiz6pCcg": 1798308654.3290286,
   "6D3pHTi2KN7MTVEHgv7CgssFWvpJvJMkKmjELqfr792N": 1798310318.0998397,
@@ -49,7 +48,7 @@
   "HYmA27XRsuVp2gWgcJGmafaK7ASHXjsGjkdiffyt71es": 1798368053.7025595,
   "EjXEsbPawxcuHx8yrQo2hYpjS3k1AcKV2Cu4EAN7mGkp": 1798369770.2564998,
   "6KvDd4Ze6o5exKJbigN9R371zUXJFe3q1aJ8Liha67cT": 1798370325.12749,
-  "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798380340.0881274,
+  "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798388094.7363489,
   "4gvYte99WrA4biCpCVaemay3PHHEcjN9jtpN1mRpmWbm": 1798371999.9361494,
   "AgfB2mtN2y1yc6PLnpwNUkP1zSMmzAbE1fCe9pmC5mY7": 1798373108.795329,
   "T4TPwi7BA3p6Zh1Lu8oFJEsicY2T5Cqj1NzUMcPGeui": 1798384221.2967072,
@@ -58,55 +57,6 @@
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798381444.8648748
  },
  "log": [
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "BLOCK",
-   "name": "BARRON / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "Hedwig / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T11:46:39Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-27T11:46:39Z",
    "kind": "PASS",
@@ -1457,6 +1407,55 @@
    "name": "FCR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "BLOCK",
+   "name": "clark / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "BLOCK",
+   "name": "clark / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "BUY",
+   "name": "Hedwig / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 5.9x liquidity; last 5m volume 1.14x the hour's pace; 15m 804 buyers vs 513 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T16:14:54Z",
+   "kind": "RANDOM",
+   "name": "Hedwig / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1497,10 +1496,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 105,
-   "checked": 685,
-   "eligible": 450,
-   "wheel": 55
+   "scans": 106,
+   "checked": 691,
+   "eligible": 453,
+   "wheel": 56
   }
  },
  "last_errors": []
