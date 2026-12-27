@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 806,
+ "scans": 807,
  "last_pick": {
   "13P2twZiWrQFpvvVquTTy6t1usRHet3YPc13jjwAwnhH": 1798281403.193059,
   "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
@@ -41,7 +41,7 @@
   "8N7pu2Yy5JoLGc1zpcYsWe2sLoy9CcDvWBZyTjXsiHCT": 1798355285.0016599,
   "7BntfWFQVXno3L7NkfUPAU26K5iSUXyJE7Eyqi1FStiy": 1798355838.6192274,
   "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu": 1798356392.1957085,
-  "5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN": 1798358052.5542817,
+  "5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN": 1798365268.463918,
   "8dxcX8W3ph1BRZsP8SsFDfdfRGmQqXxBxbWV8MJta6um": 1798358606.5864286,
   "7vkZq82S5mUaqpkALbiw8LsmzFdvMR8fTfYFKEw9Mx1X": 1798359711.3386393,
   "oQvzzJEaTbzXLtrMS57KwUuvkTiVgBZfYkaGDTXwueN": 1798360264.345856,
@@ -51,62 +51,6 @@
   "FmPawnjNJpUE4apaHYy7akcpitdRYKprQ4HbQCF2VQMt": 1798364715.4156833
  },
  "log": [
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "BLOCK",
-   "name": "PRECIOUS / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "BLOCK",
-   "name": "Hedwig / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "BLOCK",
-   "name": "FCR / SOL",
-   "why": "LP lock: RugCheck doesn't list this pool",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.6%, 1h +1.6%; 1h volume 2.5x liquidity; 15m 257 buyers vs 131 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T06:03:10Z",
-   "kind": "RANDOM",
-   "name": "USOV / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T06:03:36Z",
-   "kind": "SELL",
-   "name": "USFF / SOL",
-   "why": "time after 20 min",
-   "value": 0.0049
-  },
   {
    "ts": "2026-12-27T06:12:22Z",
    "kind": "BLOCK",
@@ -1450,6 +1394,62 @@
    "name": "UGR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "BLOCK",
+   "name": "U.S.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.6%, 1h +1.3%; 1h volume 2.5x liquidity; 15m 262 buyers vs 137 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T09:54:28Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1490,10 +1490,10 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 64,
-   "checked": 388,
-   "eligible": 249,
-   "wheel": 34
+   "scans": 65,
+   "checked": 395,
+   "eligible": 254,
+   "wheel": 35
   }
  },
  "last_errors": []
