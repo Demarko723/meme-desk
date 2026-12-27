@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 862,
+ "scans": 863,
  "last_pick": {
-  "F71cFokK19KPLfV975VJMB7GW7a1AhKGnKRAik7X3QJH": 1798309764.9173806,
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
   "5dnvwy4DAZuwQcHf8B94wTUevTa8rsxyD6PzaRgcHnpU": 1798313090.7380445,
   "H3V5X19GdUxhTyktwDaQFpbuHkLMSq17FsqWVMGxAmT7": 1798315856.9172468,
@@ -59,41 +58,6 @@
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798395323.085252
  },
  "log": [
-  {
-   "ts": "2026-12-27T13:19:24Z",
-   "kind": "BLOCK",
-   "name": "IRA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T13:19:24Z",
-   "kind": "PASS",
-   "name": "Hedwig / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T13:19:24Z",
-   "kind": "BLOCK",
-   "name": "TENEO / SOL",
-   "why": "LP lock: Low Liquidity",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T13:19:24Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-27T13:19:24Z",
-   "kind": "BUY",
-   "name": "UGR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +0.1%; last 5m volume 12.00x the hour's pace; 15m 41 buyers vs 13 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-27T13:19:24Z",
    "kind": "RANDOM",
@@ -1458,6 +1422,41 @@
    "name": "FCR / SOL",
    "why": "picked in the last 2 hours",
    "value": 0.8
+  },
+  {
+   "ts": "2026-12-27T18:33:50Z",
+   "kind": "BLOCK",
+   "name": "TrumpIRA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-27T18:33:50Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-27T18:33:50Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T18:33:50Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-27T18:33:50Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1498,9 +1497,9 @@
    "wheel": 80
   },
   "2026-12-27": {
-   "scans": 120,
-   "checked": 763,
-   "eligible": 501,
+   "scans": 121,
+   "checked": 768,
+   "eligible": 505,
    "wheel": 62
   }
  },
