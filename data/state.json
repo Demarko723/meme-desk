@@ -1,11 +1,10 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 950,
+ "scans": 951,
  "last_pick": {
   "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798367500.0268383,
   "5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN": 1798372554.2527578,
-  "8dxcX8W3ph1BRZsP8SsFDfdfRGmQqXxBxbWV8MJta6um": 1798358606.5864286,
   "7vkZq82S5mUaqpkALbiw8LsmzFdvMR8fTfYFKEw9Mx1X": 1798359711.3386393,
   "oQvzzJEaTbzXLtrMS57KwUuvkTiVgBZfYkaGDTXwueN": 1798376456.4330556,
   "9uqFuHbWQW67ZXaTL3thJVK96aRkP5SVfrpGfR6uz2VW": 1798360819.375807,
@@ -39,7 +38,7 @@
   "2axZygfZje6qHcvGt94syybcHf1oNdjMYELPRfEBRnrW": 1798440861.0119457,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798424202.8727968,
   "GVRV7BLRTsn57sLdk2H223dPkpz3r4BeCSpwG4vnYUm": 1798426970.1595225,
-  "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV": 1798427535.2723544,
+  "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV": 1798445299.9301765,
   "HicN3wNB2aHCVxnmNjUzU3Y7gomCbM1FHirDCrQFewk3": 1798434201.4048169,
   "7F9DvsDmV2JVPptuSVVPEe3jGkd2wedE1jvuEXCb5NDG": 1798435307.6292174,
   "4TEr9CEmuRZXnLfZwYr2kUq1pc13PFeiNgzzEZsxFbU8": 1798435862.493643,
@@ -50,69 +49,6 @@
   "JEGLJp4F76EpnY3yuPaixXVQfgWmRQJ4eajwDUPjneMD": 1798444195.0230732
  },
  "log": [
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "BUY",
-   "name": "FCR / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.4%, 1h +1.1%; 1h volume 3.9x liquidity; last 5m volume 2.53x the hour's pace; 15m 72 buyers vs 58 sellers; insider",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T05:21:47Z",
-   "kind": "RANDOM",
-   "name": "USFF / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T05:22:26Z",
-   "kind": "SELL",
-   "name": "DOF / SOL",
-   "why": "time after 20 min",
-   "value": 0.0065
-  },
-  {
-   "ts": "2026-12-28T05:31:02Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-28T05:31:02Z",
    "kind": "PASS",
@@ -1449,6 +1385,69 @@
    "name": "CAC / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "PASS",
+   "name": "CAC / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "PASS",
+   "name": "Max / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "BUY",
+   "name": "RUSHMINE / SOL",
+   "why": "votes 0.8 \u00b7 5m +3.1%, 1h +18.7%; 1h volume 2.5x liquidity; 15m 1640 buyers vs 412 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T08:08:19Z",
+   "kind": "RANDOM",
+   "name": "RUSHMINE / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T08:08:47Z",
+   "kind": "SELL",
+   "name": "USOV / SOL",
+   "why": "time after 20 min",
+   "value": 0.0099
   }
  ],
  "daily": {
@@ -1495,10 +1494,10 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 52,
-   "checked": 461,
-   "eligible": 323,
-   "wheel": 28
+   "scans": 53,
+   "checked": 468,
+   "eligible": 328,
+   "wheel": 29
   }
  },
  "last_errors": []
