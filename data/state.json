@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 943,
+ "scans": 944,
  "last_pick": {
   "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798367500.0268383,
-  "AUdwKkZxZ297RaTjhDz7NEfSz8p7fWX5eiXKdLQcXojL": 1798354728.6696012,
   "8N7pu2Yy5JoLGc1zpcYsWe2sLoy9CcDvWBZyTjXsiHCT": 1798355285.0016599,
   "7BntfWFQVXno3L7NkfUPAU26K5iSUXyJE7Eyqi1FStiy": 1798355838.6192274,
   "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu": 1798356392.1957085,
@@ -52,76 +51,6 @@
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": 1798439751.7162313
  },
  "log": [
-  {
-   "ts": "2026-12-28T04:26:26Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T04:26:26Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T04:26:26Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T04:26:26Z",
-   "kind": "PASS",
-   "name": "RUSHMINE / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T04:26:26Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T04:35:39Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:35:39Z",
-   "kind": "BLOCK",
-   "name": "PCT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:35:39Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T04:35:39Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T04:35:39Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-28T04:35:39Z",
    "kind": "PASS",
@@ -1451,6 +1380,76 @@
    "name": "TENEO / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "BLOCK",
+   "name": "2027 / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "CLAVICULAR / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "BONNIE / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T07:03:32Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T07:03:56Z",
+   "kind": "SELL",
+   "name": "2027 / SOL",
+   "why": "time after 20 min",
+   "value": 0.167
   }
  ],
  "daily": {
@@ -1497,9 +1496,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 45,
-   "checked": 396,
-   "eligible": 268,
+   "scans": 46,
+   "checked": 405,
+   "eligible": 275,
    "wheel": 24
   }
  },
