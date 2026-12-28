@@ -1,11 +1,10 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 937,
+ "scans": 938,
  "last_pick": {
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
   "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798367500.0268383,
-  "EUPFYUhm5bLagLz84SoPz8PUFdWnD8fhQ6uWS8jfqX3h": 1798351390.330527,
   "EaQukgdaSThibfNcS88yRZudM6znVmQ3rGqZM5VSbWVf": 1798353066.2287133,
   "AUdwKkZxZ297RaTjhDz7NEfSz8p7fWX5eiXKdLQcXojL": 1798354728.6696012,
   "8N7pu2Yy5JoLGc1zpcYsWe2sLoy9CcDvWBZyTjXsiHCT": 1798355285.0016599,
@@ -54,83 +53,6 @@
   "4kFQYCJ75giWXmk3okc5JxKKzFmambmmjpNxBN5FmTM8": 1798437526.7331502
  },
  "log": [
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "BLOCK",
-   "name": "eCash 2.0 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "BLOCK",
-   "name": "Hedwig / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "PASS",
-   "name": "MEOWZILLA / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "PASS",
-   "name": "FOLIO / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.3%, 1h +0.8%; 1h volume 3.0x liquidity; last 5m volume 1.09x the hour's pace; 15m 322 buyers vs 164 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T03:30:52Z",
-   "kind": "RANDOM",
-   "name": "USOV / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T03:31:21Z",
-   "kind": "SELL",
-   "name": "CLAVICULAR / SOL",
-   "why": "time after 20 min",
-   "value": -0.0218
-  },
-  {
-   "ts": "2026-12-28T03:40:06Z",
-   "kind": "BLOCK",
-   "name": "CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T03:40:06Z",
-   "kind": "BLOCK",
-   "name": "FCR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T03:40:06Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-28T03:40:06Z",
    "kind": "BLOCK",
@@ -1453,6 +1375,83 @@
    "name": "USFF / SOL",
    "why": "time after 20 min",
    "value": -0.0064
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "UGR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "BLOCK",
+   "name": "GROK / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T06:07:59Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T06:08:22Z",
+   "kind": "SELL",
+   "name": "USOV / SOL",
+   "why": "time after 20 min",
+   "value": 0.0119
   }
  ],
  "daily": {
@@ -1499,9 +1498,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 39,
-   "checked": 336,
-   "eligible": 225,
+   "scans": 40,
+   "checked": 346,
+   "eligible": 232,
    "wheel": 22
   }
  },
