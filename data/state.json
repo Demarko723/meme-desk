@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 923,
+ "scans": 924,
  "last_pick": {
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
   "9cpVxVzxGAhNfh83bN9KvZXUXHvm2WAWyuFd7PJjiw6a": 1798346391.2915907,
@@ -53,90 +53,6 @@
   "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV": 1798427535.2723544
  },
  "log": [
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "PASS",
-   "name": "Hedwig / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "PASS",
-   "name": "MEOWZILLA / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "BUY",
-   "name": "DOF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +1.7%; 1h volume 2.9x liquidity; 15m 233 buyers vs 116 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T00:16:22Z",
-   "kind": "RANDOM",
-   "name": "MEOWZILLA / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T00:16:55Z",
-   "kind": "NOFILL",
-   "name": "FCR / SOL",
-   "why": "no trade within 3 minutes of the planned entry",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T00:25:38Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T00:25:38Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T00:25:38Z",
-   "kind": "PASS",
-   "name": "Hedwig / SOL",
-   "why": "votes 0.4 (no: momentum, volume, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-28T00:25:38Z",
    "kind": "PASS",
@@ -1452,6 +1368,90 @@
    "name": "FCR / SOL",
    "why": "time after 20 min",
    "value": 0.0011
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "BLOCK",
+   "name": "Hedwig / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "RUSHMINE / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "MEOWZILLA / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "CLAVICULAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T03:58:30Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T03:58:57Z",
+   "kind": "SELL",
+   "name": "USOV / SOL",
+   "why": "time after 20 min",
+   "value": 0.0059
   }
  ],
  "daily": {
@@ -1498,9 +1498,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 25,
-   "checked": 182,
-   "eligible": 115,
+   "scans": 26,
+   "checked": 193,
+   "eligible": 123,
    "wheel": 13
   }
  },
