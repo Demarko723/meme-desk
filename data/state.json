@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 994,
+ "scans": 995,
  "last_pick": {
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
   "T4TPwi7BA3p6Zh1Lu8oFJEsicY2T5Cqj1NzUMcPGeui": 1798384221.2967072,
@@ -49,41 +49,6 @@
   "8Ujwseqme9mi6LbVACL2et3mjeLGRcvjPixV8p7rn4kR": 1798468071.0844383
  },
  "log": [
-  {
-   "ts": "2026-12-28T11:31:58Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T11:31:58Z",
-   "kind": "BUY",
-   "name": "UGR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +0.6%; 1h volume 4.6x liquidity; last 5m volume 1.19x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T11:31:58Z",
-   "kind": "RANDOM",
-   "name": "FCR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T11:32:36Z",
-   "kind": "SELL",
-   "name": "USFF / SOL",
-   "why": "time after 20 min",
-   "value": -0.0026
-  },
-  {
-   "ts": "2026-12-28T11:41:11Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-28T11:41:11Z",
    "kind": "PASS",
@@ -1448,6 +1413,41 @@
    "name": "NBC / SOL",
    "why": "time after 20 min",
    "value": 0.0008
+  },
+  {
+   "ts": "2026-12-28T14:55:34Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T14:55:34Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T14:55:34Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T14:55:34Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T14:55:50Z",
+   "kind": "SELL",
+   "name": "USOV / SOL",
+   "why": "time after 20 min",
+   "value": 0.0124
   }
  ],
  "daily": {
@@ -1494,9 +1494,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 96,
-   "checked": 870,
-   "eligible": 633,
+   "scans": 97,
+   "checked": 874,
+   "eligible": 637,
    "wheel": 58
   }
  },
