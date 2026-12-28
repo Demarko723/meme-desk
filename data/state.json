@@ -1,12 +1,11 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1043,
+ "scans": 1044,
  "last_pick": {
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
   "2myUNqFZH7o7kYAtWRfxdcHidqrT46XU4gNFqWrWrs8M": 1798414200.4152312,
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
-  "AKQ5m1a5SshzDmV7sKQyYuCUxmrVM1e79RUCk4N5jczH": 1798410317.0643435,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
   "2atnuPyhxYFQAA2zJwe7JeDSPvHnqxnvYuVvtFEVEwTr": 1798413095.054604,
   "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798459733.2644165,
@@ -50,65 +49,10 @@
   "LRmxJaG2XD64L1Qkf4Z4nMXgrAkdo8NbyejoWa2jhWp": 1798491951.2443652,
   "BUsQdvLj4ohLacNmJ89LuLdNshxa6rfcCjtGg36TrSVd": 1798493079.2477577,
   "68TpWEaW3XFRsw7hsWufoyy7WH7An7kRuoaJ5cjYbMAn": 1798494199.5611677,
-  "D3g7b16ULpcUybUFKjX2caBV31UJfQXiqfjkSRwhL6RP": 1798495875.7486327
+  "D3g7b16ULpcUybUFKjX2caBV31UJfQXiqfjkSRwhL6RP": 1798495875.7486327,
+  "dxP2MwBEUY9e1yPLV5Gsf79oyxxRFKhGUW2fE6ptYit": 1798496982.3681297
  },
  "log": [
-  {
-   "ts": "2026-12-28T18:46:46Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T18:46:46Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T18:47:11Z",
-   "kind": "SELL",
-   "name": "USFF / SOL",
-   "why": "time after 20 min",
-   "value": -0.0011
-  },
-  {
-   "ts": "2026-12-28T18:55:59Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T18:55:59Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T18:55:59Z",
-   "kind": "BLOCK",
-   "name": "GPRO / USDC",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T18:55:59Z",
-   "kind": "PASS",
-   "name": "2027 / SOL",
-   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T18:55:59Z",
-   "kind": "PASS",
-   "name": "MEOWZILLA / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-28T18:55:59Z",
    "kind": "PASS",
@@ -1452,6 +1396,62 @@
    "name": "USOV / SOL",
    "why": "time after 20 min",
    "value": 0.002
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "BUY",
+   "name": "DOF / SOL",
+   "why": "votes 0.8 \u00b7 5m +20.5%, 1h +22.8%; last 5m volume 6.98x the hour's pace; 15m 365 buyers vs 113 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T22:29:42Z",
+   "kind": "RANDOM",
+   "name": "VAR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T22:30:09Z",
+   "kind": "SELL",
+   "name": "2027 / SOL",
+   "why": "stop after 13 min",
+   "value": -0.2875
   }
  ],
  "daily": {
@@ -1498,10 +1498,10 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 145,
-   "checked": 1193,
-   "eligible": 856,
-   "wheel": 83
+   "scans": 146,
+   "checked": 1199,
+   "eligible": 861,
+   "wheel": 84
   }
  },
  "last_errors": []
