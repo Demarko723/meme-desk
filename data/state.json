@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1035,
+ "scans": 1036,
  "last_pick": {
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798406416.1225426,
@@ -51,41 +51,6 @@
   "LRmxJaG2XD64L1Qkf4Z4nMXgrAkdo8NbyejoWa2jhWp": 1798491951.2443652
  },
  "log": [
-  {
-   "ts": "2026-12-28T17:42:09Z",
-   "kind": "BUY",
-   "name": "NBC / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +2.0%; 1h volume 2.4x liquidity; 15m 225 buyers vs 119 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T17:42:09Z",
-   "kind": "RANDOM",
-   "name": "FOLIO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T17:51:23Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T17:51:23Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T17:51:23Z",
-   "kind": "PASS",
-   "name": "MEOWZILLA / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-28T17:51:23Z",
    "kind": "PASS",
@@ -1450,6 +1415,41 @@
    "name": "DOF / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-28T21:15:22Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T21:15:22Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T21:15:22Z",
+   "kind": "BLOCK",
+   "name": "NIFE / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T21:15:22Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T21:15:22Z",
+   "kind": "PASS",
+   "name": "PCT / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1496,9 +1496,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 137,
-   "checked": 1145,
-   "eligible": 823,
+   "scans": 138,
+   "checked": 1150,
+   "eligible": 825,
    "wheel": 77
   }
  },
