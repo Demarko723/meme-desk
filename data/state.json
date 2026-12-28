@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 965,
+ "scans": 966,
  "last_pick": {
   "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798367500.0268383,
   "5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN": 1798372554.2527578,
@@ -39,7 +39,7 @@
   "7F9DvsDmV2JVPptuSVVPEe3jGkd2wedE1jvuEXCb5NDG": 1798435307.6292174,
   "4TEr9CEmuRZXnLfZwYr2kUq1pc13PFeiNgzzEZsxFbU8": 1798435862.493643,
   "fs8WCHvDQX94UTCa3k9cc4rSYowtaCaNGaJR7ar6BfP": 1798448082.7827432,
-  "4kFQYCJ75giWXmk3okc5JxKKzFmambmmjpNxBN5FmTM8": 1798444748.32687,
+  "4kFQYCJ75giWXmk3okc5JxKKzFmambmmjpNxBN5FmTM8": 1798453638.8692248,
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": 1798439751.7162313,
   "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3": 1798442533.0218048,
   "JEGLJp4F76EpnY3yuPaixXVQfgWmRQJ4eajwDUPjneMD": 1798444195.0230732,
@@ -51,90 +51,6 @@
   "FjGqNqoRUmdU5PxTPsEG2FCgaWEqjGKgwuW6dXe1q1j1": 1798451977.427122
  },
  "log": [
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "CLAVICULAR / SOL",
-   "why": "votes 0.6 (no: volume, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "BONNIE / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "Max / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "PASS",
-   "name": "RUSHMINE / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "BUY",
-   "name": "UGR / SOL",
-   "why": "votes 1.0 \u00b7 5m +1.4%, 1h +1.4%; 1h volume 7.9x liquidity; last 5m volume 12.00x the hour's pace; 15m 11 buyers vs 9 sellers; insider",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T07:49:55Z",
-   "kind": "RANDOM",
-   "name": "Max / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T07:50:29Z",
-   "kind": "SELL",
-   "name": "GTFS / SOL",
-   "why": "time after 20 min",
-   "value": -0.0113
-  },
-  {
-   "ts": "2026-12-28T07:59:08Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T07:59:08Z",
-   "kind": "PASS",
-   "name": "CAC / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-28T07:59:08Z",
    "kind": "PASS",
@@ -1450,6 +1366,90 @@
    "name": "USOV / SOL",
    "why": "time after 20 min",
    "value": 0.0044
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "BLOCK",
+   "name": "CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "BLOCK",
+   "name": "RUSHPAD / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "CLAVICULAR / SOL",
+   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
+   "value": 0.2
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "MEOWZILLA / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "BUY",
+   "name": "XPAY / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.8%, 1h +10.5%; 1h volume 7.5x liquidity; 15m 195 buyers vs 104 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T10:27:18Z",
+   "kind": "RANDOM",
+   "name": "XPAY / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T10:27:52Z",
+   "kind": "SELL",
+   "name": "UGR / SOL",
+   "why": "trail after 13 min",
+   "value": 3.9907
   }
  ],
  "daily": {
@@ -1496,10 +1496,10 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 67,
-   "checked": 615,
-   "eligible": 445,
-   "wheel": 39
+   "scans": 68,
+   "checked": 625,
+   "eligible": 453,
+   "wheel": 40
   }
  },
  "last_errors": []
