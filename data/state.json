@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 946,
+ "scans": 947,
  "last_pick": {
   "52icNANTST6pBvUMFtT65ZnS3DsjkxstR24fM3ANCqHv": 1798367500.0268383,
-  "CZNwAwWJKQJA8MkyuGMW69UhqEewvu3panmqbhrjxNAu": 1798356392.1957085,
   "5R7CUWiELH6p1p5GQtBzUiD7Spm3zTAod8q7mwikDeoN": 1798372554.2527578,
   "8dxcX8W3ph1BRZsP8SsFDfdfRGmQqXxBxbWV8MJta6um": 1798358606.5864286,
   "7vkZq82S5mUaqpkALbiw8LsmzFdvMR8fTfYFKEw9Mx1X": 1798359711.3386393,
@@ -50,83 +49,6 @@
   "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3": 1798442533.0218048
  },
  "log": [
-  {
-   "ts": "2026-12-28T04:44:51Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T04:44:51Z",
-   "kind": "PASS",
-   "name": "GTFS / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T04:44:51Z",
-   "kind": "BUY",
-   "name": "TENEO / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.2%, 1h +4.2%; 1h volume 7.6x liquidity; last 5m volume 0.83x the hour's pace; 15m 169 buyers vs 150 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T04:44:51Z",
-   "kind": "RANDOM",
-   "name": "TENEO / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "BLOCK",
-   "name": "UGR / SOL",
-   "why": "LP lock: RugCheck doesn't list this pool",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "BLOCK",
-   "name": "PCT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T04:54:06Z",
-   "kind": "PASS",
-   "name": "TENEO / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-28T04:54:06Z",
    "kind": "PASS",
@@ -1449,6 +1371,83 @@
    "name": "TENEO / SOL",
    "why": "time after 20 min",
    "value": 0.0248
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "UGR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "2027 / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "RUSHMINE / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "CLAVICULAR / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "BONNIE / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T07:31:25Z",
+   "kind": "PASS",
+   "name": "VAR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1495,9 +1494,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 48,
-   "checked": 419,
-   "eligible": 287,
+   "scans": 49,
+   "checked": 430,
+   "eligible": 297,
    "wheel": 25
   }
  },
