@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 996,
+ "scans": 997,
  "last_pick": {
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
-  "T4TPwi7BA3p6Zh1Lu8oFJEsicY2T5Cqj1NzUMcPGeui": 1798384221.2967072,
   "AD4Pcd1jep6JQRqWDykNkEvoCh6Wp8w9XeKKJvHwGbaT": 1798387538.0369468,
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798406416.1225426,
   "2myUNqFZH7o7kYAtWRfxdcHidqrT46XU4gNFqWrWrs8M": 1798414200.4152312,
@@ -49,48 +48,6 @@
   "8Ujwseqme9mi6LbVACL2et3mjeLGRcvjPixV8p7rn4kR": 1798468071.0844383
  },
  "log": [
-  {
-   "ts": "2026-12-28T11:41:11Z",
-   "kind": "BUY",
-   "name": "UGR / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.3%, 1h +2.5%; 1h volume 29.5x liquidity; last 5m volume 9.83x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T11:41:11Z",
-   "kind": "RANDOM",
-   "name": "FCR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T11:41:47Z",
-   "kind": "SELL",
-   "name": "2027 / SOL",
-   "why": "time after 20 min",
-   "value": -0.0741
-  },
-  {
-   "ts": "2026-12-28T11:50:25Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T11:50:25Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T11:50:25Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-28T11:50:25Z",
    "kind": "PASS",
@@ -1448,6 +1405,48 @@
    "name": "NBC / SOL",
    "why": "picked in the last 2 hours",
    "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T15:14:10Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T15:14:10Z",
+   "kind": "BLOCK",
+   "name": "Trumpler / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T15:14:10Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T15:14:10Z",
+   "kind": "PASS",
+   "name": "BONNIE / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T15:14:10Z",
+   "kind": "PASS",
+   "name": "2027 / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T15:14:10Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1494,9 +1493,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 98,
-   "checked": 882,
-   "eligible": 642,
+   "scans": 99,
+   "checked": 888,
+   "eligible": 646,
    "wheel": 58
   }
  },
