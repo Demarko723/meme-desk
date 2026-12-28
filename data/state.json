@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1000,
+ "scans": 1001,
  "last_pick": {
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
   "AD4Pcd1jep6JQRqWDykNkEvoCh6Wp8w9XeKKJvHwGbaT": 1798387538.0369468,
@@ -45,44 +45,10 @@
   "5TQJ5vSjbc7J2cD6odg34RxPbaNg5fL2jSYetp4BWQBM": 1798471955.9271777,
   "Dyk3Wek6KtYFM1dJVArSeyZtQLhQXsLjnahVmhaZanfk": 1798465285.3080335,
   "3cYChAcSKyjrx1GUU3NTpvvbKAjfwiY7y6BxQUtSeRUQ": 1798466392.9109232,
-  "8Ujwseqme9mi6LbVACL2et3mjeLGRcvjPixV8p7rn4kR": 1798468071.0844383
+  "8Ujwseqme9mi6LbVACL2et3mjeLGRcvjPixV8p7rn4kR": 1798468071.0844383,
+  "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM": 1798473061.8475811
  },
  "log": [
-  {
-   "ts": "2026-12-28T11:59:39Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T11:59:39Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T11:59:39Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T11:59:39Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "another coin scored higher",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T11:59:39Z",
-   "kind": "BUY",
-   "name": "NBC / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.8%, 1h +1.5%; 1h volume 2.7x liquidity; last 5m volume 0.88x the hour's pace; 15m 299 buyers vs 148 sellers; insid",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-28T11:59:39Z",
    "kind": "RANDOM",
@@ -1447,6 +1413,41 @@
    "name": "FOLIO / SOL",
    "why": "picked in the last 2 hours",
    "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T15:51:01Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T15:51:01Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T15:51:01Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T15:51:01Z",
+   "kind": "BUY",
+   "name": "BONNIE / SOL",
+   "why": "votes 0.8 \u00b7 5m +18.3%, 1h +12.2%; last 5m volume 0.82x the hour's pace; 15m 416 buyers vs 64 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T15:51:01Z",
+   "kind": "RANDOM",
+   "name": "BONNIE / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1493,10 +1494,10 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 102,
-   "checked": 904,
-   "eligible": 658,
-   "wheel": 59
+   "scans": 103,
+   "checked": 908,
+   "eligible": 662,
+   "wheel": 60
   }
  },
  "last_errors": []
