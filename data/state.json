@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 981,
+ "scans": 982,
  "last_pick": {
   "oQvzzJEaTbzXLtrMS57KwUuvkTiVgBZfYkaGDTXwueN": 1798376456.4330556,
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
@@ -47,48 +47,6 @@
   "GWd9Q65GyVk66U39AAvgXyxGcUsKznZNVd9o8rdspjHY": 1798461390.0163367
  },
  "log": [
-  {
-   "ts": "2026-12-28T10:27:18Z",
-   "kind": "PASS",
-   "name": "GTFS / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T10:27:18Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T10:27:18Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T10:27:18Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T10:27:18Z",
-   "kind": "PASS",
-   "name": "CLAVICULAR / SOL",
-   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
-   "value": 0.2
-  },
-  {
-   "ts": "2026-12-28T10:27:18Z",
-   "kind": "PASS",
-   "name": "MEOWZILLA / SOL",
-   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-28T10:27:18Z",
    "kind": "PASS",
@@ -1446,6 +1404,48 @@
    "name": "Max / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-28T12:54:58Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T12:54:58Z",
+   "kind": "BLOCK",
+   "name": "Viva Cuba / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T12:54:58Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T12:54:58Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T12:54:58Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T12:54:58Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1492,9 +1492,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 83,
-   "checked": 790,
-   "eligible": 586,
+   "scans": 84,
+   "checked": 796,
+   "eligible": 589,
    "wheel": 52
   }
  },
