@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 913,
+ "scans": 914,
  "last_pick": {
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
   "3owQyaQ1oZBARfk4Dn9MiQqJbGQjsn8GSXG6XALk4aJz": 1798338637.9191298,
@@ -53,41 +53,6 @@
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798424202.8727968
  },
  "log": [
-  {
-   "ts": "2026-12-27T22:34:30Z",
-   "kind": "BLOCK",
-   "name": "U.S.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T22:34:30Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T22:34:30Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T22:34:30Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-27T22:34:30Z",
-   "kind": "BLOCK",
-   "name": "FCR / SOL",
-   "why": "LP lock: RugCheck doesn't list this pool",
-   "value": null
-  },
   {
    "ts": "2026-12-27T22:34:30Z",
    "kind": "PASS",
@@ -1452,6 +1417,41 @@
    "name": "MEOWZILLA / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-28T02:25:56Z",
+   "kind": "BLOCK",
+   "name": "CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T02:25:56Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T02:25:56Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-28T02:25:56Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T02:25:56Z",
+   "kind": "PASS",
+   "name": "MEOWZILLA / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1498,9 +1498,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 15,
-   "checked": 98,
-   "eligible": 69,
+   "scans": 16,
+   "checked": 103,
+   "eligible": 72,
    "wheel": 6
   }
  },
