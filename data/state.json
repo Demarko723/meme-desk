@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1047,
+ "scans": 1048,
  "last_pick": {
   "2myUNqFZH7o7kYAtWRfxdcHidqrT46XU4gNFqWrWrs8M": 1798414200.4152312,
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
@@ -54,27 +54,6 @@
   "3GTiWoWRA8pCEGbAY1Q1BJ9zus6C8Y6y6pyBAU3hkLDi": 1798498090.9481497
  },
  "log": [
-  {
-   "ts": "2026-12-28T19:05:50Z",
-   "kind": "SELL",
-   "name": "ASC / SOL",
-   "why": "trail after 17 min",
-   "value": 0.0293
-  },
-  {
-   "ts": "2026-12-28T19:14:26Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T19:14:26Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-28T19:14:26Z",
    "kind": "BLOCK",
@@ -1453,6 +1432,27 @@
    "name": "DOF / SOL",
    "why": "time after 20 min",
    "value": 0.0105
+  },
+  {
+   "ts": "2026-12-28T23:07:42Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T23:07:42Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T23:07:53Z",
+   "kind": "SELL",
+   "name": "FCR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0028
   }
  ],
  "daily": {
@@ -1499,9 +1499,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 149,
-   "checked": 1214,
-   "eligible": 873,
+   "scans": 150,
+   "checked": 1216,
+   "eligible": 875,
    "wheel": 86
   }
  },
