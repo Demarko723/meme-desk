@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 916,
+ "scans": 917,
  "last_pick": {
   "4Rd9cPwEgXomdAzcb3BW3fHuDV2m9CEMY8saucYLmwf4": 1798354173.9815965,
   "2s3q4rGCtwZju46dRbhrfum1CNfW4XseGEsk8k9FPji5": 1798340854.4595277,
@@ -46,75 +46,12 @@
   "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798421420.894839,
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798414754.3317535,
   "5eLAqCYj9C8TbNqZD6uu7Jcw6ToKyeC4XGGrZX7BpBAq": 1798415309.1778438,
-  "CLVkumwbpxTBMArodu8VWm5ygwz37BUVfdwCrYsnyjNJ": 1798416982.6342459,
+  "CLVkumwbpxTBMArodu8VWm5ygwz37BUVfdwCrYsnyjNJ": 1798426416.7918155,
   "4G9rakAUac9qvnQ76D899KwFMZ2shXhH6wR9fyCGgNiP": 1798417538.223549,
   "2axZygfZje6qHcvGt94syybcHf1oNdjMYELPRfEBRnrW": 1798425863.5193667,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798424202.8727968
  },
  "log": [
-  {
-   "ts": "2026-12-27T22:52:57Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T22:52:57Z",
-   "kind": "PASS",
-   "name": "Hedwig / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T22:53:15Z",
-   "kind": "SELL",
-   "name": "VAR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0151
-  },
-  {
-   "ts": "2026-12-27T23:02:20Z",
-   "kind": "BLOCK",
-   "name": "U.S.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T23:02:20Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T23:02:20Z",
-   "kind": "BLOCK",
-   "name": "Elf Pepe / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-27T23:02:20Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T23:02:20Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-27T23:02:20Z",
-   "kind": "BLOCK",
-   "name": "RUSHPAD / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-27T23:02:20Z",
    "kind": "PASS",
@@ -1451,6 +1388,69 @@
    "name": "MEOWZILLA / SOL",
    "why": "stop after 4 min",
    "value": -0.2875
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "BLOCK",
+   "name": "CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "BLOCK",
+   "name": "OLANO / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "BLOCK",
+   "name": "PCT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "BLOCK",
+   "name": "Hedwig / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "BUY",
+   "name": "DOF / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +1.8%; 1h volume 2.9x liquidity; 15m 265 buyers vs 131 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T02:53:36Z",
+   "kind": "RANDOM",
+   "name": "DOF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1497,10 +1497,10 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 18,
-   "checked": 118,
-   "eligible": 80,
-   "wheel": 7
+   "scans": 19,
+   "checked": 126,
+   "eligible": 84,
+   "wheel": 8
   }
  },
  "last_errors": []
