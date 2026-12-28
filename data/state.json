@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1012,
+ "scans": 1013,
  "last_pick": {
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
   "2k7oyrP4imNsy5WU5MNgzuW1RCpAXz5HcmfyjKpbeemp": 1798406416.1225426,
@@ -13,7 +13,7 @@
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
   "2atnuPyhxYFQAA2zJwe7JeDSPvHnqxnvYuVvtFEVEwTr": 1798413095.054604,
   "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798459733.2644165,
-  "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798467510.0536568,
+  "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "5eLAqCYj9C8TbNqZD6uu7Jcw6ToKyeC4XGGrZX7BpBAq": 1798415309.1778438,
   "CLVkumwbpxTBMArodu8VWm5ygwz37BUVfdwCrYsnyjNJ": 1798433646.2572086,
   "4G9rakAUac9qvnQ76D899KwFMZ2shXhH6wR9fyCGgNiP": 1798417538.223549,
@@ -47,48 +47,6 @@
   "HLX3Vjxy2qK9r172QDkHGoLDR1N1tDFDUo4YAryPDsMM": 1798473061.8475811
  },
  "log": [
-  {
-   "ts": "2026-12-28T12:54:58Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T12:54:58Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T13:04:13Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T13:04:13Z",
-   "kind": "BLOCK",
-   "name": "FCR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T13:04:13Z",
-   "kind": "BLOCK",
-   "name": "Hedwig / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T13:04:13Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-28T13:04:13Z",
    "kind": "PASS",
@@ -1446,6 +1404,48 @@
    "name": "MEOWZILLA / SOL",
    "why": "votes 0.4 (no: volume, fresh flow, buyers)",
    "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T17:42:09Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T17:42:09Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T17:42:09Z",
+   "kind": "PASS",
+   "name": "FOLIO / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T17:42:09Z",
+   "kind": "PASS",
+   "name": "MEOWZILLA / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T17:42:09Z",
+   "kind": "BUY",
+   "name": "NBC / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +2.0%; 1h volume 2.4x liquidity; 15m 225 buyers vs 119 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T17:42:09Z",
+   "kind": "RANDOM",
+   "name": "FOLIO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1492,10 +1492,10 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 114,
-   "checked": 968,
-   "eligible": 703,
-   "wheel": 63
+   "scans": 115,
+   "checked": 973,
+   "eligible": 708,
+   "wheel": 64
   }
  },
  "last_errors": []
