@@ -1,10 +1,9 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 977,
+ "scans": 978,
  "last_pick": {
   "oQvzzJEaTbzXLtrMS57KwUuvkTiVgBZfYkaGDTXwueN": 1798376456.4330556,
-  "FmPawnjNJpUE4apaHYy7akcpitdRYKprQ4HbQCF2VQMt": 1798373665.8499422,
   "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q": 1798410870.000721,
   "T4TPwi7BA3p6Zh1Lu8oFJEsicY2T5Cqj1NzUMcPGeui": 1798384221.2967072,
   "6n1toNW55LbnGXGuHatQ1T9jJwyv3bb9mYVTnJ3S2mCu": 1798377564.8167138,
@@ -47,76 +46,6 @@
   "Fpayb5gVSSkiPhCpY6ruZj4raf7AwjUcvDaawxEYG7iF": 1798458625.3057659
  },
  "log": [
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "PASS",
-   "name": "GTFS / SOL",
-   "why": "another coin scored higher",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "PASS",
-   "name": "Max / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.0%, 1h +1.9%; 1h volume 2.7x liquidity; last 5m volume 0.92x the hour's pace; 15m 303 buyers vs 154 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T09:50:21Z",
-   "kind": "RANDOM",
-   "name": "GTFS / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T09:51:01Z",
-   "kind": "SELL",
-   "name": "FCR / SOL",
-   "why": "time after 20 min",
-   "value": 0.0046
-  },
-  {
-   "ts": "2026-12-28T09:59:37Z",
-   "kind": "BLOCK",
-   "name": "CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T09:59:37Z",
-   "kind": "PASS",
-   "name": "XPAY / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-28T09:59:37Z",
    "kind": "BLOCK",
@@ -1446,6 +1375,76 @@
    "name": "UGR / SOL",
    "why": "time after 20 min",
    "value": -0.0105
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "PASS",
+   "name": "UGR / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "PASS",
+   "name": "XPAY / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "BLOCK",
+   "name": "Optimus / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-28T12:18:04Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-28T12:18:25Z",
+   "kind": "SELL",
+   "name": "FCR / SOL",
+   "why": "time after 20 min",
+   "value": -0.0005
   }
  ],
  "daily": {
@@ -1492,9 +1491,9 @@
    "wheel": 78
   },
   "2026-12-28": {
-   "scans": 79,
-   "checked": 747,
-   "eligible": 555,
+   "scans": 80,
+   "checked": 756,
+   "eligible": 561,
    "wheel": 50
   }
  },
