@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1103,
+ "scans": 1104,
  "last_pick": {
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
   "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798459733.2644165,
@@ -11,7 +11,6 @@
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": 1798509830.60926,
   "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3": 1798461945.9238374,
   "FYj2WorD5XM6obMhXTA468xFXYUwj6B81tGm9gPwPBB8": 1798454744.4161482,
-  "FjGqNqoRUmdU5PxTPsEG2FCgaWEqjGKgwuW6dXe1q1j1": 1798451977.427122,
   "CVtvxtozgtqvZHgBDdouduTntYq2hf4eTY8d1CCx3wP1": 1798455301.3074746,
   "3NGabiWyJuEAnk7ETUV3pgsuJnfdbVaiQjZAaG6ZzvwF": 1798457518.0594952,
   "DEZ14gctZSXEq5hKLr7pD6wiXZAoDYhjLbVfLc9TFn5a": 1798458071.698615,
@@ -50,59 +49,10 @@
   "A2GnLqgpNvFSNZ37CFaLGn31uTL27uxcop3ins4P8LdF": 1798521311.6192713,
   "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79": 1798525766.0787807,
   "Gxd2jNCtgheujg5itHByWD4ThXzP5Rta1SuPt7pazNAd": 1798526321.3492188,
-  "5HfCTh8jeEVqvp6bphE5TFqSbai9vcPMyEqyhzY3gwZ2": 1798529392.599103,
+  "5HfCTh8jeEVqvp6bphE5TFqSbai9vcPMyEqyhzY3gwZ2": 1798538776.7979827,
   "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ": 1798534877.203458
  },
  "log": [
-  {
-   "ts": "2026-12-29T03:24:01Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T03:24:01Z",
-   "kind": "BLOCK",
-   "name": "OLANO / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T03:24:01Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T03:24:01Z",
-   "kind": "BUY",
-   "name": "DOF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +1.7%; last 5m volume 0.72x the hour's pace; 15m 267 buyers vs 138 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T03:24:01Z",
-   "kind": "RANDOM",
-   "name": "USFF / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T03:33:15Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T03:33:15Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: fresh flow, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-29T03:33:15Z",
    "kind": "BLOCK",
@@ -1453,6 +1403,55 @@
    "name": "UGR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "BLOCK",
+   "name": "Hedwig / SOL",
+   "why": "Rug check: Single holder ownership",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "another coin scored higher",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "BUY",
+   "name": "UGR / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.4%, 1h +0.0%; 1h volume 20.1x liquidity; last 5m volume 5.37x the hour's pace; 15m 285 buyers vs 64 sellers; insid",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T10:06:16Z",
+   "kind": "RANDOM",
+   "name": "UGR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1505,10 +1504,10 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 50,
-   "checked": 316,
-   "eligible": 203,
-   "wheel": 29
+   "scans": 51,
+   "checked": 322,
+   "eligible": 206,
+   "wheel": 30
   }
  },
  "last_errors": []
