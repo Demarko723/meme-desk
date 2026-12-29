@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1074,
+ "scans": 1075,
  "last_pick": {
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
@@ -54,65 +54,10 @@
   "92gAMKw5iWjA6X8UJUVKgMebfy7Ywfiso589CtzXZmVv": 1798507616.5369384,
   "5eAQ6HzZ3vtkPpFD2SxzwNfpRvXejmqHVSonBPiRXiiu": 1798508170.28399,
   "GfiimKJ2hwE1UZKXuT3NWh9YQYn82KMueqCdJqg8XYMh": 1798508724.726938,
-  "5mK5wJZEVE5rRh1UyyP147873zLU5P6GUnAUZf54wSkV": 1798514641.7082207
+  "5mK5wJZEVE5rRh1UyyP147873zLU5P6GUnAUZf54wSkV": 1798514641.7082207,
+  "QNatqazsmdzKbwMG7w9eJuU6cUV88UBd6NcFajddctT": 1798515750.492054
  },
  "log": [
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "BLOCK",
-   "name": "China / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "PASS",
-   "name": "warcoin / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 1.0 \u00b7 5m +0.7%, 1h +2.7%; 1h volume 5.0x liquidity; last 5m volume 0.80x the hour's pace; 15m 282 buyers vs 144 sellers; insid",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T23:54:08Z",
-   "kind": "RANDOM",
-   "name": "USOV / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
   {
    "ts": "2026-12-29T00:03:25Z",
    "kind": "BLOCK",
@@ -1456,6 +1401,62 @@
    "name": "warcoin / SOL",
    "why": "stop after 2 min",
    "value": -0.2875
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "BLOCK",
+   "name": "Hedwig / SOL",
+   "why": "Rug check: Creator history of rugged tokens",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "BLOCK",
+   "name": "DOF / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "BUY",
+   "name": "DOF / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +2.5%; 1h volume 5.9x liquidity; last 5m volume 2.72x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T03:42:30Z",
+   "kind": "RANDOM",
+   "name": "DOF / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1508,10 +1509,10 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 21,
-   "checked": 163,
-   "eligible": 125,
-   "wheel": 13
+   "scans": 22,
+   "checked": 170,
+   "eligible": 129,
+   "wheel": 14
   }
  },
  "last_errors": []
