@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1088,
+ "scans": 1089,
  "last_pick": {
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
@@ -57,37 +57,10 @@
   "5RuUWGcRTg9RQmVkraZYivqtX4G6t5HXxwes2MHnuncb": 1798519642.2910857,
   "D52vSvGzbUgBut67SdLUJ868g56JYMS9Z1kkDV6UD8Yg": 1798520197.7621489,
   "A2GnLqgpNvFSNZ37CFaLGn31uTL27uxcop3ins4P8LdF": 1798521311.6192713,
-  "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79": 1798525766.0787807
+  "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79": 1798525766.0787807,
+  "Gxd2jNCtgheujg5itHByWD4ThXzP5Rta1SuPt7pazNAd": 1798526321.3492188
  },
  "log": [
-  {
-   "ts": "2026-12-29T01:36:10Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T01:36:10Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T01:36:10Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T01:36:10Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-29T01:36:10Z",
    "kind": "PASS",
@@ -1459,6 +1432,34 @@
    "name": "SI / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-29T06:38:41Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T06:38:41Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T06:38:41Z",
+   "kind": "BUY",
+   "name": "FCR / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +1.6%; 1h volume 9.5x liquidity; last 5m volume 5.09x the hour's pace; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T06:38:41Z",
+   "kind": "RANDOM",
+   "name": "FCR / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1511,10 +1512,10 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 35,
-   "checked": 247,
-   "eligible": 177,
-   "wheel": 24
+   "scans": 36,
+   "checked": 250,
+   "eligible": 179,
+   "wheel": 25
   }
  },
  "last_errors": []
