@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1086,
+ "scans": 1087,
  "last_pick": {
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
@@ -10,7 +10,6 @@
   "2axZygfZje6qHcvGt94syybcHf1oNdjMYELPRfEBRnrW": 1798440861.0119457,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
   "9WCqwrnYZYVzDe1nGYMSYCNdxLe8HySTpRe7dLFS5CjV": 1798445299.9301765,
-  "4TEr9CEmuRZXnLfZwYr2kUq1pc13PFeiNgzzEZsxFbU8": 1798435862.493643,
   "fs8WCHvDQX94UTCa3k9cc4rSYowtaCaNGaJR7ar6BfP": 1798448082.7827432,
   "4kFQYCJ75giWXmk3okc5JxKKzFmambmmjpNxBN5FmTM8": 1798453638.8692248,
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": 1798509830.60926,
@@ -35,7 +34,7 @@
   "9dCydVFE9KTvVoWTMNNPWue77RsFHBssF57cfW52kUWC": 1798480840.276926,
   "FVYs3BBNyxQkyMXeKXFgsq4MZ2UNFPcULWrW1AEhfjK6": 1798483052.816482,
   "EyFEJ3TDVo3qXUddLpCvia16vow9CJ7mm7YZ6fZGKYM1": 1798486388.7533903,
-  "DVZm14ho9NfRLaCk9PCmxS27org4YSfJNUrv4up4NHSb": 1798516872.6470215,
+  "DVZm14ho9NfRLaCk9PCmxS27org4YSfJNUrv4up4NHSb": 1798525211.221918,
   "2pt6BPSMf9tFj5MgcaKupWoXS69vC3VRpuRX6MjSUdRm": 1798489715.2948768,
   "LRmxJaG2XD64L1Qkf4Z4nMXgrAkdo8NbyejoWa2jhWp": 1798500942.451281,
   "BUsQdvLj4ohLacNmJ89LuLdNshxa6rfcCjtGg36TrSVd": 1798493079.2477577,
@@ -60,69 +59,6 @@
   "A2GnLqgpNvFSNZ37CFaLGn31uTL27uxcop3ins4P8LdF": 1798521311.6192713
  },
  "log": [
-  {
-   "ts": "2026-12-29T01:17:33Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T01:17:33Z",
-   "kind": "PASS",
-   "name": "VAR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T01:17:33Z",
-   "kind": "PASS",
-   "name": "2027 / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T01:17:33Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.1%, 1h +0.8%; 1h volume 4.1x liquidity; last 5m volume 1.08x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T01:17:33Z",
-   "kind": "RANDOM",
-   "name": "FCR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T01:26:56Z",
-   "kind": "BLOCK",
-   "name": "CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T01:26:56Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "votes 0.6 (no: momentum, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T01:26:56Z",
-   "kind": "BLOCK",
-   "name": "GPRO / USDC",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T01:26:56Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
-   "value": 0.4
-  },
   {
    "ts": "2026-12-29T01:26:56Z",
    "kind": "PASS",
@@ -1459,6 +1395,69 @@
    "name": "DOF / SOL",
    "why": "time after 20 min",
    "value": 0.0029
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "PASS",
+   "name": "NBC / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 0.8 \u00b7 1h volume 4.5x liquidity; last 5m volume 0.93x the hour's pace; 15m 292 buyers vs 154 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T06:20:11Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T06:20:37Z",
+   "kind": "SELL",
+   "name": "NBC / SOL",
+   "why": "time after 20 min",
+   "value": 0.0043
+  },
+  {
+   "ts": "2026-12-29T06:20:37Z",
+   "kind": "SELL",
+   "name": "FCR / SOL",
+   "why": "time after 20 min",
+   "value": 0.0038
   }
  ],
  "daily": {
@@ -1511,10 +1510,10 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 33,
-   "checked": 235,
-   "eligible": 169,
-   "wheel": 22
+   "scans": 34,
+   "checked": 241,
+   "eligible": 173,
+   "wheel": 23
   }
  },
  "last_errors": []
