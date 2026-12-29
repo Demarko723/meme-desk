@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1119,
+ "scans": 1120,
  "last_pick": {
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
@@ -53,41 +53,6 @@
   "EeiwocrrLD7NvTGfEaS2z2fY4jro5S2mtjCWTSZ9pRLW": 1798546541.0121372
  },
  "log": [
-  {
-   "ts": "2026-12-29T06:20:11Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T06:20:11Z",
-   "kind": "PASS",
-   "name": "NBC / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T06:20:11Z",
-   "kind": "BUY",
-   "name": "USOV / SOL",
-   "why": "votes 0.8 \u00b7 1h volume 4.5x liquidity; last 5m volume 0.93x the hour's pace; 15m 292 buyers vs 154 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T06:20:11Z",
-   "kind": "RANDOM",
-   "name": "USOV / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T06:20:37Z",
-   "kind": "SELL",
-   "name": "NBC / SOL",
-   "why": "time after 20 min",
-   "value": 0.0043
-  },
   {
    "ts": "2026-12-29T06:20:37Z",
    "kind": "SELL",
@@ -1452,6 +1417,41 @@
    "name": "FCR / SOL",
    "why": "time after 20 min",
    "value": 0.0021
+  },
+  {
+   "ts": "2026-12-29T12:34:10Z",
+   "kind": "BLOCK",
+   "name": "NASA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:34:10Z",
+   "kind": "BLOCK",
+   "name": "Anthropig / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:34:10Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:34:10Z",
+   "kind": "PASS",
+   "name": "GTFS / SOL",
+   "why": "votes 0.6 (no: volume, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T12:34:10Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
   }
  ],
  "daily": {
@@ -1504,9 +1504,9 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 66,
-   "checked": 403,
-   "eligible": 247,
+   "scans": 67,
+   "checked": 408,
+   "eligible": 249,
    "wheel": 39
   }
  },
