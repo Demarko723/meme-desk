@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1098,
+ "scans": 1099,
  "last_pick": {
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
@@ -57,27 +57,6 @@
   "5YsKTWHSmY5LkgpPk6wF4KJzJUXjDsezHCB5bhAJEvoQ": 1798534877.203458
  },
  "log": [
-  {
-   "ts": "2026-12-29T02:31:28Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T02:31:28Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T02:31:28Z",
-   "kind": "BUY",
-   "name": "TENEO / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.2%, 1h +10.5%; 1h volume 2.3x liquidity; last 5m volume 1.16x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-29T02:31:28Z",
    "kind": "RANDOM",
@@ -1456,6 +1435,27 @@
    "name": "CATCASH / SOL",
    "why": "LP lock: Large Amount of LP Unlocked",
    "value": null
+  },
+  {
+   "ts": "2026-12-29T09:20:01Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T09:20:01Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T09:20:01Z",
+   "kind": "PASS",
+   "name": "SI / SOL",
+   "why": "votes 0.4 (no: volume, fresh flow, buyers)",
+   "value": 0.4
   }
  ],
  "daily": {
@@ -1508,9 +1508,9 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 45,
-   "checked": 294,
-   "eligible": 199,
+   "scans": 46,
+   "checked": 297,
+   "eligible": 200,
    "wheel": 28
   }
  },
