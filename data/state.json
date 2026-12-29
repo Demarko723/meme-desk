@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1116,
+ "scans": 1117,
  "last_pick": {
   "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798459733.2644165,
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
@@ -53,48 +53,6 @@
   "7BNDupMhDqMu6aZwhiWCScrJvHm1mgDDUz1evqsZd9jQ": 1798545419.6951585
  },
  "log": [
-  {
-   "ts": "2026-12-29T05:05:55Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T05:05:55Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "BLOCK",
-   "name": "FIDEL / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-29T05:15:11Z",
    "kind": "PASS",
@@ -1452,6 +1410,48 @@
    "name": "FCR / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-29T12:06:12Z",
+   "kind": "BLOCK",
+   "name": "NASA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:06:12Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:06:12Z",
+   "kind": "BLOCK",
+   "name": "Anthropig / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:06:12Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T12:06:12Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T12:06:12Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
   }
  ],
  "daily": {
@@ -1504,9 +1504,9 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 63,
-   "checked": 384,
-   "eligible": 238,
+   "scans": 64,
+   "checked": 390,
+   "eligible": 241,
    "wheel": 38
   }
  },
