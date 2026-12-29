@@ -1,12 +1,11 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1121,
+ "scans": 1122,
  "last_pick": {
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": 1798509830.60926,
-  "BV8J485ymQmcncyaNo4G3iMmohSecwFakVm2bPvUthC3": 1798461945.9238374,
   "5TQJ5vSjbc7J2cD6odg34RxPbaNg5fL2jSYetp4BWQBM": 1798480283.8899386,
   "Dyk3Wek6KtYFM1dJVArSeyZtQLhQXsLjnahVmhaZanfk": 1798538220.2718818,
   "3cYChAcSKyjrx1GUU3NTpvvbKAjfwiY7y6BxQUtSeRUQ": 1798481394.7933471,
@@ -52,20 +51,6 @@
   "EeiwocrrLD7NvTGfEaS2z2fY4jro5S2mtjCWTSZ9pRLW": 1798546541.0121372
  },
  "log": [
-  {
-   "ts": "2026-12-29T06:29:26Z",
-   "kind": "RANDOM",
-   "name": "SI / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T06:38:41Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
   {
    "ts": "2026-12-29T06:38:41Z",
    "kind": "PASS",
@@ -1451,6 +1436,20 @@
    "name": "USOV / SOL",
    "why": "time after 2 min",
    "value": 0.0003
+  },
+  {
+   "ts": "2026-12-29T12:52:37Z",
+   "kind": "BLOCK",
+   "name": "NASA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:52:37Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
   }
  ],
  "daily": {
@@ -1503,8 +1502,8 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 68,
-   "checked": 414,
+   "scans": 69,
+   "checked": 416,
    "eligible": 252,
    "wheel": 39
   }
