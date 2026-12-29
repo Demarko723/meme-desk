@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1080,
+ "scans": 1081,
  "last_pick": {
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
@@ -60,41 +60,6 @@
   "C7vtEck5WjQAQnMTQ1Lb84oEm94qLK4wwTuGpqn25R9p": 1798518529.390016
  },
  "log": [
-  {
-   "ts": "2026-12-29T00:40:36Z",
-   "kind": "RANDOM",
-   "name": "FCR / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T00:49:53Z",
-   "kind": "BLOCK",
-   "name": "UNRESTRICTED / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T00:49:53Z",
-   "kind": "BLOCK",
-   "name": "CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T00:49:53Z",
-   "kind": "BLOCK",
-   "name": "USPR / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T00:49:53Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "votes 0.6 (no: momentum, buyers)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-29T00:49:53Z",
    "kind": "PASS",
@@ -1459,6 +1424,41 @@
    "name": "USOV / SOL",
    "why": "time after 20 min",
    "value": 0.0033
+  },
+  {
+   "ts": "2026-12-29T04:38:03Z",
+   "kind": "BLOCK",
+   "name": "US.CUBA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T04:38:03Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T04:38:03Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T04:38:03Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-29T04:38:03Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
   }
  ],
  "daily": {
@@ -1511,9 +1511,9 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 27,
-   "checked": 201,
-   "eligible": 147,
+   "scans": 28,
+   "checked": 206,
+   "eligible": 150,
    "wheel": 18
   }
  },
