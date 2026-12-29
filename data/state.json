@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1125,
+ "scans": 1126,
  "last_pick": {
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
@@ -53,41 +53,6 @@
   "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV": 1798550450.583022
  },
  "log": [
-  {
-   "ts": "2026-12-29T07:39:07Z",
-   "kind": "BLOCK",
-   "name": "US.CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T07:39:07Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T07:39:07Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T07:39:07Z",
-   "kind": "BLOCK",
-   "name": "CCP / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T07:39:07Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "votes 0.6 (no: volume, fresh flow)",
-   "value": 0.6
-  },
   {
    "ts": "2026-12-29T07:39:07Z",
    "kind": "PASS",
@@ -1452,6 +1417,41 @@
    "name": "SI / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-29T13:30:06Z",
+   "kind": "BLOCK",
+   "name": "QUANT / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T13:30:06Z",
+   "kind": "BLOCK",
+   "name": "Che / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T13:30:06Z",
+   "kind": "PASS",
+   "name": "QUANT / SOL",
+   "why": "votes 0.4 (no: momentum, fresh flow, buyers)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-29T13:30:06Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T13:30:17Z",
+   "kind": "SELL",
+   "name": "UGR / SOL",
+   "why": "time after 15 min",
+   "value": 0.0031
   }
  ],
  "daily": {
@@ -1504,11 +1504,13 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 72,
-   "checked": 429,
-   "eligible": 259,
+   "scans": 73,
+   "checked": 433,
+   "eligible": 260,
    "wheel": 42
   }
  },
- "last_errors": []
+ "last_errors": [
+  "gt HTTP 429"
+ ]
 }
