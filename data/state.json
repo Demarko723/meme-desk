@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1110,
+ "scans": 1111,
  "last_pick": {
-  "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
   "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798459733.2644165,
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
@@ -54,41 +53,6 @@
   "H6EJET1bWZRPuKYCRofwoyRBtzkobyPaw4Cz11nMZMqU": 1798541549.4951959
  },
  "log": [
-  {
-   "ts": "2026-12-29T04:19:37Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T04:19:37Z",
-   "kind": "BLOCK",
-   "name": "DOF / SOL",
-   "why": "LP lock: RugCheck doesn't list this pool",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T04:19:37Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T04:19:37Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T04:19:37Z",
-   "kind": "BUY",
-   "name": "USFF / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.0%, 1h +0.6%; 1h volume 3.8x liquidity; last 5m volume 0.73x the hour's pace; insider wallets hold 0.0%",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-29T04:19:37Z",
    "kind": "RANDOM",
@@ -1453,6 +1417,41 @@
    "name": "FCR / SOL",
    "why": "time after 20 min",
    "value": 0.0068
+  },
+  {
+   "ts": "2026-12-29T11:10:52Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T11:10:52Z",
+   "kind": "PASS",
+   "name": "SI / SOL",
+   "why": "votes 0.6 (no: momentum, volume)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T11:10:52Z",
+   "kind": "BLOCK",
+   "name": "GTFS / SOL",
+   "why": "LP lock: RugCheck doesn't list this pool",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T11:10:52Z",
+   "kind": "PASS",
+   "name": "UGR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T11:11:06Z",
+   "kind": "SELL",
+   "name": "USOV / SOL",
+   "why": "time after 20 min",
+   "value": 0.0008
   }
  ],
  "daily": {
@@ -1505,9 +1504,9 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 57,
-   "checked": 350,
-   "eligible": 219,
+   "scans": 58,
+   "checked": 354,
+   "eligible": 222,
    "wheel": 35
   }
  },
