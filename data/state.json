@@ -1,9 +1,8 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1117,
+ "scans": 1118,
  "last_pick": {
-  "BruSxADTui48QdFVtUGyGWf1qb8AnxzPng9CUpRyjKNv": 1798459733.2644165,
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
   "Rd3cUubAvp1V43QhGGsqunFbpSDnBU8a7iykyVM5CDN": 1798509830.60926,
@@ -50,72 +49,10 @@
   "H6EJET1bWZRPuKYCRofwoyRBtzkobyPaw4Cz11nMZMqU": 1798541549.4951959,
   "GVjyLVeKupAU97xVgPQ4myBzjuvj5DFE1yKDu1BcbA9z": 1798543204.9322186,
   "J6TGuUyJi23gJBJYTnKPxWcukiNEkZAJtNhfAaeGDmev": 1798544865.8449006,
-  "7BNDupMhDqMu6aZwhiWCScrJvHm1mgDDUz1evqsZd9jQ": 1798545419.6951585
+  "7BNDupMhDqMu6aZwhiWCScrJvHm1mgDDUz1evqsZd9jQ": 1798545419.6951585,
+  "EeiwocrrLD7NvTGfEaS2z2fY4jro5S2mtjCWTSZ9pRLW": 1798546541.0121372
  },
  "log": [
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "BUY",
-   "name": "NBC / SOL",
-   "why": "votes 0.8 \u00b7 5m +0.6%, 1h +2.0%; last 5m volume 4.57x the hour's pace; 15m 229 buyers vs 121 sellers; insider wallets hold 0.0%",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T05:15:11Z",
-   "kind": "RANDOM",
-   "name": "NBC / SOL",
-   "why": "random pick among coins that passed safety",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:15:36Z",
-   "kind": "NOFILL",
-   "name": "UGR / SOL",
-   "why": "no trade within 3 minutes of the planned entry",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:15:36Z",
-   "kind": "NOFILL",
-   "name": "UGR / SOL",
-   "why": "no trade within 3 minutes of the planned entry",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:24:26Z",
-   "kind": "BLOCK",
-   "name": "CATCASH / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:24:26Z",
-   "kind": "BLOCK",
-   "name": "CUBA / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T05:24:26Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-29T05:24:26Z",
-   "kind": "PASS",
-   "name": "USOV / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-29T05:24:26Z",
    "kind": "PASS",
@@ -1452,6 +1389,69 @@
    "name": "TENEO / SOL",
    "why": "picked in the last 2 hours",
    "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "BLOCK",
+   "name": "NASA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "BLOCK",
+   "name": "Anthropig / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "PASS",
+   "name": "QUANT / SOL",
+   "why": "votes 0.6 (no: volume, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "PASS",
+   "name": "FCR / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "PASS",
+   "name": "TENEO / SOL",
+   "why": "picked in the last 2 hours",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "BUY",
+   "name": "USOV / SOL",
+   "why": "votes 1.0 \u00b7 5m +0.2%, 1h +0.7%; 1h volume 2.3x liquidity; last 5m volume 1.26x the hour's pace; 15m 285 buyers vs 150 sellers; insid",
+   "value": 1.0
+  },
+  {
+   "ts": "2026-12-29T12:15:41Z",
+   "kind": "RANDOM",
+   "name": "USOV / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T12:16:07Z",
+   "kind": "SELL",
+   "name": "UGR / SOL",
+   "why": "time after 20 min",
+   "value": -0.0012
   }
  ],
  "daily": {
@@ -1504,10 +1504,10 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 64,
-   "checked": 390,
-   "eligible": 241,
-   "wheel": 38
+   "scans": 65,
+   "checked": 397,
+   "eligible": 245,
+   "wheel": 39
   }
  },
  "last_errors": []
