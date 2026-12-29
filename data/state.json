@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1055,
+ "scans": 1056,
  "last_pick": {
   "Hz9L8ZvhJpbTuC9nkNRMU6TPneSMgzs3nyAEbnXLruY2": 1798449743.4601831,
   "EuwxKRgoWpyWaghogQWV7DYsDVCDWJKgiq1okGqKVZpB": 1798455855.7118728,
@@ -52,41 +52,6 @@
   "D5jQjkL3Zn4XKRrBnM2QLnShEVfdMW9yxM8oFn9Lproc": 1798501494.0394752
  },
  "log": [
-  {
-   "ts": "2026-12-28T20:00:46Z",
-   "kind": "BLOCK",
-   "name": "GPRO / USDC",
-   "why": "Rug check: RugCheck hasn't indexed it yet",
-   "value": null
-  },
-  {
-   "ts": "2026-12-28T20:00:46Z",
-   "kind": "PASS",
-   "name": "PCT / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T20:00:46Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-28T20:00:46Z",
-   "kind": "PASS",
-   "name": "DOF / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 1.0
-  },
-  {
-   "ts": "2026-12-28T20:00:46Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
   {
    "ts": "2026-12-28T20:00:46Z",
    "kind": "PASS",
@@ -1451,6 +1416,41 @@
    "name": "warcoin / SOL",
    "why": "trail after 4 min",
    "value": 0.0789
+  },
+  {
+   "ts": "2026-12-29T00:21:52Z",
+   "kind": "PASS",
+   "name": "USOV / SOL",
+   "why": "votes 0.6 (no: momentum, fresh flow)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T00:21:52Z",
+   "kind": "PASS",
+   "name": "USFF / SOL",
+   "why": "votes 0.6 (no: fresh flow, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T00:21:52Z",
+   "kind": "PASS",
+   "name": "PCT / SOL",
+   "why": "votes 0.2 (no: momentum, volume, fresh flow, buyers)",
+   "value": 0.2
+  },
+  {
+   "ts": "2026-12-29T00:21:52Z",
+   "kind": "PASS",
+   "name": "DOF / SOL",
+   "why": "votes 0.4 (no: momentum, volume, fresh flow)",
+   "value": 0.4
+  },
+  {
+   "ts": "2026-12-29T00:22:07Z",
+   "kind": "SELL",
+   "name": "USOV / SOL",
+   "why": "time after 20 min",
+   "value": 0.0083
   }
  ],
  "daily": {
@@ -1503,9 +1503,9 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 2,
-   "checked": 13,
-   "eligible": 11,
+   "scans": 3,
+   "checked": 17,
+   "eligible": 15,
    "wheel": 1
   }
  },
