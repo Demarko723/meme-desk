@@ -1,7 +1,7 @@
 {
  "rules": "v2",
  "started": "2026-12-21T21:02:30Z",
- "scans": 1123,
+ "scans": 1124,
  "last_pick": {
   "7SGtUvTwJYnwc326yXqkTHWZdyBAksz15NdxsRp8yo3D": 1798479729.6153963,
   "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF": 1798484715.0327559,
@@ -44,7 +44,7 @@
   "EJ7EZrUgfM4pa5D76W81VsM6S7RE2sYbVRMzxwatAifz": 1798539331.8348536,
   "8kgopgjE2myziH9jj74rq7uwZMdQQcJTiRqMGzWde1Ws": 1798540440.031509,
   "46pDYXxoVHkh8Lw5y2zjPcELss5FKpWBA5uPAJwFiQMw": 1798540995.5271778,
-  "H6EJET1bWZRPuKYCRofwoyRBtzkobyPaw4Cz11nMZMqU": 1798541549.4951959,
+  "H6EJET1bWZRPuKYCRofwoyRBtzkobyPaw4Cz11nMZMqU": 1798549878.865695,
   "GVjyLVeKupAU97xVgPQ4myBzjuvj5DFE1yKDu1BcbA9z": 1798543204.9322186,
   "J6TGuUyJi23gJBJYTnKPxWcukiNEkZAJtNhfAaeGDmev": 1798544865.8449006,
   "7BNDupMhDqMu6aZwhiWCScrJvHm1mgDDUz1evqsZd9jQ": 1798545419.6951585,
@@ -52,41 +52,6 @@
   "D7xwJi3DwxKwqENd4xt5rrw9GZ5E8uADqs3yLgG3VRDk": 1798549313.247841
  },
  "log": [
-  {
-   "ts": "2026-12-29T07:29:52Z",
-   "kind": "BLOCK",
-   "name": "QUANT / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T07:29:52Z",
-   "kind": "BLOCK",
-   "name": "P27 / SOL",
-   "why": "LP lock: Large Amount of LP Unlocked",
-   "value": null
-  },
-  {
-   "ts": "2026-12-29T07:29:52Z",
-   "kind": "PASS",
-   "name": "UGR / SOL",
-   "why": "votes 0.6 (no: momentum, volume)",
-   "value": 0.6
-  },
-  {
-   "ts": "2026-12-29T07:29:52Z",
-   "kind": "PASS",
-   "name": "FCR / SOL",
-   "why": "picked in the last 2 hours",
-   "value": 0.8
-  },
-  {
-   "ts": "2026-12-29T07:29:52Z",
-   "kind": "PASS",
-   "name": "USFF / SOL",
-   "why": "another coin scored higher",
-   "value": 1.0
-  },
   {
    "ts": "2026-12-29T07:29:52Z",
    "kind": "PASS",
@@ -1451,6 +1416,41 @@
    "name": "GTFS / SOL",
    "why": "random pick among coins that passed safety",
    "value": null
+  },
+  {
+   "ts": "2026-12-29T13:11:18Z",
+   "kind": "BLOCK",
+   "name": "NASA / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T13:11:18Z",
+   "kind": "BLOCK",
+   "name": "CATCASH / SOL",
+   "why": "LP lock: Large Amount of LP Unlocked",
+   "value": null
+  },
+  {
+   "ts": "2026-12-29T13:11:18Z",
+   "kind": "PASS",
+   "name": "QUANT / SOL",
+   "why": "votes 0.6 (no: momentum, buyers)",
+   "value": 0.6
+  },
+  {
+   "ts": "2026-12-29T13:11:18Z",
+   "kind": "BUY",
+   "name": "TENEO / SOL",
+   "why": "votes 0.8 \u00b7 5m +0.8%, 1h +17.5%; 1h volume 2.5x liquidity; 15m 162 buyers vs 102 sellers; insider wallets hold 0.0%",
+   "value": 0.8
+  },
+  {
+   "ts": "2026-12-29T13:11:18Z",
+   "kind": "RANDOM",
+   "name": "TENEO / SOL",
+   "why": "random pick among coins that passed safety",
+   "value": null
   }
  ],
  "daily": {
@@ -1503,10 +1503,10 @@
    "wheel": 89
   },
   "2026-12-29": {
-   "scans": 70,
-   "checked": 420,
-   "eligible": 254,
-   "wheel": 40
+   "scans": 71,
+   "checked": 424,
+   "eligible": 256,
+   "wheel": 41
   }
  },
  "last_errors": []
